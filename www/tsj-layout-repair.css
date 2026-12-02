@@ -1,0 +1,466 @@
+/* ==========================================================================
+ * TEKRI SARKAR JYOTISH — TSJ 9.0
+ * Zero-Overlap Responsive Layout & SVG Chart Geometry Repair Stylesheet
+ * File: src/ui/tsj-layout-repair.css
+ *
+ * Fixes:
+ *  1. Compact topbar [ SHREEJI | TSJ 9.0 ] pill (zero clipping 1024px–1920px,
+ *     100%–150% Windows DPI scaling).
+ *  2. Strict min-width: 0; min-height: 0 on all flex/grid containers & panes.
+ *  3. Responsive 3 / 2 / 1 column grid for 1. Birth Chart I & PL9 worksheets
+ *     with smooth inner scrolling and crisp table/date formatting.
+ *  4. Deterministic z-index layering stack (topbar 100 -> dropdown 250 ->
+ *     context-menu 350 -> modal 450).
+ *  5. Print media rules preventing SVG/text clipping and broken page splits.
+ * ========================================================================== */
+
+:root {
+  --tsj-z-topbar: 100;
+  --tsj-z-menubar: 200;
+  --tsj-z-dropdown: 250;
+  --tsj-z-context-menu: 350;
+  --tsj-z-modal: 450;
+}
+
+/* --------------------------------------------------------------------------
+ * 1. Strict Flex/Grid Shrink & Containment Rules (Zero Overflow / Clipping)
+ * -------------------------------------------------------------------------- */
+.app-frame,
+.main-panel,
+.page-scroll,
+.pl9-workspace-host,
+.pl9-shell,
+.pl9-worksheet-stage,
+.pl9-worksheet-grid-host,
+.pl9-worksheet-grid,
+.pl9-grid,
+.pl9-pane,
+.pl9-pane-body,
+.pl9-pane-scroll,
+.pl9-panel,
+.pl9-panel-body,
+.pl9-dasha-pane,
+.pl9-dual-charts-root,
+.pl9-dual-grid,
+.pl9-dual-card,
+.pl9-superimposed-card {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  box-sizing: border-box;
+}
+
+/* Ensure every chart SVG scales responsively inside its pane with zero right-edge clipping */
+svg.pl9-chart-svg,
+.pl9-pane-body svg,
+.pl9-panel-body svg,
+.pl9-dual-card svg,
+.pl9-superimposed-card svg {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 100% !important;
+  display: block !important;
+}
+
+/* --------------------------------------------------------------------------
+ * 2. Compact Topbar & [ SHREEJI | TSJ 9.0 ] Mode Pill (1024px–1920px, 100–150% DPI)
+ * -------------------------------------------------------------------------- */
+.topbar,
+.pl9-topbar {
+  position: relative;
+  z-index: var(--tsj-z-topbar) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+  min-width: 0 !important;
+  overflow: visible !important;
+}
+
+.topbar .breadcrumbs {
+  min-width: 0 !important;
+  flex: 1 1 auto !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  white-space: nowrap !important;
+}
+
+.topbar .top-actions {
+  display: flex !important;
+  align-items: center !important;
+  flex-wrap: nowrap !important;
+  gap: 6px !important;
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+}
+
+#dualWorkspaceToggleHost,
+.pl9-dual-toggle-slot,
+.tsj-mode-pill {
+  flex: 0 0 auto !important;
+  flex-shrink: 0 !important;
+  min-width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+}
+
+/* Compact topbar pill: hide redundant long brand & subtitle so the pill never clips */
+.topbar .pl9-dual-mode-bar,
+#dualWorkspaceToggleHost .pl9-dual-mode-bar {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 4px !important;
+  padding: 3px 5px !important;
+  border-radius: 8px !important;
+  border: 1px solid #C89B3C !important;
+  background: #2C1810 !important;
+  flex: 0 0 auto !important;
+  flex-shrink: 0 !important;
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+  white-space: nowrap !important;
+}
+
+.topbar .pl9-dual-mode-bar .pl9-dual-brand,
+.topbar .pl9-dual-mode-bar .pl9-dual-meta,
+.topbar .pl9-dual-mode-bar .pl9-mode-pill,
+#dualWorkspaceToggleHost .pl9-dual-brand,
+#dualWorkspaceToggleHost .pl9-dual-meta,
+#dualWorkspaceToggleHost .pl9-mode-pill {
+  display: none !important;
+}
+
+.topbar .pl9-mode-segmented,
+#dualWorkspaceToggleHost .pl9-mode-segmented,
+.tsj-mode-pill .pl9-mode-segmented {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 3px !important;
+  padding: 2px 4px !important;
+  border-radius: 6px !important;
+  border: none !important;
+  background: transparent !important;
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+
+.topbar .pl9-mode-btn,
+#dualWorkspaceToggleHost .pl9-mode-btn,
+.tsj-mode-pill .pl9-mode-btn {
+  padding: 4px 10px !important;
+  font-size: 11px !important;
+  line-height: 1.2 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.35px !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  border-radius: 5px !important;
+}
+
+.topbar .pl9-mode-divider,
+#dualWorkspaceToggleHost .pl9-mode-divider {
+  font-size: 11px !important;
+  padding: 0 1px !important;
+  flex-shrink: 0 !important;
+}
+
+/* Keep topbar controls crisp on 1024px–1280px or 125%–150% Windows DPI scaling */
+@media (max-width: 1280px) {
+  .topbar {
+    padding: 6px 10px !important;
+    gap: 6px !important;
+  }
+  .topbar .top-actions {
+    gap: 4px !important;
+  }
+  .topbar .pl9-mode-btn,
+  #dualWorkspaceToggleHost .pl9-mode-btn {
+    padding: 3px 8px !important;
+    font-size: 10.5px !important;
+  }
+  .topbar .offline-indicator {
+    padding: 3px 7px !important;
+    font-size: 11px !important;
+    white-space: nowrap !important;
+  }
+  .topbar #openXmlTopBtn {
+    padding: 4px 8px !important;
+    font-size: 11px !important;
+    white-space: nowrap !important;
+  }
+}
+
+@media (max-width: 1080px) {
+  .topbar .offline-indicator span[data-i18n="offlineReady"] {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 3. Responsive Worksheet Grid (1. Birth Chart I & All PL9 Worksheets)
+ *    >=1200px: 3 columns | 900–1199px: 2 columns | <900px: 1 column
+ * -------------------------------------------------------------------------- */
+.pl9-workspace-host {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+
+.pl9-worksheet-stage {
+  flex: 1 1 auto !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding: 8px !important;
+  scroll-behavior: smooth;
+}
+
+.pl9-grid,
+.pl9-worksheet-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 10px !important;
+  padding: 8px !important;
+  align-items: start !important;
+  width: 100% !important;
+}
+
+@media (max-width: 1199px) and (min-width: 900px) {
+  .pl9-grid,
+  .pl9-worksheet-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  .pl9-grid > .pl9-pane,
+  .pl9-worksheet-grid > .pl9-panel {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
+@media (max-width: 899px) {
+  .pl9-grid,
+  .pl9-worksheet-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .pl9-grid > .pl9-pane,
+  .pl9-worksheet-grid > .pl9-panel {
+    grid-column: auto !important;
+    grid-row: auto !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 4. Pane Structure, Smooth Inner Scrolling & Table / Dasha Anti-Wrap
+ * -------------------------------------------------------------------------- */
+.pl9-pane,
+.pl9-panel {
+  display: flex !important;
+  flex-direction: column !important;
+  background: #FFFFFF;
+  border: 1px solid #D6C3A3;
+  border-radius: 6px;
+  overflow: hidden !important;
+  height: auto !important;
+  max-height: 540px;
+}
+
+.pl9-pane-head,
+.pl9-panel-header {
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.pl9-pane-body,
+.pl9-panel-body,
+.pl9-pane-scroll {
+  flex: 1 1 auto !important;
+  overflow: auto !important;
+  padding: 6px !important;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+  scrollbar-color: #C8B08A transparent;
+}
+
+.pl9-pane-body::-webkit-scrollbar,
+.pl9-panel-body::-webkit-scrollbar,
+.pl9-pane-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.pl9-pane-body::-webkit-scrollbar-thumb,
+.pl9-panel-body::-webkit-scrollbar-thumb,
+.pl9-pane-scroll::-webkit-scrollbar-thumb {
+  background: #C8B08A;
+  border-radius: 999px;
+}
+
+/* Chart panes fit SVG cleanly with zero inner scrollbars */
+.pl9-pane[data-pl9-type*="chart"] .pl9-pane-body,
+.pl9-pane[data-pl9-type^="d1"] .pl9-pane-body,
+.pl9-pane[data-pl9-type^="d9"] .pl9-pane-body,
+.pl9-pane[data-pl9-type*="varga"] .pl9-pane-body {
+  overflow: hidden !important;
+  padding: 6px !important;
+}
+
+/* Prevent Vimshottari Dasha dates from wrapping onto 3 cramped lines */
+.pl9-dasha-pane {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.pl9-dasha-pane table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+}
+
+.pl9-dasha-pane th,
+.pl9-dasha-pane td {
+  padding: 3px 6px !important;
+  vertical-align: middle;
+}
+
+.pl9-dasha-pane td:nth-child(2),
+.pl9-dasha-pane td:nth-child(3),
+.pl9-dasha-pane td:nth-child(4),
+.pl9-dasha-pane th:nth-child(2),
+.pl9-dasha-pane th:nth-child(3),
+.pl9-dasha-pane th:nth-child(4) {
+  white-space: nowrap !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Planetary Degrees & Status Tables: clean horizontal scroll, zero silent clipping */
+.pl9-pane-4,
+.pl9-pane-5 {
+  max-width: 100% !important;
+  overflow-x: auto !important;
+  border: none !important;
+  height: auto !important;
+  max-height: none !important;
+}
+
+.pl9-degrees-table,
+.pl9-status-table {
+  width: 100%;
+  min-width: 0;
+  font-size: 11px !important;
+}
+
+.pl9-degrees-table th,
+.pl9-degrees-table td,
+.pl9-status-table th,
+.pl9-status-table td {
+  padding: 3px 5px !important;
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------------------
+ * 5. Deterministic Z-Index Stack
+ *    topbar: 100 | menu-dropdown: 250 | context-menu: 350 | modal: 450
+ * -------------------------------------------------------------------------- */
+.pl9-menubar {
+  position: relative;
+  z-index: var(--tsj-z-menubar) !important;
+}
+
+.pl9-menu-dropdown,
+.tsj-menu-dropdown,
+[data-pl9-menu-dropdown] {
+  z-index: var(--tsj-z-dropdown) !important;
+}
+
+.pl9-context-menu,
+.tsj-context-menu,
+[data-pl9-context-menu] {
+  z-index: var(--tsj-z-context-menu) !important;
+}
+
+.pl9-modal-backdrop,
+.tsj-modal-backdrop,
+[data-pl9-modal],
+dialog.modal-dialog {
+  z-index: var(--tsj-z-modal) !important;
+}
+
+/* --------------------------------------------------------------------------
+ * 6. Print Media Rules (Zero SVG/Text Clipping & Clean Page Breaks)
+ * -------------------------------------------------------------------------- */
+@media print {
+  * {
+    print-color-adjust: exact !important;
+    -webkit-print-color-adjust: exact !important;
+  }
+
+  .sidebar,
+  .topbar,
+  .statusbar,
+  .pl9-menubar,
+  .pl9-toolbar,
+  .pl9-dual-mode-bar,
+  .pl9-panel-actions,
+  .pl9-resize-handle,
+  .pl9-context-menu,
+  .pl9-modal-backdrop,
+  .toast-region {
+    display: none !important;
+  }
+
+  html,
+  body,
+  .app-frame,
+  .main-panel,
+  .page-scroll,
+  .pl9-workspace-host,
+  .pl9-worksheet-stage,
+  .pl9-pane,
+  .pl9-pane-body,
+  .pl9-panel,
+  .pl9-panel-body {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+    position: static !important;
+  }
+
+  .pl9-grid,
+  .pl9-worksheet-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+    padding: 0 !important;
+  }
+
+  .pl9-pane,
+  .pl9-panel,
+  .pl9-dual-card,
+  .pl9-superimposed-card,
+  svg.pl9-chart-svg,
+  tr {
+    break-inside: avoid !important;
+    page-break-inside: avoid !important;
+  }
+
+  svg.pl9-chart-svg {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 100% !important;
+    overflow: visible !important;
+  }
+
+  .pl9-degrees-table,
+  .pl9-status-table,
+  .pl9-dasha-pane table {
+    font-size: 9.5pt !important;
+    width: 100% !important;
+  }
+}

@@ -1,0 +1,1708 @@
+{
+  "collection": "modern_vedic_faladesh",
+  "books": [
+    {
+      "book_id": "three_hundred_combinations",
+      "title_hi": "थ्री हंड्रेड इम्पॉर्टेंट कॉम्बिनेशंस (आधुनिक योग संग्रह)",
+      "title_en": "Three Hundred Important Combinations",
+      "author_hi": "डॉ. बी.वी. रमन",
+      "author_en": "Dr. B.V. Raman",
+      "category": "modern_vedic_faladesh",
+      "archive_url": "https://archive.org/details/in.ernet.dli.2015.83552",
+      "archive_title": "Three Hundred Important Combinations",
+      "total_chapters": 10,
+      "summary_hi": "डॉ. बी.वी. रमन की यह प्रसिद्ध कृति शास्त्रीय पाराशरी योगों को आधुनिक जीवन के करियर, प्रशासनिक पद, व्यवसाय, संपत्ति, विवाह और संघर्ष के संदर्भ में व्यावहारिक रूप से समझाती है। इसमें पंचमहापुरुष, राजयोग, धनयोग, नीचभंग और अरिष्ट योगों के सूक्ष्म भंग-नियम भी दिए गए हैं जो सटीक फलादेश में अत्यंत उपयोगी हैं।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "योग सिद्धांत एवं बल-विचार",
+          "title_en": "Theory of Yogas and Planetary Strength",
+          "key_topics_hi": "योगों का वर्गीकरण, षड्बल, नवांश बल और दशा में फल-प्राप्ति"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "पंचमहापुरुष योग",
+          "title_en": "Pancha Mahapurusha Yogas",
+          "key_topics_hi": "रुचक, भद्र, हंस, मालव्य और शश योग का आधुनिक नेतृत्व व करियर में प्रभाव"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "सूर्य एवं चंद्र आधारित योग",
+          "title_en": "Solar and Lunar Yogas",
+          "key_topics_hi": "बुधादित्य, वेशी, वाशी, गजकेसरी, सुनफा, अनफा और केमद्रुम योग"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "राजयोग एवं केंद्र-त्रिकोण संबंध",
+          "title_en": "Raja Yogas and Kendra-Trikona Links",
+          "key_topics_hi": "धर्म-कर्माधिपति योग, सरकारी उच्च पद, कॉर्पोरेट नेतृत्व और प्रतिष्ठा"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "धनयोग एवं लक्ष्मी योग",
+          "title_en": "Dhana and Lakshmi Yogas",
+          "key_topics_hi": "द्वितीय, पंचम, नवम व एकादश भाव से संपत्ति, निवेश और वित्तीय समृद्धि"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "नीचभंग राजयोग",
+          "title_en": "Neechabhanga Raja Yoga",
+          "key_topics_hi": "प्रारंभिक संघर्ष के बाद असाधारण उत्थान और कमबैक सफलता"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "विपरीत राजयोग",
+          "title_en": "Vipareeta Raja Yoga",
+          "key_topics_hi": "हर्ष, सरल और विमल योग द्वारा संकट, मुकदमे या प्रतिस्पर्धा से लाभ"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "प्रवज्या, ज्ञान एवं शिक्षा योग",
+          "title_en": "Learning, Intellect and Renunciation Yogas",
+          "key_topics_hi": "सरस्वती योग, कलानिधि योग, शोध, मीडिया और उच्च शिक्षा"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "विवाह, संतान एवं पारिवारिक योग",
+          "title_en": "Marriage, Progeny and Family Yogas",
+          "key_topics_hi": "सुखी दांपत्य, विलंब विवाह, प्रेम-विवाह और संतान सुख के योग"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "दारिद्र्य, शकट एवं अरिष्ट योग",
+          "title_en": "Adversity, Sakata and Arishta Yogas",
+          "key_topics_hi": "आर्थिक उतार-चढ़ाव, ऋण, स्वास्थ्य संकट और उनके निवारक योग"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MVF_01",
+          "chapter": "पंचमहापुरुष योग",
+          "topic": "career",
+          "planets": [
+            "Me"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "भद्र योग से आईटी, डेटा व कॉर्पोरेट नेतृत्व",
+          "rule_hi": "लग्न से केंद्र में स्वराशि या उच्च का बुध भद्र योग बनाता है, जो जातक को तीव्र विश्लेषण क्षमता, संवाद कौशल और तकनीकी व कॉर्पोरेट प्रबंधन में उच्च पद देता है।",
+          "rule_en": "Mercury in own or exaltation sign in a Kendra forms Bhadra Yoga, granting analytical mastery and executive success in IT, data, or corporate management.",
+          "conditions_hi": "बुध मिथुन या कन्या राशि में लग्न से 1, 4, 7 या 10वें भाव में स्थित हो तथा अस्त या पाप-पीड़ित न हो।",
+          "exceptions_hi": "यदि बुध सूर्य से अत्यंत अस्त हो या राहु-शनि से त्रिक भाव में पीड़ित हो तो योग का फल मध्यम रह जाता है।",
+          "modern_application_hi": "आधुनिक परामर्श में इस योग वाले जातकों को सॉफ्टवेयर आर्किटेक्चर, डेटा एनालिटिक्स, फाइनेंस, कंसल्टिंग या टेक-लीडरशिप की सलाह दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_02",
+          "chapter": "पंचमहापुरुष योग",
+          "topic": "career",
+          "planets": [
+            "Ma"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "रुचक योग से रक्षा, पुलिस व सर्जरी करियर",
+          "rule_hi": "केंद्र भाव में मेष, वृश्चिक या मकर का मंगल रुचक योग बनाकर जातक को साहसी निर्णयकर्ता, प्रशासनिक अधिकारी, सर्जन या रक्षा-क्षेत्र का नायक बनाता है।",
+          "rule_en": "Mars in own or exaltation sign in a Kendra forms Ruchaka Yoga, producing decisive leaders in defense, police, surgery, or real estate.",
+          "conditions_hi": "मंगल 1, 4, 7 या 10वें भाव में मेष, वृश्चिक या मकर राशि में बली हो।",
+          "exceptions_hi": "यदि मंगल पर शनि या राहु की तीव्र शत्रु दृष्टि हो या नवांश में नीच हो तो क्रोध व जल्दबाजी से करियर में टकराव बढ़ता है।",
+          "modern_application_hi": "यूपीएससी, रक्षा सेवा, सर्जरी, स्पोर्ट्स मैनेजमेंट और कंस्ट्रक्शन/रियल एस्टेट के लिए यह अत्यंत प्रभावी योग है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_03",
+          "chapter": "पंचमहापुरुष योग",
+          "topic": "career",
+          "planets": [
+            "Sa"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "शश योग से प्रशासन, न्याय व औद्योगिक साम्राज्य",
+          "rule_hi": "केंद्र में तुला, मकर या कुंभ का शनि शश योग बनाता है, जो दीर्घकालिक परिश्रम के बाद सिविल सेवा, न्यायपालिका, मैन्युफैक्चरिंग या बड़े संगठन का नेतृत्व दिलाता है।",
+          "rule_en": "Saturn in own or exaltation sign in a Kendra forms Sasa Yoga, conferring authority in civil services, law, industry, and large organizations.",
+          "conditions_hi": "शनि लग्न से 1, 4, 7 या 10वें भाव में मकर, कुंभ या तुला राशि में शुभ बल के साथ हो।",
+          "exceptions_hi": "यदि शनि सूर्य या मंगल से अत्यधिक पीड़ित हो तो सफलता 35 वर्ष की आयु के बाद और कड़े संघर्ष से मिलती है।",
+          "modern_application_hi": "सरकारी प्रशासन, लॉ फर्म, माइनिंग, इन्फ्रास्ट्रक्चर और पीएसयू/कॉर्पोरेट सीनियर मैनेजमेंट में स्थिर उन्नति का संकेत समझें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_04",
+          "chapter": "पंचमहापुरुष योग",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ve"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "मालव्य योग से लक्ज़री आवास, वाहन व क्रिएटिव ब्रांड",
+          "rule_hi": "केंद्र में वृषभ, तुला या मीन का शुक्र मालव्य योग बनाकर जातक को भव्य घर, प्रीमियम वाहन, कलात्मक प्रतिष्ठा और लग्ज़री/मीडिया क्षेत्र में समृद्धि देता है।",
+          "rule_en": "Venus in own or exaltation sign in a Kendra forms Malavya Yoga, bestowing luxury homes, vehicles, and success in media or lifestyle brands.",
+          "conditions_hi": "शुक्र 1, 4, 7 या 10वें भाव में स्वराशि या उच्च राशि में स्थित होकर अशुभ ग्रहों से मुक्त हो।",
+          "exceptions_hi": "यदि शुक्र अस्त हो या केतु के साथ अत्यंत निकट अंशों में हो तो भौतिक सुख में असंतोष या दांपत्य तनाव आ सकता है।",
+          "modern_application_hi": "रियल एस्टेट इंटीरियर, फैशन, हॉस्पिटैलिटी, फिल्म-मीडिया और प्रीमियम वाहन सुख के विश्लेषण में इसे प्रमुख मानें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_05",
+          "chapter": "पंचमहापुरुष योग",
+          "topic": "career",
+          "planets": [
+            "Ju"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "हंस योग से शिक्षा, बैंकिंग व नीति-निर्माण नेतृत्व",
+          "rule_hi": "केंद्र में धनु, मीन या कर्क का गुरु हंस योग बनाता है, जो जातक को नैतिक प्रतिष्ठा, उच्च शिक्षा, बैंकिंग, न्यायिक सलाहकार या कॉर्पोरेट मेंटर का पद दिलाता है।",
+          "rule_en": "Jupiter in own or exaltation sign in a Kendra forms Hamsa Yoga, yielding esteem in education, finance, judiciary, and advisory roles.",
+          "conditions_hi": "गुरु 1, 4, 7 या 10वें भाव में धनु, मीन या कर्क राशि में बली हो।",
+          "exceptions_hi": "केंद्राधिपति दोष या राहु के साथ गुरु-चांडाल युति होने पर नैतिक व वित्तीय निर्णयों में सावधानी आवश्यक होती है।",
+          "modern_application_hi": "बैंकिंग, सीए/फाइनेंस, प्रोफेसर, जज, एचआर लीडर और आध्यात्मिक/परामर्श करियर के लिए उत्कृष्ट संकेत है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_06",
+          "chapter": "सूर्य एवं चंद्र आधारित योग",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Me"
+          ],
+          "houses": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "title_hi": "बुधादित्य योग का वास्तविक करियर बल",
+          "rule_hi": "सूर्य और बुध की युति तभी श्रेष्ठ सरकारी या कॉर्पोरेट सफलता देती है जब दोनों शुभ भाव में हों और बुध सूर्य से पूर्णतः अस्त न हो।",
+          "rule_en": "Budhaditya Yoga delivers strong administrative or corporate intellect only when well-placed and Mercury is not deeply combust.",
+          "conditions_hi": "सूर्य-बुध लग्न, पंचम, नवम या दशम भाव में शुभ राशि में हों तथा दोनों के बीच पर्याप्त अंश अंतर हो।",
+          "exceptions_hi": "यदि युति 6, 8 या 12वें भाव में हो अथवा बुध 3 अंश के भीतर अति-अस्त हो तो फल सामान्य रह जाता है।",
+          "modern_application_hi": "प्रशासनिक परीक्षा, प्रबंधन, मीडिया व कॉर्पोरेट कम्युनिकेशन में इस योग की अंश दूरी और नवांश स्थिति अवश्य जांचें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_07",
+          "chapter": "सूर्य एवं चंद्र आधारित योग",
+          "topic": "wealth",
+          "planets": [
+            "Ju",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "गजकेसरी योग से स्थायी संपत्ति व सामाजिक साख",
+          "rule_hi": "चंद्रमा से केंद्र में बली गुरु होने पर गजकेसरी योग बनता है, जो जातक को दीर्घकालिक साख, वित्तीय स्थिरता और उच्च नेटवर्किंग का लाभ देता है।",
+          "rule_en": "A strong Jupiter in a Kendra from the Moon forms Gajakesari Yoga, creating lasting reputation, financial stability, and influential networks.",
+          "conditions_hi": "चंद्रमा से 1, 4, 7 या 10वें भाव में गुरु स्वराशि, मित्र राशि या उच्च का हो तथा नीच या अस्त न हो।",
+          "exceptions_hi": "यदि गुरु या चंद्रमा 6, 8, 12 में हों या शनि-राहु से पीड़ित हों तो फल केवल दशा-अंतर्दशा में सीमित रूप से मिलता है।",
+          "modern_application_hi": "क्लाइंट को बताएं कि यह योग रातोंरात चमत्कार नहीं बल्कि सही नेटवर्किंग, साख और गुरु/चंद्र दशा में स्थायी संपत्ति देता है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_08",
+          "chapter": "राजयोग एवं केंद्र-त्रिकोण संबंध",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ju",
+            "Sa"
+          ],
+          "houses": [
+            9,
+            10
+          ],
+          "title_hi": "धर्म-कर्माधिपति योग से शीर्ष पदोन्नति",
+          "rule_hi": "नवमेश और दशमेश की युति, दृष्टि या राशि-परिवर्तन जातक को भाग्य और कर्म का समन्वय देकर सरकारी या कॉर्पोरेट क्षेत्र में शीर्ष पद दिलाता है।",
+          "rule_en": "Conjunction, mutual aspect, or exchange between 9th and 10th lords creates Dharma-Karmadhipati Yoga for top executive or government rank.",
+          "conditions_hi": "नवमेश व दशमेश केंद्र या त्रिकोण में संबंध बनाएं और उन पर पाप ग्रहों का अवरोध न हो।",
+          "exceptions_hi": "यदि यह संबंध 6, 8 या 12वें भाव में बने तो पदोन्नति में बाधाएं, स्थानांतरण या देरी आती है।",
+          "modern_application_hi": "आईएएस, कॉर्पोरेट वाइस-प्रेसिडेंट और संस्थापक भूमिका के लिए नवमेश-दशमेश दशा को गोल्डन पीरियड मानकर प्लानिंग कराएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_09",
+          "chapter": "धनयोग एवं लक्ष्मी योग",
+          "topic": "wealth",
+          "planets": [
+            "Ve",
+            "Ju",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            2,
+            9,
+            11
+          ],
+          "title_hi": "लक्ष्मी योग से दीर्घकालिक संपदा व निवेश वृद्धि",
+          "rule_hi": "लग्नेश बली हो और नवमेश स्वराशि या उच्च का होकर केंद्र या त्रिकोण में हो तो लक्ष्मी योग जातक को बहु-स्रोत आय और स्थायी संपत्ति देता है।",
+          "rule_en": "A strong Lagna lord paired with an exalted or own-sign 9th lord in a Kendra/Trikona forms Lakshmi Yoga for enduring wealth.",
+          "conditions_hi": "नवमेश 1, 4, 5, 7, 9 या 10वें भाव में स्वराशि/उच्च हो तथा लग्नेश भी षड्बल में मजबूत हो।",
+          "exceptions_hi": "यदि लग्नेश कमजोर या त्रिक भाव में हो तो अवसर मिलने के बावजूद धन संचय में अस्थिरता रहती है।",
+          "modern_application_hi": "दीर्घकालिक निवेश, संपत्ति निर्माण और पारिवारिक समृद्धि के लिए नवमेश की दशा में बड़े वित्तीय कदम उठाने की सलाह दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_10",
+          "chapter": "नीचभंग राजयोग",
+          "topic": "business",
+          "planets": [
+            "Sa",
+            "Ma",
+            "Me",
+            "Ve"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "नीचभंग राजयोग से असफलता के बाद स्टार्टअप कमबैक",
+          "rule_hi": "यदि नीच ग्रह का राशि-स्वामी या उस राशि में उच्च होने वाला ग्रह लग्न या चंद्र से केंद्र में हो तो प्रारंभिक असफलता के बाद असाधारण व्यावसायिक सफलता मिलती है।",
+          "rule_en": "Cancellation of debilitation via Kendra placement of dispositor or exaltation lord turns early setbacks into remarkable business comebacks.",
+          "conditions_hi": "नीच ग्रह का स्वामी या उस राशि में उच्च होने वाला ग्रह लग्न अथवा चंद्रमा से 1, 4, 7 या 10वें भाव में बली हो।",
+          "exceptions_hi": "यदि नीच ग्रह नवांश में भी नीच हो और कोई शुभ दृष्टि न हो तो संघर्ष लंबा खिंचता है।",
+          "modern_application_hi": "जो उद्यमी या छात्र प्रारंभिक असफलता से निराश हैं, उनकी कुंडली में नीचभंग देखकर सही दशा में पुनर्प्रयास का मार्गदर्शन दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_11",
+          "chapter": "विपरीत राजयोग",
+          "topic": "litigation",
+          "planets": [
+            "Sa",
+            "Ma",
+            "Ra"
+          ],
+          "houses": [
+            6,
+            8,
+            12
+          ],
+          "title_hi": "हर्ष, सरल व विमल विपरीत राजयोग से विवाद में विजय",
+          "rule_hi": "षष्ठेश, अष्टमेश या द्वादशेश जब अपने ही या अन्य त्रिक भाव में स्थित हों और लग्नेश बली हो, तो जातक प्रतिस्पर्धा, मुकदमे या संकट से अचानक लाभ पाता है।",
+          "rule_en": "6th, 8th, or 12th lords placed in Dusthanas with a strong Lagna lord form Vipareeta Raja Yoga, turning litigation or crisis into gain.",
+          "conditions_hi": "त्रिक भावेश 6, 8 या 12वें भाव में हों और लग्न-लग्नेश पर्याप्त बली होकर उन्हें संभाल सकें।",
+          "exceptions_hi": "यदि लग्नेश स्वयं दुर्बल हो या त्रिक भावेश शुभ भावेशों से मिलकर पीड़ित हों तो पहले मानसिक तनाव और हानि भी होती है।",
+          "modern_application_hi": "कॉर्पोरेट विवाद, कोर्ट केस, बीमा क्लेम या टर्नअराउंड बिजनेस में यह योग अप्रत्याशित जीत का संकेत देता है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_12",
+          "chapter": "प्रवज्या, ज्ञान एवं शिक्षा योग",
+          "topic": "career",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Me"
+          ],
+          "houses": [
+            1,
+            2,
+            4,
+            5,
+            7,
+            9,
+            10
+          ],
+          "title_hi": "सरस्वती योग से कंटेंट, मीडिया, शोध व शिक्षा सफलता",
+          "rule_hi": "बुध, गुरु और शुक्र केंद्र, त्रिकोण या द्वितीय भाव में हों तथा गुरु स्वराशि/उच्च/मित्र राशि में हो तो जातक लेखन, मीडिया, शोध और शिक्षण में ख्याति पाता है।",
+          "rule_en": "Mercury, Jupiter, and Venus in Kendras, Trikonas, or 2nd house with strong Jupiter form Saraswati Yoga for media, research, and academia.",
+          "conditions_hi": "तीनों नैसर्गिक शुभ ग्रह (बुध, गुरु, शुक्र) 1, 2, 4, 5, 7, 9 या 10वें भाव में हों और गुरु बली हो।",
+          "exceptions_hi": "यदि बुध या शुक्र अस्त हों तो प्रतिभा होने के बावजूद सार्वजनिक पहचान देर से मिलती है।",
+          "modern_application_hi": "आधुनिक डिजिटल क्रिएटर, लेखक, प्रोफेसर, यूट्यूबर, ट्रेनर और एड-टेक संस्थापकों के लिए यह प्रमुख सफलता योग है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_13",
+          "chapter": "धनयोग एवं लक्ष्मी योग",
+          "topic": "business",
+          "planets": [
+            "Me",
+            "Ve",
+            "Ju"
+          ],
+          "houses": [
+            2,
+            11,
+            12
+          ],
+          "title_hi": "सुनफा व अनफा योग से स्व-निर्मित व्यावसायिक साम्राज्य",
+          "rule_hi": "चंद्रमा से द्वितीय (सुनफा) या द्वादश (अनफा) भाव में सूर्य के अतिरिक्त शुभ ग्रह होने पर जातक अपने परिश्रम, नेटवर्किंग और वित्तीय समझ से स्व-निर्मित संपत्ति बनाता है।",
+          "rule_en": "Benefics in the 2nd (Sunapha) or 12th (Anapha) from the Moon indicate self-made wealth, sound judgment, and business resilience.",
+          "conditions_hi": "चंद्रमा से दूसरे या बारहवें भाव में मंगल, बुध, गुरु, शुक्र या शनि में से शुभ बली ग्रह स्थित हों।",
+          "exceptions_hi": "यदि केवल पाप ग्रह शत्रु राशि में हों तो आय के साथ अनावश्यक खर्च या विवाद भी बढ़ता है।",
+          "modern_application_hi": "सेल्फ-मेड एंटरप्रेन्योर्स और फ्रीलांस/एजेंसी मालिकों के कैशफ्लो और ब्रांड ग्रोथ के मूल्यांकन में इसका प्रयोग करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_14",
+          "chapter": "दारिद्र्य, शकट एवं अरिष्ट योग",
+          "topic": "wealth",
+          "planets": [
+            "Mo",
+            "Ju"
+          ],
+          "houses": [
+            6,
+            8,
+            12
+          ],
+          "title_hi": "केमद्रुम और शकट योग का भंग व कैशफ्लो प्रबंधन",
+          "rule_hi": "चंद्रमा के दोनों ओर ग्रह न हों (केमद्रुम) या चंद्रमा गुरु से 6/8 हो (शकट), तो आय में उतार-चढ़ाव आता है, किंतु लग्न/चंद्र से केंद्र में ग्रह होने पर यह भंग हो जाता है।",
+          "rule_en": "Kemadruma or Sakata Yoga causes cashflow volatility, which is largely cancelled when planets occupy Kendras from Lagna or Moon.",
+          "conditions_hi": "चंद्रमा से 2 व 12वें भाव खाली हों या चंद्रमा गुरु से षडाष्टक स्थिति में हो।",
+          "exceptions_hi": "केंद्र में किसी भी ग्रह की उपस्थिति, चंद्रमा पर गुरु की दृष्टि या बली चंद्रमा इस दोष को प्रभावी रूप से भंग कर देता है।",
+          "modern_application_hi": "क्लाइंट को डराने के बजाय पहले भंग-शर्तें जांचें; यदि योग सक्रिय हो तो इमरजेंसी फंड और रूढ़िवादी निवेश की सलाह दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_15",
+          "chapter": "विवाह, संतान एवं पारिवारिक योग",
+          "topic": "marriage",
+          "planets": [
+            "Ve",
+            "Ju",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            7,
+            9
+          ],
+          "title_hi": "कळत्र सुख योग से सामंजस्यपूर्ण आधुनिक विवाह",
+          "rule_hi": "सप्तमेश बली होकर केंद्र या त्रिकोण में हो और शुक्र व गुरु से दृष्ट हो तो जातक को सहयोगी, शिक्षित और करियर में साथ देने वाला जीवनसाथी मिलता है।",
+          "rule_en": "A strong 7th lord in a Kendra or Trikona aspected by Venus and Jupiter yields a supportive, harmonious modern marriage.",
+          "conditions_hi": "सप्तमेश शुभ राशि में 1, 4, 5, 7, 9 या 10वें भाव में हो और सप्तम भाव पाप-कर्तरी में न हो।",
+          "exceptions_hi": "यदि सप्तमेश नवांश में नीच हो या शनि-मंगल से पीड़ित हो तो विवाह के प्रारंभिक वर्षों में सामंजस्य बनाने में समय लगता है।",
+          "modern_application_hi": "कुंडली मिलान में केवल अष्टकूट अंकों पर निर्भर न रहकर सप्तमेश, शुक्र और नवांश की इस शुभ स्थिति को प्राथमिकता दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_16",
+          "chapter": "विवाह, संतान एवं पारिवारिक योग",
+          "topic": "marriage",
+          "planets": [
+            "Ve",
+            "Ma",
+            "Ra"
+          ],
+          "houses": [
+            5,
+            7,
+            11
+          ],
+          "title_hi": "प्रेम-विवाह और गैर-पारंपरिक संबंध योग",
+          "rule_hi": "पंचमेश और सप्तमेश का संबंध जब शुक्र या राहु से जुड़ता है तो जातक का प्रेम-विवाह, अंतरजातीय या आधुनिक डिजिटल/कार्यस्थल माध्यम से विवाह होता है।",
+          "rule_en": "Connection of 5th and 7th lords with Venus or Rahu indicates love marriage, inter-cultural union, or modern workplace matchmaking.",
+          "conditions_hi": "पंचमेश-सप्तमेश युति, दृष्टि या परिवर्तन करें तथा शुक्र/राहु का सप्तम या पंचम पर प्रभाव हो।",
+          "exceptions_hi": "यदि गुरु की शुभ दृष्टि न हो और अष्टमेश जुड़ा हो तो रिश्ते में जल्दबाजी या पारिवारिक असहमति से तनाव हो सकता है।",
+          "modern_application_hi": "आधुनिक लव-मैरिज परामर्श में गुरु की दृष्टि देखकर पारिवारिक स्वीकृति और विवाह के स्थायीत्व का आकलन करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_17",
+          "chapter": "राजयोग एवं केंद्र-त्रिकोण संबंध",
+          "topic": "foreign",
+          "planets": [
+            "Ra",
+            "Mo",
+            "Sa"
+          ],
+          "houses": [
+            9,
+            12
+          ],
+          "title_hi": "विदेश यात्रा, उच्च शिक्षा व ग्लोबल करियर योग",
+          "rule_hi": "नवमेश और द्वादशेश का संबंध जब चर राशि या राहु-चंद्र से बनता है तो जातक को विदेश में उच्च शिक्षा, मल्टीनेशनल कंपनी में ऑनसाइट अवसर या स्थायी निवास मिलता है।",
+          "rule_en": "Link between 9th and 12th lords involving movable signs, Rahu, or Moon signals foreign education, MNC onsite roles, or overseas settlement.",
+          "conditions_hi": "नवमेश-द्वादशेश युति/दृष्टि या लग्नेश का 12वें भाव में शुभ स्थिति में होना तथा राहु/चंद्र का प्रभाव।",
+          "exceptions_hi": "यदि चतुर्थ भाव अत्यंत बली और स्थिर राशि में हो तो जातक विदेश प्रवास के बाद पुनः स्वदेश लौट सकता है।",
+          "modern_application_hi": "वीज़ा, मास्टर्स डिग्री और पीआर (PR) के समय निर्धारण हेतु नवमेश, द्वादशेश या राहु की अंतर्दशा देखें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_18",
+          "chapter": "धनयोग एवं लक्ष्मी योग",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ma",
+            "Ve",
+            "Mo"
+          ],
+          "houses": [
+            4,
+            9,
+            11
+          ],
+          "title_hi": "भूमि व वाहन लाभ योग (रियल एस्टेट समृद्धि)",
+          "rule_hi": "चतुर्थेश बली होकर नवमेश या एकादशेश से संबंध बनाए तथा मंगल (भूमि) और शुक्र (वाहन) शुभ हों तो जातक एक से अधिक मकान, फ्लैट और आधुनिक वाहन अर्जित करता है।",
+          "rule_en": "Strong 4th lord linked with 9th or 11th lord alongside well-placed Mars and Venus grants multiple properties and vehicles.",
+          "conditions_hi": "चतुर्थेश स्वराशि, उच्च या केंद्र-त्रिकोण में हो और चतुर्थ भाव पर शुभ ग्रहों की दृष्टि हो।",
+          "exceptions_hi": "यदि चतुर्थ भाव में शनि-राहु पीड़ित हों तो प्रॉपर्टी रजिस्ट्रेशन में देरी या होम लोन का दबाव बढ़ सकता है।",
+          "modern_application_hi": "मकान खरीदने या रियल एस्टेट निवेश के लिए चतुर्थेश, मंगल या शुक्र की दशा-अंतर्दशा चुनने का सुझाव दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_19",
+          "chapter": "विवाह, संतान एवं पारिवारिक योग",
+          "topic": "progeny",
+          "planets": [
+            "Ju",
+            "Mo"
+          ],
+          "houses": [
+            5,
+            9
+          ],
+          "title_hi": "संतान सुख एवं संतान द्वारा प्रतिष्ठा योग",
+          "rule_hi": "पंचमेश बली होकर केंद्र-त्रिकोण में हो और गुरु से दृष्ट हो तथा पंचम भाव पाप-पीड़ित न हो तो जातक को योग्य संतान और संतान से सामाजिक गौरव प्राप्त होता है।",
+          "rule_en": "A well-placed 5th lord in Kendra/Trikona aspected by strong Jupiter promises healthy, accomplished progeny.",
+          "conditions_hi": "पंचमेश शुभ राशि में हो, गुरु नीच/अस्त न हो तथा सप्तांश (D-7) कुंडली में भी पंचम भाव बली हो।",
+          "exceptions_hi": "यदि पंचम भाव पर शनि-राहु या केतु का तीव्र प्रभाव हो तो संतान प्राप्ति में चिकित्सा सहायता या विलंब संभव है।",
+          "modern_application_hi": "संतान संबंधी प्रश्नों में केवल लग्न कुंडली नहीं बल्कि गुरु की स्थिति और सप्तांश वर्ग कुंडली का समन्वय करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_20",
+          "chapter": "दारिद्र्य, शकट एवं अरिष्ट योग",
+          "topic": "health",
+          "planets": [
+            "Su",
+            "Mo",
+            "Sa",
+            "Ra"
+          ],
+          "houses": [
+            1,
+            6,
+            8
+          ],
+          "title_hi": "रोग व आधुनिक लाइफस्टाइल तनाव योग",
+          "rule_hi": "लग्नेश का षष्ठेश या अष्टमेश के साथ पाप-पीड़ित होना तथा चंद्रमा पर शनि-राहु का प्रभाव आधुनिक जीवन में तनाव, अनिद्रा, बीपी या क्रॉनिक विकार का संकेत देता है।",
+          "rule_en": "Affliction of Lagna lord by 6th/8th lords with Saturn-Rahu impacting the Moon signals chronic stress, insomnia, or lifestyle ailments.",
+          "conditions_hi": "लग्नेश 6 या 8वें भाव में निर्बल हो तथा चंद्रमा शनि/राहु से युत या दृष्ट हो।",
+          "exceptions_hi": "यदि लग्न या लग्नेश पर बली गुरु की दृष्टि हो तो समय पर निदान और उपचार से शीघ्र स्वास्थ्य लाभ मिलता है।",
+          "modern_application_hi": "स्वास्थ्य परामर्श में चिकित्सा सलाह के साथ-साथ योग, निद्रा अनुशासन और कठिन दशा में नियमित हेल्थ चेकअप की अनुशंसा करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_21",
+          "chapter": "राजयोग एवं केंद्र-त्रिकोण संबंध",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ma",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            10
+          ],
+          "title_hi": "अमला योग से निर्दोष प्रतिष्ठा व सरकारी सम्मान",
+          "rule_hi": "लग्न या चंद्रमा से दशम भाव में केवल नैसर्गिक शुभ ग्रह (गुरु, शुक्र या बली बुध) स्थित हों तो अमला योग जातक को स्वच्छ छवि, स्थायी करियर और राष्ट्रीय सम्मान देता है।",
+          "rule_en": "Only natural benefics in the 10th from Lagna or Moon form Amala Yoga, ensuring ethical reputation and enduring professional honor.",
+          "conditions_hi": "दशम भाव में गुरु, शुक्र या शुभ बुध बिना किसी पाप ग्रह की युति के स्थित हों।",
+          "exceptions_hi": "यदि दशम भाव पर शनि-राहु की तीव्र पाप दृष्टि हो तो कार्यस्थल पर राजनीति से बचना आवश्यक होता है।",
+          "modern_application_hi": "सरकारी सेवा, न्यायपालिका, सीएसआर, ब्रांड रेपुटेशन और पब्लिक डीलिंग करियर के लिए यह अत्यंत शुभ सूचक है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        },
+        {
+          "sutra_id": "MVF_22",
+          "chapter": "योग सिद्धांत एवं बल-विचार",
+          "topic": "dasha",
+          "planets": [
+            "Ju",
+            "Sa",
+            "Me",
+            "Ve"
+          ],
+          "houses": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "title_hi": "योग-फल सक्रियण में महादशा और नवांश बल का नियम",
+          "rule_hi": "कुंडली में कितने भी श्रेष्ठ राजयोग या धनयोग हों, उनका वास्तविक फल तभी मिलता है जब योगकारक ग्रह नवांश में बली हों और उनकी महादशा या अंतर्दशा जीवन के सक्रिय वर्षों में आए।",
+          "rule_en": "Even stellar Raja or Dhana Yogas manifest tangibly only when participating planets are strong in Navamsa and activated during productive Dasha periods.",
+          "conditions_hi": "योग बनाने वाले ग्रह षड्बल व नवांश में नीच/अस्त न हों और उनकी दशा युवावस्था या मध्य आयु में सक्रिय हो।",
+          "exceptions_hi": "यदि योगकारक ग्रह की दशा बाल्यावस्था या वृद्धावस्था में आए तो फल मुख्यतः अंतर्दशा और अनुकूल गोचर में ही सीमित रहता है।",
+          "modern_application_hi": "हर कुंडली विश्लेषण में योग बताने से पहले विंशोत्तरी दशा टाइमलाइन और नवांश बल की जांच को अनिवार्य मानक बनाएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.83552"
+        }
+      ]
+    },
+    {
+      "book_id": "hindu_predictive_astrology",
+      "title_hi": "हिंदू प्रेडिक्टिव एस्ट्रोलॉजी (आधुनिक फलादेश विज्ञान)",
+      "title_en": "Hindu Predictive Astrology",
+      "author_hi": "डॉ. बी.वी. रमन",
+      "author_en": "Dr. B.V. Raman",
+      "category": "modern_vedic_faladesh",
+      "archive_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman",
+      "archive_title": "Hindu Predictive Astrology B. V. Raman",
+      "total_chapters": 12,
+      "summary_hi": "यह ग्रंथ पाराशरी ज्योतिष के संपूर्ण सिद्धांतों—भाव-विचार, आधुनिक व्यवसाय चयन, विवाह-मिलान, रोग-निदान, विदेश प्रवास, विंशोत्तरी दशा और गोचर—को आधुनिक पाठकों व पेशेवर ज्योतिषियों के लिए सुव्यवस्थित रूप में प्रस्तुत करता है। इसमें जन्मकुंडली से व्यावहारिक जीवन-निर्णय लेने की स्पष्ट कार्यप्रणाली दी गई है।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "राशि, ग्रह एवं भाव कारकत्व",
+          "title_en": "Signs, Planets and House Significations",
+          "key_topics_hi": "द्वादश भावों के आधुनिक विषय और ग्रहों के पेशेवर कारकत्व"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "ग्रह बल एवं दृष्टि विचार",
+          "title_en": "Planetary Strength and Aspects",
+          "key_topics_hi": "उच्च-नीच, दिग्वल, नवांश बल और शुभ-अशुभ दृष्टियों का फल"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "title_en": "Determination of Profession and Career",
+          "key_topics_hi": "दशम भाव, दशमेश और नवांश स्वामी से आईटी, सरकारी, मेडिकल व व्यापार चयन"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "वित्तीय स्थिति एवं संपत्ति विचार",
+          "title_en": "Finance, Wealth and Speculation",
+          "key_topics_hi": "द्वितीय, पंचम, नवम व एकादश भाव से आय, बचत और शेयर/निवेश"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "गृह, भूमि एवं वाहन विचार",
+          "title_en": "House, Real Estate and Conveyances",
+          "key_topics_hi": "चतुर्थ भाव से अचल संपत्ति, वाहन और पारिवारिक सुख"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "विवाह, दांपत्य एवं कुंडली मिलान",
+          "title_en": "Marriage, Compatibility and Domestic Harmony",
+          "key_topics_hi": "सप्तम भाव, कुज दोष के वास्तविक परिहार और विवाह काल"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "संतान एवं शिक्षा विचार",
+          "title_en": "Education and Progeny",
+          "key_topics_hi": "चतुर्थ-पंचम भाव से उच्च शिक्षा, प्रतियोगी परीक्षा और संतान योग"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "स्वास्थ्य एवं चिकित्सा ज्योतिष",
+          "title_en": "Health and Medical Astrology",
+          "key_topics_hi": "षष्ठ व अष्टम भाव से अंग-विशेष के रोग और मानसिक स्वास्थ्य"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "विदेश यात्रा एवं प्रवास",
+          "title_en": "Foreign Travel and Overseas Residence",
+          "key_topics_hi": "नवम-द्वादश भाव और जल/चर राशियों से विदेश गमन"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "शत्रु, ऋण एवं मुकदमेबाजी",
+          "title_en": "Debts, Enemies and Litigation",
+          "key_topics_hi": "षष्ठ भाव से ऋण-मुक्ति, कानूनी विवाद और प्रतिस्पर्धा"
+        },
+        {
+          "chapter_num": 11,
+          "title_hi": "विंशोत्तरी दशा एवं अंतर्दशा फल",
+          "title_en": "Vimshottari Dasha and Bhukti Timing",
+          "key_topics_hi": "महादशा-अंतर्दशा द्वारा जीवन की प्रमुख घटनाओं की सटीक समय-गणना"
+        },
+        {
+          "chapter_num": 12,
+          "title_hi": "गोचर एवं साढ़ेसाती विश्लेषण",
+          "title_en": "Transits and Sade Sati Evaluation",
+          "key_topics_hi": "चंद्रमा से शनि-गुरु-राहु गोचर, वेध और अष्टकवर्ग समन्वय"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MVF_23",
+          "chapter": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ju",
+            "Sa"
+          ],
+          "houses": [
+            10
+          ],
+          "title_hi": "दशम भाव से सरकारी नौकरी बनाम कॉर्पोरेट सेवा",
+          "rule_hi": "दशम भाव या दशमेश पर सूर्य और गुरु का शुभ प्रभाव सरकारी सेवा, प्रशासन या पब्लिक सेक्टर की ओर ले जाता है, जबकि बुध-शुक्र-शनि का संयोजन कॉर्पोरेट व तकनीकी क्षेत्र दर्शाता है।",
+          "rule_en": "Sun and Jupiter influencing the 10th house/lord favor government or administrative service, whereas Mercury, Venus, and Saturn point to corporate or technical careers.",
+          "conditions_hi": "लग्न, चंद्र और सूर्य से दशम भाव व दशमेश तथा दशमेश के नवांश स्वामी का बल जांचें।",
+          "exceptions_hi": "यदि सूर्य नीच या राहु से ग्रस्त हो तो सरकारी प्रयास में विलंब होता है और प्राइवेट/कॉन्ट्रैक्ट सेक्टर बेहतर विकल्प बनता है।",
+          "modern_application_hi": "छात्रों को यूपीएससी/पीएससी बनाम एमएनसी करियर के चुनाव में दशमेश के नवांश स्वामी को निर्णायक आधार बनाएं।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_24",
+          "chapter": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "topic": "career",
+          "planets": [
+            "Me",
+            "Ra",
+            "Sa"
+          ],
+          "houses": [
+            5,
+            10,
+            11
+          ],
+          "title_hi": "आईटी, सॉफ्टवेयर और एआई क्षेत्र के आधुनिक ग्रह योग",
+          "rule_hi": "बुध (तर्क व कोडिंग), राहु (नवीन तकनीक व डिजिटल नेटवर्क) और शनि (सिस्टम व इंजीनियरिंग) का पंचम, दशम या एकादश भाव से संबंध आधुनिक आईटी व टेक करियर में उत्कृष्ट सफलता देता है।",
+          "rule_en": "Synergy of Mercury (logic), Rahu (modern technology), and Saturn (systems) linking 5th, 10th, or 11th houses indicates thriving IT, software, and AI careers.",
+          "conditions_hi": "बुध-राहु या शनि-बुध का दशम भाव, दशमेश या दशमांश (D-10) लग्न से शुभ संबंध हो।",
+          "exceptions_hi": "यदि बुध अत्यंत पीड़ित या 8/12 में निर्बल हो तो तकनीकी क्षेत्र में बार-बार जॉब स्विच या बर्नआउट आ सकता है।",
+          "modern_application_hi": "इंजीनियरिंग, कोडिंग, साइबर सिक्योरिटी और एआई करियर चुनने वाले युवाओं की कुंडली में बुध-राहु-शनि त्रयी अवश्य देखें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_25",
+          "chapter": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ma",
+            "Ke",
+            "Ju"
+          ],
+          "houses": [
+            6,
+            8,
+            10
+          ],
+          "title_hi": "मेडिकल, सर्जरी और हेल्थकेयर करियर सूत्र",
+          "rule_hi": "सूर्य (चिकित्सा ज्ञान), मंगल (सर्जरी व रक्त) और केतु (सूक्ष्म निदान) का षष्ठ, अष्टम या दशम भाव से शुभ संबंध डॉक्टर, सर्जन, फार्मा या मेडिकल रिसर्चर बनाता है।",
+          "rule_en": "Sun, Mars, and Ketu connected constructively with the 6th, 8th, or 10th houses indicate success in medicine, surgery, or pharma.",
+          "conditions_hi": "दशमेश का संबंध षष्ठेश या अष्टमेश से शुभ रूप में हो तथा सूर्य-मंगल बली हों।",
+          "exceptions_hi": "यदि मंगल-शनि अशुभ रूप से पीड़ित हों तो मेडिकल प्रवेश परीक्षा में अतिरिक्त प्रयास लग सकते हैं।",
+          "modern_application_hi": "नीट (NEET), सर्जरी, डेंटिस्ट्री, आयुर्वेद और हॉस्पिटल मैनेजमेंट के मार्गदर्शन में इस संयोजन का उपयोग करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_26",
+          "chapter": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "topic": "business",
+          "planets": [
+            "Me",
+            "Ma",
+            "Ju"
+          ],
+          "houses": [
+            3,
+            7,
+            10,
+            11
+          ],
+          "title_hi": "नौकरी बनाम व्यापार एवं स्टार्टअप निर्णय नियम",
+          "rule_hi": "जब सप्तम भाव (व्यापार), तृतीय भाव (साहस/उद्यम) और एकादश भाव (लाभ) षष्ठ भाव (नौकरी) की तुलना में अधिक बली हों तथा बुध मजबूत हो, तो स्वतंत्र व्यवसाय या स्टार्टअप में बड़ी सफलता मिलती है।",
+          "rule_en": "When 3rd, 7th, and 11th houses plus Mercury outweigh the 6th house in strength, independent business or startup ventures outperform salaried jobs.",
+          "conditions_hi": "सप्तमेश व एकादशेश बली हों, तृतीय भाव में शुभ या पराक्रमी ग्रह हों और बुध केंद्र-त्रिकोण में हो।",
+          "exceptions_hi": "यदि द्वादशेश या अष्टमेश सप्तम को पीड़ित करे तो भारी पूंजी लगाकर अकेले व्यापार करने के बजाय साझेदारी या एसेट-लाइट मॉडल अपनाएं।",
+          "modern_application_hi": "कॉर्पोरेट नौकरी छोड़कर स्टार्टअप शुरू करने के इच्छुक क्लाइंट को पहले 7वें बनाम 6ठे भाव का तुलनात्मक बल दिखाएं।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_27",
+          "chapter": "वित्तीय स्थिति एवं संपत्ति विचार",
+          "topic": "wealth",
+          "planets": [
+            "Ju",
+            "Me",
+            "Ve"
+          ],
+          "houses": [
+            2,
+            5,
+            9,
+            11
+          ],
+          "title_hi": "शेयर बाजार, निवेश और स्पेक्युलेशन का सिद्धांत",
+          "rule_hi": "पंचम भाव (निवेश बुद्धि), द्वितीय भाव (संचय) और एकादश भाव (लाभ) के स्वामियों का शुभ संबंध तथा बली बुध-गुरु होने पर ही शेयर बाजार या ट्रेडिंग से स्थायी लाभ होता है।",
+          "rule_en": "Consistent gains from equities or investments require harmonious links among 2nd, 5th, and 11th lords backed by strong Mercury and Jupiter.",
+          "conditions_hi": "पंचमेश और एकादशेश शुभ भाव में हों तथा पंचम पर राहु-केतु का अशुभ ग्रहण न हो।",
+          "exceptions_hi": "यदि पंचम में राहु पीड़ित हो या अष्टमेश-द्वादशेश का संबंध हो तो इंट्राडे ट्रेडिंग और एफएंडओ (F&O) में भारी नुकसान होता है।",
+          "modern_application_hi": "अधिकांश क्लाइंट्स को सट्टेबाजी के बजाय लंबी अवधि के एसआईपी (SIP) और म्यूचुअल फंड की सलाह दें जब पंचम भाव पीड़ित हो।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_28",
+          "chapter": "गृह, भूमि एवं वाहन विचार",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ma",
+            "Ve",
+            "Sa"
+          ],
+          "houses": [
+            4,
+            11
+          ],
+          "title_hi": "स्वयं का घर, फ्लैट और प्रॉपर्टी पंजीकरण का समय",
+          "rule_hi": "चतुर्थेश और मंगल के बली होने पर जातक को अचल संपत्ति का सुख मिलता है; इनकी दशा या चतुर्थ भाव पर गुरु के गोचर में घर खरीदना या निर्माण कार्य पूर्ण होता है।",
+          "rule_en": "Strong 4th lord and Mars ensure real estate ownership, typically materializing during their Dashas or Jupiter's transit influencing the 4th house.",
+          "conditions_hi": "चतुर्थेश केंद्र-त्रिकोण में हो, मंगल नीच न हो और चतुर्थांश (D-4) में चतुर्थ भाव बली हो।",
+          "exceptions_hi": "यदि चतुर्थ में केतु या पीड़ित शनि हो तो घर खरीदने में कानूनी दस्तावेज की जांच अत्यंत सावधानी से करनी चाहिए।",
+          "modern_application_hi": "होम लोन लेने या प्रॉपर्टी बुकिंग से पहले चतुर्थेश व मंगल की अंतर्दशा और गोचर गुरु की दृष्टि का मिलान करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_29",
+          "chapter": "विवाह, दांपत्य एवं कुंडली मिलान",
+          "topic": "marriage",
+          "planets": [
+            "Ma",
+            "Ju",
+            "Ve"
+          ],
+          "houses": [
+            1,
+            2,
+            4,
+            7,
+            8,
+            12
+          ],
+          "title_hi": "कुज दोष (मांगलिक दोष) का वास्तविक विश्लेषण व परिहार",
+          "rule_hi": "लग्न, चंद्र या शुक्र से 1, 2, 4, 7, 8 या 12वें भाव में मंगल होने पर कुज दोष बनता है, किंतु स्वराशि/उच्च मंगल, गुरु की दृष्टि या दोनों कुंडलियों में समान दोष होने पर इसका पूर्ण परिहार हो जाता है।",
+          "rule_en": "Kuja Dosha from Mars in 1, 2, 4, 7, 8, or 12 is neutralized when Mars is in own/exaltation sign, aspected by Jupiter, or balanced in both charts.",
+          "conditions_hi": "मंगल की स्थिति लग्न, चंद्र और शुक्र तीनों से जांचें तथा गुरु की शुभ दृष्टि व राशि बल का परीक्षण करें।",
+          "exceptions_hi": "मेष में लग्न मंगल, वृश्चिक में चतुर्थ, मकर में सप्तम और कर्क में अष्टम मंगल पर दोष का प्रभाव अत्यंत न्यून हो जाता है।",
+          "modern_application_hi": "मांगलिक दोष के नाम पर अच्छे रिश्तों को अनावश्यक रूप से अस्वीकार न करें; पहले शास्त्रीय परिहार नियम लागू करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_30",
+          "chapter": "विवाह, दांपत्य एवं कुंडली मिलान",
+          "topic": "marriage",
+          "planets": [
+            "Sa",
+            "Ve",
+            "Ju"
+          ],
+          "houses": [
+            7
+          ],
+          "title_hi": "विवाह में विलंब और परिपक्व आयु में सुखी दांपत्य",
+          "rule_hi": "सप्तम भाव या सप्तमेश पर शनि की दृष्टि या युति विवाह में विलंब कराती है, किंतु यदि शनि शुभ भाव का स्वामी हो या गुरु की दृष्टि हो तो विलंब के बाद विवाह अत्यंत स्थिर रहता है।",
+          "rule_en": "Saturn's influence on the 7th house or lord delays marriage, yet ensures durability and maturity when Saturn is functional benefic or aspected by Jupiter.",
+          "conditions_hi": "शनि सप्तम भाव में स्थित हो या सप्तमेश/शुक्र को देखे अथवा सप्तमेश शनि की राशि में हो।",
+          "exceptions_hi": "यदि शनि के साथ राहु या नीच मंगल भी सप्तम को पीड़ित करे तो विवाह के लिए अतिरिक्त धैर्य व सही चयन आवश्यक है।",
+          "modern_application_hi": "28 से 34 वर्ष के बीच विवाह के लिए चिंतित जातकों को बताएं कि शनि विवाह रोकता नहीं बल्कि परिपक्व व टिकाऊ साथी देता है।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_31",
+          "chapter": "विवाह, दांपत्य एवं कुंडली मिलान",
+          "topic": "marriage",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            7
+          ],
+          "title_hi": "विवाह-मिलान में गुण-मिलान से ऊपर भाव-साम्य का महत्व",
+          "rule_hi": "अष्टकूट में 18 से अधिक गुण मिलना आवश्यक है, परंतु वास्तविक दांपत्य सुख के लिए दोनों की कुंडली में लग्न-सप्तम बल, शुक्र-गुरु की स्थिति और दशा-संधि का मिलान निर्णायक होता है।",
+          "rule_en": "Beyond Ashtakoota points, lasting marital compatibility depends decisively on 7th house strength, Venus-Jupiter dignity, and non-conflicting Dasha timelines.",
+          "conditions_hi": "नाड़ी, भकूट व गण के साथ-साथ दोनों के सप्तमेश, नवांश और आयुष्य/स्वास्थ्य भाव का तुलनात्मक परीक्षण करें।",
+          "exceptions_hi": "केवल उच्च गुणांक (जैसे 28/36) होने पर भी यदि सप्तम भाव गंभीर रूप से पीड़ित हो तो दांपत्य कलह हो सकता है।",
+          "modern_application_hi": "आधुनिक कपल मैचिंग में गुण-मिलान के साथ करियर तालमेल, मानसिक अनुकूलता (चंद्र-बुध) और संतान योग की भी जांच करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_32",
+          "chapter": "विदेश यात्रा एवं प्रवास",
+          "topic": "foreign",
+          "planets": [
+            "Mo",
+            "Ra",
+            "Sa",
+            "Ve"
+          ],
+          "houses": [
+            3,
+            9,
+            12
+          ],
+          "title_hi": "विदेश में स्थायी निवास (PR) बनाम अल्पकालिक यात्रा",
+          "rule_hi": "जब चतुर्थेश पीड़ित या द्वादश भाव से जुड़ा हो और लग्नेश/नवमेश/द्वादशेश चर या जल राशि में राहु से प्रभावित हों, तो जातक विदेश में स्थायी निवास (PR/Citizenship) प्राप्त करता है।",
+          "rule_en": "Afflicted or 12th-linked 4th lord combined with movable/watery 9th-12th connections and Rahu indicates permanent overseas settlement rather than brief travel.",
+          "conditions_hi": "चतुर्थ भाव पर द्वादशेश या राहु का प्रभाव हो तथा 9वें और 12वें भाव का संबंध बली हो।",
+          "exceptions_hi": "यदि केवल तृतीय व नवम भाव सक्रिय हों और चतुर्थ बली हो तो बार-बार बिजनेस या टूरिस्ट विदेश यात्राएं होती हैं, स्थायी प्रवास नहीं।",
+          "modern_application_hi": "आईईएलटीएस (IELTS), स्टडी वीज़ा और पीआर फाइलिंग के लिए 9वें-12वें भाव और राहु की दशा का सटीक विश्लेषण करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_33",
+          "chapter": "शत्रु, ऋण एवं मुकदमेबाजी",
+          "topic": "litigation",
+          "planets": [
+            "Ma",
+            "Sa",
+            "Ra",
+            "Ju"
+          ],
+          "houses": [
+            6,
+            11
+          ],
+          "title_hi": "कानूनी विवाद, कोर्ट केस और ऋण-मुक्ति का निर्णय",
+          "rule_hi": "षष्ठ भाव बली हो और एकादशेश से शुभ संबंध बनाए तो जातक मुकदमे में विजयी होता है और बैंक ऋण समय पर चुका देता है; इसके विपरीत षष्ठेश का लग्न-द्वादश से अशुभ योग ऋण बढ़ाता है।",
+          "rule_en": "A strong 6th house linked favorably with the 11th grants victory in litigation and debt repayment, while 6th-12th afflictions escalate legal liabilities.",
+          "conditions_hi": "षष्ठ भाव में उपचय बली मंगल या शनि तथा एकादश भाव की मजबूती शत्रु-हंता योग बनाती है।",
+          "exceptions_hi": "यदि षष्ठेश नीच हो और अष्टमेश-द्वादशेश से युत हो तो कोर्ट केस लंबा खिंचता है और समझौता (Settlement) बेहतर रहता है।",
+          "modern_application_hi": "प्रॉपर्टी विवाद, कॉर्पोरेट लिटिगेशन या बड़े बिजनेस लोन से पहले षष्ठेश और गुरु की दशा स्थिति अवश्य जांचें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_34",
+          "chapter": "स्वास्थ्य एवं चिकित्सा ज्योतिष",
+          "topic": "health",
+          "planets": [
+            "Su",
+            "Mo",
+            "Me",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            4,
+            6,
+            8
+          ],
+          "title_hi": "मानसिक तनाव, एंग्ज़ायटी और नींद विकार के ज्योतिषीय संकेत",
+          "rule_hi": "चंद्रमा (मन) और बुध (तंत्रिका तंत्र) जब शनि, राहु या केतु से केंद्र/अष्टम में पीड़ित हों और चतुर्थ भाव कमजोर हो, तो आधुनिक कॉर्पोरेट दबाव में एंग्ज़ायटी व अनिद्रा बढ़ती है।",
+          "rule_en": "Affliction of Moon and Mercury by Saturn or nodes alongside a weak 4th house predisposes natives to anxiety, burnout, and sleep disorders.",
+          "conditions_hi": "क्षीण चंद्रमा पर शनि-राहु की युति या दृष्टि हो तथा बुध अष्टम/द्वादश में पीड़ित हो।",
+          "exceptions_hi": "यदि चंद्रमा शुक्ल पक्ष का बली हो या गुरु की सीधी दृष्टि हो तो जातक मानसिक दबाव से जल्दी उबर जाता है।",
+          "modern_application_hi": "ऐसे जातकों को चिकित्सकीय परामर्श के साथ प्राणायाम, डिजिटल डिटॉक्स और चंद्र-बुध संतुलन की दिनचर्या अपनाने को कहें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_35",
+          "chapter": "स्वास्थ्य एवं चिकित्सा ज्योतिष",
+          "topic": "health",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Su"
+          ],
+          "houses": [
+            5,
+            6,
+            8
+          ],
+          "title_hi": "डायबिटीज, हृदय और पाचन संबंधी जीवनशैली रोग",
+          "rule_hi": "पीड़ित गुरु या शुक्र का षष्ठ-अष्टम से संबंध मधुमेह व हार्मोनल असंतुलन दर्शाता है, जबकि चतुर्थ-पंचम में पीड़ित सूर्य-शनि हृदय या पाचन तंत्र की संवेदनशीलता दिखाते हैं।",
+          "rule_en": "Afflicted Jupiter or Venus linked to 6th/8th houses flags metabolic or hormonal issues, while afflicted Sun-Saturn in 4th/5th signals cardiac or digestive sensitivity.",
+          "conditions_hi": "गुरु/शुक्र 6 या 8वें भाव में पाप-पीड़ित हों अथवा सूर्य चतुर्थ/पंचम में शनि-राहु से ग्रस्त हो।",
+          "exceptions_hi": "लग्नेश बली होने पर अनुशासित आहार और नियमित व्यायाम से रोग गंभीर रूप नहीं लेता।",
+          "modern_application_hi": "ज्योतिषीय निदान को मेडिकल टेस्ट का विकल्प न बनाएं; संवेदनशील दशा में प्रिवेंटिव हेल्थ स्क्रीनिंग की सलाह दें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_36",
+          "chapter": "संतान एवं शिक्षा विचार",
+          "topic": "career",
+          "planets": [
+            "Me",
+            "Ju",
+            "Su"
+          ],
+          "houses": [
+            4,
+            5,
+            9
+          ],
+          "title_hi": "प्रतियोगी परीक्षा (UPSC/JEE/NEET) में सफलता का सूत्र",
+          "rule_hi": "चतुर्थ (बुनियादी शिक्षा), पंचम (मेधा) और षष्ठ (प्रतियोगिता) भावों के स्वामियों का शुभ संबंध तथा परीक्षा काल में अनुकूल महादशा-अंतर्दशा शीर्ष रैंक दिलाती है।",
+          "rule_en": "Harmonious links among 4th, 5th, and 6th lords combined with a supportive Dasha during exam windows yield top competitive exam ranks.",
+          "conditions_hi": "बुध और गुरु बली हों तथा परीक्षा वर्ष में पंचमेश, नवमेश, दशमेश या बली षष्ठेश की अंतर्दशा चल रही हो।",
+          "exceptions_hi": "यदि अष्टमेश या द्वादशेश की अशुभ अंतर्दशा हो तो तैयारी के बावजूद अंतिम चरण में एकाग्रता भंग हो सकती है।",
+          "modern_application_hi": "अभ्यर्थियों को दशा के अनुकूल वर्ष में मुख्य अटेम्प्ट केंद्रित करने और कठिन अंतर्दशा में बैकअप प्लान रखने की सलाह दें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_37",
+          "chapter": "विंशोत्तरी दशा एवं अंतर्दशा फल",
+          "topic": "dasha",
+          "planets": [
+            "Ju",
+            "Sa",
+            "Ra",
+            "Me"
+          ],
+          "houses": [
+            1,
+            5,
+            9,
+            10
+          ],
+          "title_hi": "महादशा स्वामी की अनुमति और अंतर्दशा स्वामी की क्रियान्विति",
+          "rule_hi": "महादशा स्वामी किसी घटना की संभावना और दायरा तय करता है, जबकि अंतर्दशा स्वामी उस घटना को वास्तविक रूप में घटित करता है; दोनों में केंद्र-त्रिकोण संबंध श्रेष्ठ फल देता है।",
+          "rule_en": "The Mahadasha lord sets the overarching promise, while the Antardasha lord executes events; Kendra-Trikona mutuality between them produces peak results.",
+          "conditions_hi": "महादशा और अंतर्दशा स्वामियों के बीच परस्पर 1/7, 5/9 या 3/11 संबंध हो।",
+          "exceptions_hi": "यदि महादशा और अंतर्दशा स्वामी परस्पर 6/8 (षडाष्टक) या 2/12 (द्विर्द्वादश) हों तो प्रगति में अचानक अवरोध या स्थान परिवर्तन आता है।",
+          "modern_application_hi": "करियर स्विच, बड़े निवेश या विवाह के समय निर्धारण में महादशा-अंतर्दशा के आपसी भाव संबंध को हमेशा प्रथम जांचें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_38",
+          "chapter": "विंशोत्तरी दशा एवं अंतर्दशा फल",
+          "topic": "dasha",
+          "planets": [
+            "Sa",
+            "Ve",
+            "Ra"
+          ],
+          "houses": [
+            1,
+            7,
+            10
+          ],
+          "title_hi": "दशा-संधि (महादशा परिवर्तन काल) में सावधानी नियम",
+          "rule_hi": "जब एक महादशा समाप्त होकर नई महादशा प्रारंभ होती है (विशेषतः शुक्र से सूर्य या राहु से गुरु), तो अंतिम 6 माह और प्रारंभिक 6 माह जीवन में बड़े मोड़ और अस्थिरता लाते हैं।",
+          "rule_en": "Dasha Sandhi—the final and opening six months of a Mahadasha transition—frequently triggers major career shifts, relocations, or temporary turbulence.",
+          "conditions_hi": "महादशा परिवर्तन के 6 महीने पहले से 6 महीने बाद तक का समय संधि काल मानें।",
+          "exceptions_hi": "यदि आने वाली महादशा योगकारक ग्रह की हो तो प्रारंभिक उथल-पुथल के बाद बड़ी उन्नति मिलती है।",
+          "modern_application_hi": "दशा-संधि के दौरान अत्यधिक जोखिम वाले कर्ज, बिना सोचे इस्तीफे या बड़े कानूनी टकराव से बचने का मार्गदर्शन दें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_39",
+          "chapter": "गोचर एवं साढ़ेसाती विश्लेषण",
+          "topic": "dasha",
+          "planets": [
+            "Sa",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            2,
+            12
+          ],
+          "title_hi": "शनि की साढ़ेसाती का यथार्थवादी एवं संतुलित मूल्यांकन",
+          "rule_hi": "चंद्रमा से 12वें, 1वें और 2रे भाव में शनि का गोचर साढ़ेसाती कहलाता है, परंतु इसका फल सर्वदा अशुभ नहीं होता; वृषभ, तुला, मकर व कुंभ लग्न और उच्च अष्टकवर्ग बिंदु होने पर यह पदोन्नति भी देती है।",
+          "rule_en": "Saturn's Sade Sati is not uniformly adverse; for Saturn-friendly ascendants or high Ashtakavarga bindus, it often delivers promotions and structural growth.",
+          "conditions_hi": "चंद्र राशि के साथ जन्मकुंडली में शनि का कारकत्व, चल रही महादशा और भिन्नाष्टकवर्ग बिंदु (4+ शुभ) जांचें।",
+          "exceptions_hi": "यदि जन्म चंद्रमा अत्यंत पीड़ित हो और मारक दशा चल रही हो तो साढ़ेसाती में मानसिक दबाव व व्यय अधिक रहता है।",
+          "modern_application_hi": "क्लाइंट को साढ़ेसाती का भय न दिखाएं; इसे अनुशासन, कौशल निर्माण और दीर्घकालिक नींव रखने के काल के रूप में समझाएं।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_40",
+          "chapter": "गोचर एवं साढ़ेसाती विश्लेषण",
+          "topic": "dasha",
+          "planets": [
+            "Ju",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            5,
+            7,
+            9,
+            10,
+            11
+          ],
+          "title_hi": "गुरु और शनि का दोहरा गोचर (Double Transit) घटना-निर्माण",
+          "rule_hi": "जब गोचर गुरु और गोचर शनि दोनों एक साथ किसी भाव या उसके स्वामी (जैसे सप्तम विवाह हेतु या दशम करियर हेतु) पर दृष्टि या स्थिति से प्रभाव डालें, तो उस भाव से जुड़ी बड़ी घटना घटित होती है।",
+          "rule_en": "Simultaneous transit activation of a house or its lord by both Jupiter and Saturn reliably triggers major milestones like marriage, promotion, or home purchase.",
+          "conditions_hi": "गोचर शनि और गोचर गुरु दोनों की दृष्टि या स्थिति लक्ष्य भाव (जैसे 7वां या 10वां) अथवा उसके स्वामी पर हो तथा दशा भी अनुकूल हो।",
+          "exceptions_hi": "यदि जन्मकुंडली में उस घटना का योग या दशा-समर्थन न हो तो केवल गोचर से पूर्ण घटना घटित नहीं होती।",
+          "modern_application_hi": "विवाह, प्रमोशन, संतान या प्रॉपर्टी के सटीक वर्ष की भविष्यवाणी में दशा के साथ गुरु-शनि दोहरे गोचर का अवश्य मिलान करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_41",
+          "chapter": "आजीविका एवं आधुनिक व्यवसाय निर्धारण",
+          "topic": "career",
+          "planets": [
+            "Ve",
+            "Me",
+            "Mo"
+          ],
+          "houses": [
+            3,
+            5,
+            10
+          ],
+          "title_hi": "मीडिया, फिल्म, डिजिटल मार्केटिंग और क्रिएटिव करियर",
+          "rule_hi": "शुक्र (सौंदर्य व कला), बुध (संवाद व मार्केटिंग) और चंद्रमा (जनसंपर्क) का तृतीय, पंचम या दशम भाव से संबंध मीडिया, विज्ञापन, कंटेंट क्रिएशन और ब्रांडिंग में बड़ी लोकप्रियता देता है।",
+          "rule_en": "Venus, Mercury, and Moon energizing the 3rd, 5th, or 10th houses bring visibility and income in media, digital marketing, and creative industries.",
+          "conditions_hi": "तृतीय भाव (मीडिया/संचार) और पंचम भाव (रचनात्मकता) पर शुक्र-बुध का शुभ प्रभाव हो।",
+          "exceptions_hi": "यदि राहु के साथ चंद्रमा अत्यंत पीड़ित हो तो सोशल मीडिया विवाद या अस्थिर लोकप्रियता से सावधान रहना चाहिए।",
+          "modern_application_hi": "इन्फ्लुएंसर, फिल्ममेकर, यूआई/यूएक्स डिजाइनर और डिजिटल एजेंसी के लिए तृतीय-पंचम-दशम संबंध का विश्लेषण करें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_42",
+          "chapter": "वित्तीय स्थिति एवं संपत्ति विचार",
+          "topic": "business",
+          "planets": [
+            "Ve",
+            "Ra",
+            "Me"
+          ],
+          "houses": [
+            7,
+            11,
+            12
+          ],
+          "title_hi": "आयात-निर्यात (Import-Export) और ग्लोबल ई-कॉमर्स योग",
+          "rule_hi": "सप्तमेश (व्यापार) और द्वादशेश (विदेश) का एकादश भाव (लाभ) से संबंध तथा राहु-बुध का बल आयात-निर्यात, ग्लोबल फ्रीलांसिंग या इंटरनेशनल ई-कॉमर्स में उच्च मुनाफा देता है।",
+          "rule_en": "Connection of 7th and 12th lords with the 11th house alongside strong Rahu-Mercury favors import-export, global e-commerce, and remote international clients.",
+          "conditions_hi": "सप्तमेश 12वें या 11वें भाव में हो अथवा द्वादशेश सप्तम/एकादश से शुभ संबंध बनाए।",
+          "exceptions_hi": "यदि 12वें भाव में पाप ग्रह व्यय बढ़ाएं तो फॉरेक्स रिस्क और कस्टम/पेमेंट अनुबंधों में सख्ती रखें।",
+          "modern_application_hi": "विदेशी क्लाइंट्स के साथ आईटी एजेंसी, एक्सपोर्ट बिजनेस या अमेज़न ग्लोबल सेलिंग के लिए यह उत्तम संकेत है।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_43",
+          "chapter": "ग्रह बल एवं दृष्टि विचार",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ma",
+            "Ju",
+            "Me",
+            "Ve",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "दिग्वल (Directional Strength) से करियर की सहज दिशा",
+          "rule_hi": "लग्न में गुरु-बुध, चतुर्थ में चंद्र-शुक्र, सप्तम में शनि और दशम में सूर्य-मंगल को दिग्वल मिलता है, जिससे संबंधित क्षेत्र में जातक को कम प्रयास में अधिक प्रभाव और नेतृत्व प्राप्त होता है।",
+          "rule_en": "Directional strength (Digbala)—Jupiter/Mercury in 1st, Moon/Venus in 4th, Saturn in 7th, Sun/Mars in 10th—grants effortless leverage in those life domains.",
+          "conditions_hi": "संबंधित ग्रह अपने दिग्वल भाव में स्थित हो और शत्रु राशि या अस्त स्थिति में न हो।",
+          "exceptions_hi": "दिग्वलहीन ग्रह (जैसे दशम में शुक्र या चतुर्थ में सूर्य) भी उच्च/स्वराशि होने पर अच्छा फल देते हैं, पर अतिरिक्त श्रम मांगते हैं।",
+          "modern_application_hi": "दशम में सूर्य-मंगल वालों को नेतृत्व/प्रशासन और सप्तम में शनि वालों को साझेदारी/कानूनी कंसल्टिंग में दीर्घकालिक स्थिरता मिलती है।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        },
+        {
+          "sutra_id": "MVF_44",
+          "chapter": "राशि, ग्रह एवं भाव कारकत्व",
+          "topic": "wealth",
+          "planets": [
+            "Ju",
+            "Me",
+            "Ve"
+          ],
+          "houses": [
+            2,
+            11
+          ],
+          "title_hi": "द्वितीयेश-एकादशेश संबंध से आय बनाम संचय संतुलन",
+          "rule_hi": "एकादश भाव आय का और द्वितीय भाव संचय (बैंक बैलेंस) का कारक है; यदि एकादशेश बली हो पर द्वितीयेश पीड़ित हो, तो ऊंची सैलरी के बावजूद बचत नहीं टिकती।",
+          "rule_en": "The 11th governs cash inflow while the 2nd governs savings; a strong 11th with an afflicted 2nd produces high income yet poor capital retention.",
+          "conditions_hi": "द्वितीयेश और एकादशेश दोनों शुभ भाव में हों तथा द्वितीय भाव पर द्वादशेश का अशुभ प्रभाव न हो।",
+          "exceptions_hi": "यदि द्वितीयेश पर गुरु की दृष्टि हो तो मध्य आयु के बाद बचत और परिसंपत्ति निर्माण स्वतः सुधर जाता है।",
+          "modern_application_hi": "हाई-अर्निंग कॉर्पोरेट प्रोफेशनल्स को जिनके पास बचत नहीं रुकती, ऑटो-डेबिट निवेश और द्वितीय भाव के अनुशासन की सलाह दें।",
+          "source_url": "https://archive.org/details/jmbQ_hindu-predictive-astrology-b.-v.-raman"
+        }
+      ]
+    },
+    {
+      "book_id": "muhurtha_electional_astrology",
+      "title_hi": "मुहूर्त अथवा इलेक्शनल एस्ट्रोलॉजी (आधुनिक शुभ मुहूर्त विज्ञान)",
+      "title_en": "Muhurtha or Electional Astrology",
+      "author_hi": "डॉ. बी.वी. रमन",
+      "author_en": "Dr. B.V. Raman",
+      "category": "modern_vedic_faladesh",
+      "archive_url": "https://archive.org/details/in.ernet.dli.2015.128092",
+      "archive_title": "Muhurtha Or Electional Astrology",
+      "total_chapters": 10,
+      "summary_hi": "डॉ. बी.वी. रमन का यह प्रामाणिक मुहूर्त ग्रंथ पंचांग शुद्धि, ताराबल, चंद्रबल और मुहूर्त-लग्न के माध्यम से आधुनिक जीवन के महत्वपूर्ण कार्यों—स्टार्टअप/व्यापार आरंभ, प्रॉपर्टी पंजीकरण, वाहन क्रय, विवाह, विदेश यात्रा, सर्जरी और नौकरी जॉइनिंग—के लिए सटीक शुभ समय चयन की वैज्ञानिक विधि सिखाता है।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "मुहूर्त का महत्व एवं पंचांग के पांच अंग",
+          "title_en": "Fundamentals of Muhurtha and Panchanga",
+          "key_topics_hi": "तिथि, वार, नक्षत्र, योग और करण की शुद्धि"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "ताराबल, चंद्रबल एवं पंचक विचार",
+          "title_en": "Tarabala, Chandrabala and Panchaka",
+          "key_topics_hi": "जन्म नक्षत्र से शुभ तारा, शुभ चंद्रमा और घात चंद्रमा का त्याग"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "मुहूर्त लग्न एवं अष्टम भाव शुद्धि",
+          "title_en": "Electional Lagna and Eighth House Purity",
+          "key_topics_hi": "शुभ लग्न चयन, अष्टम भाव की रिक्तता और केंद्र में शुभ ग्रह"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "विवाह मुहूर्त नियम",
+          "title_en": "Electional Rules for Marriage",
+          "key_topics_hi": "विवाह हेतु गुरु-शुक्र अस्त त्याग, सप्तम-अष्टम शुद्धि और शुभ नक्षत्र"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "गृह-निर्माण, प्रॉपर्टी क्रय एवं गृहप्रवेश",
+          "title_en": "House Construction, Property Purchase and Griha Pravesha",
+          "key_topics_hi": "स्थिर लग्न, भूमि पूजन, फ्लैट रजिस्ट्री और गृहप्रवेश मुहूर्त"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "व्यापार, स्टार्टअप एवं वित्तीय लेनदेन मुहूर्त",
+          "title_en": "Business, Startups and Financial Transactions",
+          "key_topics_hi": "कंपनी पंजीकरण, शॉप ओपनिंग, निवेश और ऋण-मुक्ति मुहूर्त"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "नौकरी जॉइनिंग, शिक्षा एवं करियर मुहूर्त",
+          "title_en": "Employment Joining, Education and Career",
+          "key_topics_hi": "ऑफर लेटर स्वीकार, प्रथम कार्यदिवस और उच्च शिक्षा प्रारंभ"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "वाहन क्रय एवं यात्रा/विदेश गमन मुहूर्त",
+          "title_en": "Vehicles and Travel / Foreign Departure",
+          "key_topics_hi": "नई कार-बाइक डिलीवरी, दिशाशूल और फ्लाइट/वीज़ा यात्रा मुहूर्त"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "चिकित्सा, सर्जरी एवं स्वास्थ्य उपचार मुहूर्त",
+          "title_en": "Medical Treatment and Surgery Timing",
+          "key_topics_hi": "नियोजित ऑपरेशन, औषधि प्रारंभ और अष्टम शुद्धि"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "अभिजीत मुहूर्त एवं आपातकालीन दोष-निवारण",
+          "title_en": "Abhijit Muhurtha and Dosha Neutralization",
+          "key_topics_hi": "अभिजीत काल, गुरु-शुक्र का केंद्र बल और वर्ज्य दोषों का परिहार"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MVF_45",
+          "chapter": "मुहूर्त का महत्व एवं पंचांग के पांच अंग",
+          "topic": "dasha",
+          "planets": [
+            "Mo",
+            "Su",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            8
+          ],
+          "title_hi": "पंचांग शुद्धि के पांच अनिवार्य स्तंभ",
+          "rule_hi": "किसी भी बड़े आधुनिक कार्य के मुहूर्त में रिक्ता तिथि (4, 9, 14), अमावस्या, विष्टि (भद्रा) करण और अशुभ नित्य योग (व्यतिपात, वैधृति) का त्याग कर शुभ तिथि, वार व नक्षत्र चुनें।",
+          "rule_en": "Any major electional chart should avoid Rikta Tithis (4, 9, 14), Amavasya, Vishti (Bhadra) Karana, and adverse Yogas like Vyatipata or Vaidhriti.",
+          "conditions_hi": "शुक्ल पक्ष की 2, 3, 5, 7, 10, 11, 13 तिथियां तथा शुभ नक्षत्र और शुभ करण (बव, बालव, कौलव, तैतिल) चुनें।",
+          "exceptions_hi": "आपातकालीन चिकित्सा या अत्यंत आवश्यक कार्य में अभिजीत मुहूर्त और बली लग्न से सामान्य तिथि दोष शांत हो जाता है।",
+          "modern_application_hi": "कंपनी रजिस्ट्रेशन, एग्रीमेंट साइनिंग या घर की रजिस्ट्री से पहले पंचांग के इन पांचों अंगों की त्वरित जांच अवश्य करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_46",
+          "chapter": "ताराबल, चंद्रबल एवं पंचक विचार",
+          "topic": "dasha",
+          "planets": [
+            "Mo"
+          ],
+          "houses": [
+            1,
+            3,
+            6,
+            7,
+            10,
+            11
+          ],
+          "title_hi": "जन्म नक्षत्र से ताराबल और चंद्रबल की अनिवार्यता",
+          "rule_hi": "मुहूर्त के दिन का नक्षत्र जातक के जन्म नक्षत्र से 2 (संपत्), 4 (क्षेम), 6 (साधक), 8 (मित्र) या 9 (परम मित्र) तारा में हो तथा गोचर चंद्रमा जन्म राशि से 1, 3, 6, 7, 10 या 11वें स्थान पर हो।",
+          "rule_en": "Select a day where the Moon's Nakshatra gives favorable Tarabala (2, 4, 6, 8, 9) and Chandrabala (1, 3, 6, 7, 10, 11 from natal Moon).",
+          "conditions_hi": "ताराबल में 3 (विपत्), 5 (प्रत्यरि) और 7 (वध) तारा तथा चंद्रबल में 4, 8, 12वां चंद्रमा (विशेषतः अष्टम चंद्रमा) त्यागें।",
+          "exceptions_hi": "यदि चंद्रमा शुक्ल पक्ष का बली हो और गुरु से दृष्ट हो तो 4 व 12वें चंद्रमा का दोष कुछ कम होता है, पर अष्टम चंद्रमा सर्वथा त्याज्य है।",
+          "modern_application_hi": "सामान्य पंचांग मुहूर्त के बजाय क्लाइंट के जन्म नक्षत्र व राशि के अनुसार व्यक्तिगत ताराबल-चंद्रबल निकालकर ही डेट दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_47",
+          "chapter": "मुहूर्त लग्न एवं अष्टम भाव शुद्धि",
+          "topic": "dasha",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Me"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            8,
+            10
+          ],
+          "title_hi": "मुहूर्त लग्न की शक्ति और अष्टम भाव की रिक्तता",
+          "rule_hi": "मुहूर्त कुंडली में लग्न और लग्नेश बली हों, केंद्र (1, 4, 7, 10) में शुभ ग्रह हों, उपचय (3, 6, 11) में पाप ग्रह हों तथा अष्टम भाव पूर्णतः रिक्त (शुद्ध) हो तो कार्य निर्विघ्न सफल होता है।",
+          "rule_en": "An ideal electional chart has a strong Lagna, benefics in Kendras, malefics in Upachayas (3, 6, 11), and a completely unoccupied 8th house.",
+          "conditions_hi": "मुहूर्त लग्न के अष्टम भाव में कोई ग्रह न हो तथा लग्नेश अस्त या नीच न हो।",
+          "exceptions_hi": "यदि किसी कारणवश अष्टम भाव खाली न मिल सके तो अष्टमेश स्वराशि में हो और गुरु की दृष्टि लग्न पर हो।",
+          "modern_application_hi": "हर आधुनिक मुहूर्त (स्टार्टअप, विवाह, फ्लैट रजिस्ट्री) में केवल तिथि-नक्षत्र नहीं बल्कि उस समय की लग्न कुंडली बनाकर अष्टम शुद्धि जांचें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_48",
+          "chapter": "व्यापार, स्टार्टअप एवं वित्तीय लेनदेन मुहूर्त",
+          "topic": "business",
+          "planets": [
+            "Me",
+            "Ju",
+            "Ve"
+          ],
+          "houses": [
+            1,
+            7,
+            10,
+            11
+          ],
+          "title_hi": "स्टार्टअप, कंपनी पंजीकरण और नई दुकान का शुभ मुहूर्त",
+          "rule_hi": "नए व्यापार या स्टार्टअप लॉन्च के लिए बुधवार, गुरुवार या शुक्रवार को स्थिर या द्विस्वभाव लग्न, अश्विनी-पुष्य-हस्त-चित्रा-अनुराधा-रेवती नक्षत्र तथा बली बुध व एकादश भाव श्रेष्ठ होता है।",
+          "rule_en": "Launch startups or companies on Wednesday, Thursday, or Friday in fixed/dual Lagna with strong Mercury, 11th house, and auspicious Nakshatras like Pushya or Hasta.",
+          "conditions_hi": "मुहूर्त कुंडली में एकादश भाव (लाभ) में शुभ ग्रह हों, द्वादश भाव (व्यय) रिक्त हो और बुध अस्त न हो।",
+          "exceptions_hi": "मंगलवार और शनिवार को सामान्य खुदरा व्यापार या पार्टनरशिप एग्रीमेंट प्रारंभ करने से बचें (जब तक उद्योग लोहा/मशीनरी न हो)।",
+          "modern_application_hi": "वेबसाइट लाइव करने, जीएसटी/कंपनी इनकॉर्पोरेशन और ऑफिस ओपनिंग के लिए इस नियम से सटीक 2-घंटे का लग्न विंडो दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_49",
+          "chapter": "व्यापार, स्टार्टअप एवं वित्तीय लेनदेन मुहूर्त",
+          "topic": "wealth",
+          "planets": [
+            "Ju",
+            "Me",
+            "Mo"
+          ],
+          "houses": [
+            2,
+            11
+          ],
+          "title_hi": "बैंक लोन लेने और ऋण-मुक्ति (EMI आरंभ) का मुहूर्त",
+          "rule_hi": "ऋण (Loan) कभी भी मंगलवार, संक्रांति या वृद्धि योग में नहीं लेना चाहिए; इसके विपरीत ऋण की पहली किस्त चुकाने के लिए मंगलवार या चर नक्षत्र चुनने से कर्ज जल्दी उतरता है।",
+          "rule_en": "Avoid taking loans on Tuesdays or Sankranti; conversely, starting debt repayment on Tuesday or movable Nakshatras accelerates debt clearance.",
+          "conditions_hi": "लोन समझौता बुधवार, गुरुवार या सोमवार को शुभ तिथि में करें; पुनर्भुगतान (Repayment) की शुरुआत मंगलवार को करें।",
+          "exceptions_hi": "यदि होम लोन या बिजनेस लोन अपरिहार्य हो तो मुहूर्त लग्न के 6ठे व 12वें भाव को शुभ दृष्टि से सुरक्षित रखें।",
+          "modern_application_hi": "होम लोन डिसबर्समेंट और क्रेडिट कार्ड/कर्ज सेटलमेंट के लिए क्लाइंट को यह सरल और व्यावहारिक मुहूर्त नियम बताएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_50",
+          "chapter": "गृह-निर्माण, प्रॉपर्टी क्रय एवं गृहप्रवेश",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ma",
+            "Ju",
+            "Ve"
+          ],
+          "houses": [
+            1,
+            4
+          ],
+          "title_hi": "फ्लैट, प्लॉट रजिस्ट्री और प्रॉपर्टी एग्रीमेंट मुहूर्त",
+          "rule_hi": "भूमि या फ्लैट क्रय व रजिस्ट्रेशन के लिए गुरुवार या शुक्रवार, मृगशिरा-आश्लेषा-मघा-विशाखा-अनुराधा-मूल-रेवती नक्षत्र तथा स्थिर लग्न (वृषभ, सिंह, वृश्चिक, कुंभ) व बली चतुर्थ भाव उत्तम होता है।",
+          "rule_en": "Property registration succeeds best on Thursday or Friday in a fixed Lagna with a strong 4th house and supportive Nakshatras like Mrigashira, Anuradha, or Revati.",
+          "conditions_hi": "मुहूर्त लग्न स्थिर राशि में हो, चतुर्थेश व मंगल बली हों तथा अष्टम भाव शुद्ध हो।",
+          "exceptions_hi": "गुरु-शुक्र अस्त काल में नए मकान का गृहप्रवेश वर्जित है, हालांकि केवल कानूनी रजिस्ट्री आवश्यक होने पर बली लग्न में की जा सकती है।",
+          "modern_application_hi": "रियल एस्टेट बायर्स को सेल-डीड साइनिंग और पज़ेशन (Handover) के लिए अलग-अलग स्थिर लग्न मुहूर्त दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_51",
+          "chapter": "गृह-निर्माण, प्रॉपर्टी क्रय एवं गृहप्रवेश",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            4,
+            8
+          ],
+          "title_hi": "गृहप्रवेश मुहूर्त के अनिवार्य शास्त्रीय नियम",
+          "rule_hi": "नए घर में प्रवेश के लिए उत्तरायण के माघ, फाल्गुन, वैशाख या ज्येष्ठ मास, स्थिर लग्न, रोहिणी-मृगशिरा-उत्तराफाल्गुनी-चित्रा-अनुराधा-उत्तराषाढ़ा-उत्तराभाद्रपद-रेवती नक्षत्र तथा गुरु-शुक्र का उदय होना आवश्यक है।",
+          "rule_en": "Griha Pravesha requires fixed Lagna, bright Jupiter and Venus (non-combust), pure 8th house, and stable Nakshatras like Rohini, Mrigashira, or Uttara trio.",
+          "conditions_hi": "गृहप्रवेश के दिन मंगलवार व रविवार का त्याग करें, कलश व वास्तु शांति करें तथा दंपति का चंद्रबल शुद्ध हो।",
+          "exceptions_hi": "किराए के मकान या पुराने खरीदे घर में प्रवेश (जीर्ण गृहप्रवेश) के लिए मासादि नियम कुछ शिथिल होते हैं, पर ताराबल व अष्टम शुद्धि आवश्यक है।",
+          "modern_application_hi": "नए फ्लैट में शिफ्ट होने वाले परिवारों को नूतन बनाम किराए/रीसेल गृहप्रवेश का स्पष्ट अंतर समझाकर व्यावहारिक मुहूर्त दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_52",
+          "chapter": "वाहन क्रय एवं यात्रा/विदेश गमन मुहूर्त",
+          "topic": "property_vehicle",
+          "planets": [
+            "Ve",
+            "Mo",
+            "Me"
+          ],
+          "houses": [
+            1,
+            4
+          ],
+          "title_hi": "नई कार, बाइक या कमर्शियल वाहन डिलीवरी मुहूर्त",
+          "rule_hi": "नया वाहन खरीदने या शोरूम से घर लाने के लिए सोमवार, बुधवार, गुरुवार या शुक्रवार को चर लग्न, अश्विनी-पुनर्वसु-पुष्य-हस्त-स्वाति-श्रवण-धनिष्ठा-शतभिषा-रेवती नक्षत्र तथा बली शुक्र श्रेष्ठ होता है।",
+          "rule_en": "Take delivery of new vehicles on Monday, Wednesday, Thursday, or Friday in movable Lagna with strong Venus and Nakshatras like Ashwini, Pushya, Swati, or Shravana.",
+          "conditions_hi": "वाहन मुहूर्त में चौथा भाव और शुक्र पाप-पीड़ित न हों तथा भद्रा व राहुकाल का त्याग करें।",
+          "exceptions_hi": "शनिवार को निजी यात्री वाहन लेने से बचें; यदि बुकिंग पहले हो चुकी हो तो डिलीवरी का समय शुभ मुहूर्त में तय कराएं।",
+          "modern_application_hi": "कार या टू-व्हीलर डिलीवरी के लिए राहुकाल से बचकर चर लग्न और शुभ होरा (शुक्र/बुध/गुरु) का चयन कराएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_53",
+          "chapter": "वाहन क्रय एवं यात्रा/विदेश गमन मुहूर्त",
+          "topic": "foreign",
+          "planets": [
+            "Mo",
+            "Me",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            3,
+            9,
+            12
+          ],
+          "title_hi": "विदेश यात्रा, फ्लाइट प्रस्थान और वीज़ा इंटरव्यू मुहूर्त",
+          "rule_hi": "लंबी या विदेशी यात्रा के लिए अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, अनुराधा, श्रवण, धनिष्ठा या रेवती नक्षत्र, शुभ चंद्रबल तथा प्रस्थान के समय योगिनी व दिशाशूल का ध्यान रखना चाहिए।",
+          "rule_en": "International travel and visa appointments thrive under Ashwini, Pushya, Hasta, Anuradha, or Shravana Nakshatras with favorable Chandrabala and safe directional timing.",
+          "conditions_hi": "मुहूर्त लग्न के सप्तम (यात्रा मार्ग) और अष्टम (विघ्न) भाव में पाप ग्रह न हों तथा लग्नेश बली हो।",
+          "exceptions_hi": "यदि फ्लाइट का समय निश्चित हो और बदला न जा सके, तो घर से प्रस्थान (प्रस्थान-मुहूर्त) शुभ समय में करके यात्रा आरंभ करें।",
+          "modern_application_hi": "स्टडी वीज़ा, ऑनसाइट फ्लाइट या इंटरनेशनल बिजनेस ट्रिप में घर से निकलने का शुभ प्रस्थान समय देना अत्यंत उपयोगी रहता है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_54",
+          "chapter": "नौकरी जॉइनिंग, शिक्षा एवं करियर मुहूर्त",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Ju",
+            "Me"
+          ],
+          "houses": [
+            1,
+            10,
+            11
+          ],
+          "title_hi": "नई नौकरी जॉइनिंग और ऑफर लेटर स्वीकार मुहूर्त",
+          "rule_hi": "नई नौकरी का प्रथम कार्यदिवस या पदभार ग्रहण करने के लिए सोमवार, बुधवार, गुरुवार या शुक्रवार, पुष्य-हस्त-अश्विनी-अभिजीत-श्रवण-रोहिणी नक्षत्र तथा मुहूर्त लग्न में बली दशमेश उत्तम होता है।",
+          "rule_en": "Join a new job or accept an offer on Monday, Wednesday, Thursday, or Friday during Pushya, Hasta, Rohini, or Shravana with a strong 10th house.",
+          "conditions_hi": "दशम भाव में शुभ ग्रह हों या दशमेश केंद्र-त्रिकोण में हो तथा रिक्ता तिथि व अष्टम चंद्रमा न हो।",
+          "exceptions_hi": "यदि कंपनी की जॉइनिंग डेट निश्चित हो तो ईमेल द्वारा ऑफर स्वीकृति या लैपटॉप/कार्य आरंभ का समय शुभ होरा में चुनें।",
+          "modern_application_hi": "आईटी व कॉर्पोरेट प्रोफेशनल्स को ऑफर लेटर साइन करने और पहले दिन लॉगिन करने का शुभ समय बताएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_55",
+          "chapter": "नौकरी जॉइनिंग, शिक्षा एवं करियर मुहूर्त",
+          "topic": "career",
+          "planets": [
+            "Me",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            4,
+            5
+          ],
+          "title_hi": "उच्च शिक्षा, कोडिंग/कोर्स प्रवेश और परीक्षा फॉर्म मुहूर्त",
+          "rule_hi": "नए शैक्षणिक पाठ्यक्रम, कोचिंग, रिसर्च या विद्यारंभ के लिए बुधवार या गुरुवार, हस्त-पुनर्वसु-पुष्य-स्वाति-श्रवण-अश्विनी नक्षत्र तथा बली बुध व पंचम भाव शुभ परिणाम देते हैं।",
+          "rule_en": "Begin higher education, courses, or exam applications on Wednesday or Thursday under Hasta, Pushya, or Punarvasu with strong Mercury and 5th house.",
+          "conditions_hi": "मुहूर्त लग्न में पंचम व नवम भाव शुभ हों तथा बुध अस्त या वक्री होकर पीड़ित न हो।",
+          "exceptions_hi": "प्रतियोगी परीक्षा की अंतिम तिथि निकट होने पर अभिजीत मुहूर्त में आवेदन जमा करना सुरक्षित विकल्प है।",
+          "modern_application_hi": "विदेशी विश्वविद्यालय आवेदन, पीएचडी पंजीकरण और नई स्किल सीखने की शुरुआत इस मुहूर्त से कराएं।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_56",
+          "chapter": "विवाह मुहूर्त नियम",
+          "topic": "marriage",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Mo"
+          ],
+          "houses": [
+            1,
+            7,
+            8
+          ],
+          "title_hi": "विवाह मुहूर्त में सप्तम व अष्टम भाव की पूर्ण शुद्धि",
+          "rule_hi": "विवाह के गोधूलि या स्थिर/द्विस्वभाव लग्न में सप्तम भाव (दांपत्य) और अष्टम भाव (मांगल्य/आयुष्य) पूर्णतः पाप ग्रहों से मुक्त होने चाहिए तथा गुरु-शुक्र का उदय होना अनिवार्य है।",
+          "rule_en": "A marriage electional chart demands completely unafflicted 7th and 8th houses, non-combust Jupiter and Venus, and auspicious lunar-nakshatra alignment.",
+          "conditions_hi": "रोहिणी, मृगशिरा, मघा, उत्तराफाल्गुनी, हस्त, स्वाति, अनुराधा, मूल, उत्तराषाढ़ा, उत्तराभाद्रपद या रेवती नक्षत्र तथा वर-वधू दोनों का शुद्ध ताराबल-चंद्रबल।",
+          "exceptions_hi": "यदि किसी अपरिहार्य स्थिति में सप्तम में ग्रह हो तो वह केवल बली शुभ ग्रह (गुरु/शुक्र) न होकर रिक्त होना ही सर्वाधिक श्रेष्ठ माना गया है।",
+          "modern_application_hi": "डेस्टिनेशन या कोर्ट मैरिज में भी फेरे या रजिस्ट्रेशन साइनिंग का समय सप्तम-अष्टम शुद्धि देखकर ही निर्धारित करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_57",
+          "chapter": "विवाह मुहूर्त नियम",
+          "topic": "marriage",
+          "planets": [
+            "Mo",
+            "Su",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            7,
+            11
+          ],
+          "title_hi": "विवाह में त्रिबल शुद्धि (गुरु, सूर्य व चंद्र बल)",
+          "rule_hi": "विवाह मुहूर्त में वधू के लिए गुरुबल, वर के लिए सूर्यबल और दोनों के लिए चंद्रबल की शुद्धि आवश्यक होती है; 4, 8 या 12वें स्थान में अशुभ होने पर पूजा-परिहार या समय परिवर्तन करें।",
+          "rule_en": "Marriage timing requires Tribala Shuddhi: supportive transit Jupiter for the bride, Sun for the groom, and Moon for both partners.",
+          "conditions_hi": "गोचर गुरु वधू की जन्म राशि से 2, 5, 7, 9 या 11वें स्थान पर तथा गोचर सूर्य वर की राशि से 3, 6, 10 या 11वें स्थान पर हो।",
+          "exceptions_hi": "1, 3, 6 या 10वें स्थान का गुरु सामान्यतः पूजन-शांति के साथ ग्राह्य माना जाता है, पर 4, 8, 12वां गुरु व चंद्रमा त्याज्य है।",
+          "modern_application_hi": "विवाह की तिथि तय करते समय केवल पंचांग के सामान्य सावे न देखकर वर-वधू की त्रिबल शुद्धि अनिवार्यतः जांचें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_58",
+          "chapter": "चिकित्सा, सर्जरी एवं स्वास्थ्य उपचार मुहूर्त",
+          "topic": "health",
+          "planets": [
+            "Ma",
+            "Su",
+            "Mo",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            6,
+            8
+          ],
+          "title_hi": "नियोजित सर्जरी (Elective Surgery) और उपचार प्रारंभ मुहूर्त",
+          "rule_hi": "नियोजित ऑपरेशन के लिए मंगलवार या शनिवार (शस्त्र क्रिया हेतु बली मंगल) अथवा शुभ वार चुनते समय मुहूर्त लग्न का अष्टम भाव खाली हो, लग्नेश बली हो और जिस अंग की सर्जरी है उस राशि में चंद्रमा न हो।",
+          "rule_en": "For elective surgery, ensure an empty 8th house, strong Lagna lord, favorable Mars, and avoid the Moon transiting the zodiac sign ruling the operated body part.",
+          "conditions_hi": "मुहूर्त कुंडली में लग्न पर गुरु की दृष्टि हो, अष्टम भाव रिक्त हो और अष्टम चंद्रमा न हो।",
+          "exceptions_hi": "आपातकालीन (Emergency) सर्जरी में मुहूर्त की प्रतीक्षा न करें—जीवन रक्षा सर्वोपरि है।",
+          "modern_application_hi": "केवल वैकल्पिक/नियोजित सर्जरी (जैसे ऑर्थोपेडिक, कैटरैक्ट या प्लांड सी-सेक्शन) में ही इस मुहूर्त नियम का उपयोग करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_59",
+          "chapter": "चिकित्सा, सर्जरी एवं स्वास्थ्य उपचार मुहूर्त",
+          "topic": "health",
+          "planets": [
+            "Mo",
+            "Ju",
+            "Su"
+          ],
+          "houses": [
+            1,
+            6
+          ],
+          "title_hi": "नई औषधि या दीर्घकालिक थेरेपी प्रारंभ करने का मुहूर्त",
+          "rule_hi": "दीर्घकालिक रोग की नई दवा या थेरेपी सोमवार, बुधवार, गुरुवार या शुक्रवार को अश्विनी, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाति, अनुराधा, श्रवण या रेवती नक्षत्र में प्रारंभ करने से शीघ्र लाभ होता है।",
+          "rule_en": "Starting chronic medication or therapy on Monday, Wednesday, Thursday, or Friday under healing Nakshatras like Ashwini, Pushya, or Hasta aids recovery.",
+          "conditions_hi": "रिक्ता तिथि और रोगी के लिए अष्टम चंद्रमा का त्याग कर शुभ चर या क्षिप्र नक्षत्र चुनें।",
+          "exceptions_hi": "आपात स्थिति या डॉक्टर द्वारा तुरंत निर्धारित दवा में किसी भी मुहूर्त की प्रतीक्षा नहीं करनी चाहिए।",
+          "modern_application_hi": "आयुर्वेदिक रसायन, फिजियोथेरेपी या क्रॉनिक केयर प्रोग्राम की शुरुआत के लिए यह शुभ समय मार्गदर्शन दें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_60",
+          "chapter": "व्यापार, स्टार्टअप एवं वित्तीय लेनदेन मुहूर्त",
+          "topic": "litigation",
+          "planets": [
+            "Ma",
+            "Su",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            6,
+            11
+          ],
+          "title_hi": "कानूनी केस दायर करने और कॉन्ट्रैक्ट विवाद मुहूर्त",
+          "rule_hi": "न्यायालय में याचिका दायर करने या कानूनी नोटिस भेजने के लिए जब मुहूर्त लग्न (वादी) सप्तम भाव (प्रतिवादी) से अधिक बली हो तथा षष्ठ-एकादश भाव मजबूत हों, तो पक्ष प्रबल रहता है।",
+          "rule_en": "When filing a lawsuit or legal claim, choose an electional chart where the 1st house (plaintiff) and 6th/11th houses clearly overpower the 7th house (opponent).",
+          "conditions_hi": "लग्नेश उच्च, स्वराशि या केंद्र में हो तथा सप्तमेश कमजोर या 6, 8, 12वें भाव में हो।",
+          "exceptions_hi": "यदि समझौता (Out-of-court settlement) करना हो तो तुला या शुभ द्विस्वभाव लग्न और गुरु-बुध का केंद्र बल चुनें।",
+          "modern_application_hi": "वकील से फाइलिंग डेट तय करते समय वादी के लग्न बल और सप्तम के सापेक्ष बल का उपयोग करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_61",
+          "chapter": "अभिजीत मुहूर्त एवं आपातकालीन दोष-निवारण",
+          "topic": "dasha",
+          "planets": [
+            "Su",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            10
+          ],
+          "title_hi": "अभिजीत मुहूर्त: सर्वदोष निवारक मध्याह्न काल",
+          "rule_hi": "स्थानीय सूर्योदय और सूर्यास्त के ठीक मध्य (मध्याह्न) से लगभग 24 मिनट पहले और 24 मिनट बाद का समय अभिजीत मुहूर्त कहलाता है, जो अधिकांश सामान्य पंचांग दोषों को शांत करता है।",
+          "rule_en": "Abhijit Muhurtha—roughly 24 minutes before and after local solar noon—neutralizes most ordinary Panchanga defects for urgent modern tasks.",
+          "conditions_hi": "स्थानीय सूर्योदय-सूर्यास्त के आधार पर सटीक अभिजीत समय निकालें (प्रायः 11:45 AM से 12:30 PM के आसपास)।",
+          "exceptions_hi": "बुधवार को अभिजीत मुहूर्त में दक्षिण दिशा की यात्रा या अत्यंत बड़े स्थायी संस्कार (जैसे विवाह) करने से बचना चाहिए।",
+          "modern_application_hi": "अर्जेंट कॉन्ट्रैक्ट साइनिंग, इंटरव्यू शेड्यूलिंग या ऑनलाइन पेमेंट/बुकिंग के लिए अभिजीत मुहूर्त सबसे व्यावहारिक उपाय है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_62",
+          "chapter": "अभिजीत मुहूर्त एवं आपातकालीन दोष-निवारण",
+          "topic": "dasha",
+          "planets": [
+            "Ju",
+            "Ve",
+            "Me"
+          ],
+          "houses": [
+            1,
+            4,
+            7,
+            10
+          ],
+          "title_hi": "केंद्र में बली गुरु द्वारा लाख दोषों का शमन",
+          "rule_hi": "मुहूर्त लग्न के केंद्र (विशेषतः लग्न भाव) में स्वराशि, उच्च या मित्र राशि का बली गुरु स्थित हो तो वह अनजाने में हुए छोटे पंचांग दोषों को निष्प्रभावी कर देता है।",
+          "rule_en": "A strong Jupiter placed in the electional Lagna or Kendra neutralizes numerous minor Panchanga blemishes and stabilizes the undertaking.",
+          "conditions_hi": "गुरु वक्री-अस्त-नीच न होकर लग्न, चतुर्थ या दशम भाव में शुभ दृष्टि सहित स्थित हो।",
+          "exceptions_hi": "यह नियम अष्टम चंद्रमा या गुरु-शुक्र अस्त जैसे मुख्य महादोषों का पूर्ण विकल्प नहीं है, केवल मध्यम दोषों को शांत करता है।",
+          "modern_application_hi": "जब क्लाइंट के पास तारीख बदलने का विकल्प न हो, तो उस दिन का वह लग्न चुनें जिसमें गुरु लग्न या केंद्र में आए।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_63",
+          "chapter": "ताराबल, चंद्रबल एवं पंचक विचार",
+          "topic": "business",
+          "planets": [
+            "Mo",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            8,
+            12
+          ],
+          "title_hi": "पंचक काल का वास्तविक दायरा और आधुनिक भ्रम निवारण",
+          "rule_hi": "धनिष्ठा के उत्तरार्ध से रेवती नक्षत्र तक पांच दिनों का पंचक केवल कुछ विशिष्ट कार्यों (दक्षिण यात्रा, छत ढलाई, ईंधन/लकड़ी संग्रह, शैया निर्माण) में वर्जित है, सभी आधुनिक कार्यों में नहीं।",
+          "rule_en": "Panchaka (latter half of Dhanishta through Revati) restricts only specific actions like roof-casting or southern travel—not routine business, tech, or financial tasks.",
+          "conditions_hi": "पंचक के दौरान घर की छत डलवाना, दक्षिण दिशा की यात्रा और अग्नि/ईंधन संबंधी बड़े भंडारण से बचें।",
+          "exceptions_hi": "नौकरी जॉइनिंग, शिक्षा, वाहन क्रय, ऑनलाइन व्यापार और कई शुभ अनुष्ठानों में पंचक बाधक नहीं होता यदि ताराबल शुभ हो।",
+          "modern_application_hi": "पंचक के नाम पर अनावश्यक भय दूर करें और केवल शास्त्रीय रूप से वर्जित पांच कार्यों में ही सावधानी रखने को कहें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_64",
+          "chapter": "व्यापार, स्टार्टअप एवं वित्तीय लेनदेन मुहूर्त",
+          "topic": "wealth",
+          "planets": [
+            "Ve",
+            "Ju",
+            "Me"
+          ],
+          "houses": [
+            1,
+            2,
+            11
+          ],
+          "title_hi": "शेयर निवेश, डीमैट और बड़ी खरीदारी के लिए पुष्य योग",
+          "rule_hi": "गुरुवार या रविवार को पुष्य नक्षत्र (गुरु-पुष्य / रवि-पुष्य) पड़ने पर स्वर्ण, प्रॉपर्टी टोकन, म्यूचुअल फंड या दीर्घकालिक निवेश प्रारंभ करना अत्यंत स्थिर और लाभदायक माना जाता है।",
+          "rule_en": "Guru-Pushya and Ravi-Pushya Yogas are premier electional windows for gold purchase, property booking, and long-term wealth investments.",
+          "conditions_hi": "पुष्य नक्षत्र के साथ शुभ लग्न (स्थिर लग्न) और जातक का अनुकूल ताराबल हो।",
+          "exceptions_hi": "पुष्य नक्षत्र विवाह संस्कार के लिए वर्जित माना गया है, किंतु वित्तीय निवेश, व्यापार और शिक्षा के लिए सर्वश्रेष्ठ है।",
+          "modern_application_hi": "नए वित्तीय वर्ष के निवेश, गोल्ड बॉन्ड या बिजनेस अकाउंट ओपनिंग के लिए गुरु-पुष्य मुहूर्त की अनुशंसा करें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_65",
+          "chapter": "मुहूर्त का महत्व एवं पंचांग के पांच अंग",
+          "topic": "career",
+          "planets": [
+            "Su",
+            "Mo",
+            "Ma",
+            "Me",
+            "Ju",
+            "Ve",
+            "Sa"
+          ],
+          "houses": [
+            1,
+            10
+          ],
+          "title_hi": "आधुनिक त्वरित निर्णय हेतु ग्रह होरा (Planetary Hora) चयन",
+          "rule_hi": "जब पूरी तारीख चुनना संभव न हो, तो कार्य के कारक ग्रह की होरा—करियर/सरकारी कार्य हेतु सूर्य, टेक/ईमेल/डील हेतु बुध, वित्त/प्रबंधन हेतु गुरु और क्रिएटिव/लग्ज़री हेतु शुक्र की होरा—चुनें।",
+          "rule_en": "When dates are fixed, align key actions with the matching Planetary Hora: Sun for authority, Mercury for tech/deals, Jupiter for finance, and Venus for creative launches.",
+          "conditions_hi": "स्थानीय सूर्योदय से प्रत्येक 1 घंटे की होरा गणना कर शुभ ग्रह की होरा चुनें और राहुकाल को छोड़ दें।",
+          "exceptions_hi": "यदि उस दिन अष्टम चंद्रमा हो तो होरा केवल सहायक कवच है, बड़े स्थायी अनुबंध अगले दिन करना बेहतर है।",
+          "modern_application_hi": "इंटरव्यू कॉल, पिच-डेक भेजने, टेंडर सबमिशन और क्लाइंट मीटिंग के लिए होरा चयन अत्यंत तेज़ व प्रभावी तकनीक है।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        },
+        {
+          "sutra_id": "MVF_66",
+          "chapter": "मुहूर्त लग्न एवं अष्टम भाव शुद्धि",
+          "topic": "marriage",
+          "planets": [
+            "Mo",
+            "Ve",
+            "Ju"
+          ],
+          "houses": [
+            1,
+            7
+          ],
+          "title_hi": "कर्तरी दोष त्याग और शुभ मध्यता (शुभ-कर्तरी) का लाभ",
+          "rule_hi": "मुहूर्त लग्न के 12वें और 2रे भाव में पाप ग्रह (पाप-कर्तरी) होने से कार्य में आरंभ से ही अड़चन आती है, जबकि दोनों ओर शुभ ग्रह (शुभ-कर्तरी) कार्य को सहज सुरक्षा व वृद्धि देते हैं।",
+          "rule_en": "Avoid Papa-Kartari (malefics flanking the 12th and 2nd from electional Lagna); instead, seek Shubha-Kartari for smooth protection and growth.",
+          "conditions_hi": "मुहूर्त लग्न से द्वितीय और द्वादश भाव में शनि-मंगल-राहु-केतु की घेराबंदी न हो।",
+          "exceptions_hi": "यदि लग्न में ही बली गुरु या शुक्र स्थित हों तो पाप-कर्तरी का दुष्प्रभाव काफी हद तक कम हो जाता है।",
+          "modern_application_hi": "विवाह, गृहप्रवेश और कंपनी लॉन्च का लग्न फाइनल करते समय 12वें व 2रे भाव की स्थिति एक बार अवश्य जांचें।",
+          "source_url": "https://archive.org/details/in.ernet.dli.2015.128092"
+        }
+      ]
+    }
+  ],
+  "total_books": 3,
+  "total_chapters": 32,
+  "total_sutras": 66
+}

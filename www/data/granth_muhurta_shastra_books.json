@@ -1,0 +1,3071 @@
+{
+  "collection": "muhurta_shastra",
+  "books": [
+    {
+      "book_id": "muhurta_chintamani",
+      "title_hi": "मुहूर्त चिंतामणि",
+      "title_en": "Muhurta Chintamani",
+      "author_hi": "आचार्य राम दैवज्ञ",
+      "author_en": "Acharya Rama Daivajna",
+      "category": "muhurta_shastra",
+      "archive_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi",
+      "archive_title": "Muhurta Chintamani Kedar Datt Joshi",
+      "total_chapters": 14,
+      "summary_hi": "आचार्य राम दैवज्ञ द्वारा काशी में शक संवत् 1522 में रचित 'मुहूर्त चिंतामणि' वैदिक मुहूर्त शास्त्र का सर्वाधिक प्रामाणिक एवं सर्वमान्य ग्रंथ है। इसमें शुभाशुभ योग, नक्षत्र-विचार, संस्कार, विवाह, यात्रा, वास्तु और गृहप्रवेश सहित कुल 14 प्रकरणों में व्यवहारिक मुहूर्त के नियम सरल एवं सुस्पष्ट रूप से प्रतिपादित हैं। उत्तर भारत के पंचांगों और पारंपरिक ज्योतिषीय निर्णय में इसे मुख्य आधार ग्रंथ माना जाता है।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "शुभाशुभ प्रकरण",
+          "title_en": "Shubhashubha Prakarana",
+          "key_topics_hi": "तिथि संज्ञा व स्वामी, सिद्ध व दग्ध योग, सर्वार्थ सिद्धि योग, रवि योग, यमघंटक, भद्रा (विष्टि) मुख-पुच्छ व वास, गुरु-शुक्र अस्त व सिंहस्थ गुरु दोष, कालहोरा"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "नक्षत्र प्रकरण",
+          "title_en": "Nakshatra Prakarana",
+          "key_topics_hi": "28 नक्षत्रों के देवता व संज्ञाएं (ध्रुव, चर, उग्र, मिश्र, क्षिप्र, मृदु, तीक्ष्ण), वस्त्र-आभूषण धारण, क्रय-विक्रय व दुकान आरंभ, वाहन/अश्व कर्म, सेवा आरंभ, ऋण व द्रव्य प्रयोग, पंचक, त्रिपुष्कर-द्विपुष्कर, अभुक्त मूल"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "संक्रान्ति प्रकरण",
+          "title_en": "Sankranti Prakarana",
+          "key_topics_hi": "सूर्य संक्रांति का पुण्यकाल, संक्रांति के भेद (ध्वांक्षी, घोरा आदि), संक्रांति में दान-स्नान व शुभ कार्य निषेध"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "गोचर प्रकरण",
+          "title_en": "Gochar Prakarana",
+          "key_topics_hi": "जन्म राशि से नवग्रहों का गोचर फल, वेध व विपरीत वेध विचार, चंद्रबल व ताराबल का गोचरीय प्रभाव, स्वर्ण-रजत-ताम्र-लौह पाद"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "संस्कार प्रकरण",
+          "title_en": "Sanskar Prakarana",
+          "key_topics_hi": "गर्भाधान, पुंसवन, सीमंतोन्नयन, जातकर्म, नामकरण, निष्क्रमण, अन्नप्राशन, चूड़ाकर्म (मुंडन), कर्णवेध, विद्यारंभ, उपनयन व समावर्तन मुहूर्त"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "विवाह प्रकरण",
+          "title_en": "Vivah Prakarana",
+          "key_topics_hi": "विवाह मास, तिथि, वार, नक्षत्र, गुरु-शुक्र-चंद्र बल, अष्टकूट गुण मिलान, नाड़ी व भकूट दोष परिहार, विवाह लग्न व दश महादोष विचार"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "वधूप्रवेश प्रकरण",
+          "title_en": "Vadhu Pravesh Prakarana",
+          "key_topics_hi": "विवाह उपरांत नववधू का वर के गृह में प्रथम प्रवेश, शुभ तिथि, वार, नक्षत्र व लग्न विचार"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "द्विरागमन प्रकरण",
+          "title_en": "Dviragamana Prakarana",
+          "key_topics_hi": "गौना अथवा द्विरागमन के शुभ मास, तिथि, नक्षत्र, शुक्र सम्मुख विचार एवं वर्जित काल"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "अग्न्याधान प्रकरण",
+          "title_en": "Agnyadhana Prakarana",
+          "key_topics_hi": "श्रौत एवं स्मार्त अग्न्याधान, यज्ञ-अग्नि स्थापना हेतु शुभ मास, पक्ष, नक्षत्र व अग्निवास विचार"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "राजाभिषेक प्रकरण",
+          "title_en": "Rajabhisheka Prakarana",
+          "key_topics_hi": "राज्याभिषेक, उच्च पद-ग्रहण व अधिकार प्राप्ति हेतु शुभ तिथि, नक्षत्र, वार व स्थिर लग्न"
+        },
+        {
+          "chapter_num": 11,
+          "title_hi": "यात्रा प्रकरण",
+          "title_en": "Yatra Prakarana",
+          "key_topics_hi": "यात्रा हेतु शुभ तिथि-वार-नक्षत्र, दिशाशूल व उसका परिहार, योगिनी निवास, चंद्रवास, कालराहु, प्रस्थान लग्न व यात्रा शकुन"
+        },
+        {
+          "chapter_num": 12,
+          "title_hi": "वास्तु प्रकरण",
+          "title_en": "Vastu Prakarana",
+          "key_topics_hi": "गृहारंभ (भूमि पूजन / शिलान्यास), राहु मुख व वास्तु पुरुष विचार, कालानल व कलश चक्र, भू-चयन, द्वार स्थान व गृह निर्माण मास"
+        },
+        {
+          "chapter_num": 13,
+          "title_hi": "गृहप्रवेश प्रकरण",
+          "title_en": "Griha Pravesh Prakarana",
+          "key_topics_hi": "अपूर्व (नूतन), सपूर्व व द्वान्द्व गृहप्रवेश के शुभ मास, तिथि, वार, नक्षत्र, स्थिर लग्न व वास्तु शांति"
+        },
+        {
+          "chapter_num": 14,
+          "title_hi": "ग्रन्थकर्तृवंशवर्णन प्रकरण",
+          "title_en": "Granthakartrivamshavarnana Prakarana",
+          "key_topics_hi": "आचार्य चिंतामणि, अनंत दैवज्ञ, नीलकंठ एवं ग्रंथकार राम दैवज्ञ का वंश परिचय तथा शक 1522 में काशी में रचना काल का उल्लेख"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MC_01",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "तिथियों के पाँच वर्ग (नन्दा, भद्रा, जया, रिक्ता, पूर्णा) और वार-सिद्ध योग",
+          "rule_hi": "तिथियों के पाँच वर्ग हैं— नन्दा (1, 6, 11), भद्रा (2, 7, 12), जया (3, 8, 13), रिक्ता (4, 9, 14) और पूर्णा (5, 10, 15)। शुक्रवार को नन्दा, बुधवार को भद्रा, मंगलवार को जया, शनिवार को रिक्ता और गुरुवार को पूर्णा तिथि पड़ने पर 'सिद्धा' योग बनता है जो कार्यसिद्धि देता है।",
+          "rule_en": "Tithis are grouped into Nanda (1,6,11), Bhadra (2,7,12), Jaya (3,8,13), Rikta (4,9,14), and Purna (5,10,15); they become Siddha (success-giving) on Friday, Wednesday, Tuesday, Saturday, and Thursday respectively.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            8,
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "मंगलवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "शुक्ल पक्ष में प्रथम पाँच तिथियाँ (1-5) अशुभ/अल्पबल, मध्य पाँच (6-10) मध्यम और अंतिम पाँच (11-15) श्रेष्ठ मानी गई हैं; कृष्ण पक्ष में इसका विपरीत क्रम होता है।",
+          "exceptions_hi": "शनिवार को रिक्ता तिथि सिद्धा होने पर भी अत्यंत मांगलिक संस्कारों जैसे विवाह में रिक्ता तिथि से बचा जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_02",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "सर्वार्थ सिद्धि योग (वार-नक्षत्र संयोग)",
+          "rule_hi": "रविवार को हस्त, मूल, तीनों उत्तरा, पुष्य या अश्विनी; सोमवार को श्रवण, रोहिणी, मृगशिरा, पुष्य या अनुराधा; मंगलवार को अश्विनी, उत्तरा भाद्रपदा, कृत्तिका या आश्लेषा; बुधवार को रोहिणी, अनुराधा, हस्त, कृत्तिका या मृगशिरा; गुरुवार को रेवती, अनुराधा, अश्विनी, पुनर्वसु या पुष्य; शुक्रवार को रेवती, पूर्वाफाल्गुनी, अश्विनी, पुनर्वसु या श्रवण; तथा शनिवार को श्रवण, रोहिणी या स्वाती नक्षत्र होने पर सर्वार्थ सिद्धि योग बनता है।",
+          "rule_en": "Sarvartha Siddhi Yoga forms on specific weekday-nakshatra combinations across all seven days and grants accomplishment in diverse auspicious undertakings.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "मंगलवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "यह योग सामान्य कुयोगों के दोष को शांत कर नवीन कार्य, क्रय-विक्रय, व्यापार और अनुबंध में सिद्धि देता है।",
+          "exceptions_hi": "मंगलवार-अश्विनी को गृहप्रवेश में, शनिवार-रोहिणी को यात्रा में और गुरुवार-पुष्य को विवाह में त्याज्य बताया गया है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_03",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "अमृत सिद्धि एवं रवि योग द्वारा दोष निवारण",
+          "rule_hi": "रविवार को हस्त, सोमवार को मृगशिरा, मंगलवार को अश्विनी, बुधवार को अनुराधा, गुरुवार को पुष्य, शुक्रवार को रेवती और शनिवार को रोहिणी नक्षत्र अमृत सिद्धि योग बनाते हैं। इसी प्रकार सूर्य नक्षत्र से चंद्र नक्षत्र 4, 6, 9, 10, 13 या 20वाँ होने पर रवि योग बनता है जो अनेक कुयोगों का नाश करता है।",
+          "rule_en": "Amrit Siddhi Yoga (e.g., Sun-Hasta, Mon-Mrigashira, Thu-Pushya, Fri-Revati) and Ravi Yoga (Moon in 4th, 6th, 9th, 10th, 13th, or 20th star from Sun's nakshatra) neutralize numerous astrological blemishes.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "हस्त",
+            "मृगशिरा",
+            "अश्विनी",
+            "अनुराधा",
+            "पुष्य",
+            "रेवती",
+            "रोहिणी"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "मंगलवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "रवि योग और अमृत सिद्धि योग में महत्वपूर्ण व्यावसायिक, शैक्षणिक और निवेश संबंधी कार्य सफल होते हैं।",
+          "exceptions_hi": "अमृत सिद्धि योग में भी पंचमी पर रवि-हस्त, षष्ठी पर सोम-मृगशिरा, सप्तमी पर मंगल-अश्विनी, अष्टमी पर बुध-अनुराधा, नवमी पर गुरु-पुष्य, दशमी पर शुक्र-रेवती और एकादशी पर शनि-रोहिणी हो तो वह दोषयुक्त हो जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_04",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "भद्रा (विष्टि करण) की उत्पत्ति, मुख-पुच्छ एवं भद्रावास नियम",
+          "rule_hi": "शुक्ल पक्ष में अष्टमी-पूर्णिमा के पूर्वार्ध तथा चतुर्थी-एकादशी के उत्तरार्ध में, और कृष्ण पक्ष में तृतीया-दशमी के उत्तरार्ध तथा सप्तमी-चतुर्दशी के पूर्वार्ध में भद्रा रहती है। चंद्रमा जब कुंभ, मीन, कर्क या सिंह राशि में हो तो भद्रा मृत्युलोक (पृथ्वी) में रहकर अशुभ फल देती है; मेष, वृष, मिथुन, वृश्चिक में स्वर्ग तथा कन्या, तुला, धनु, मकर में पाताल वास होता है।",
+          "rule_en": "Bhadra (Vishti Karana) occurs on specific halves of Tithis 4, 8, 11, 15 (Shukla) and 3, 7, 10, 14 (Krishna); it is harmful on Earth only when the Moon transits Cancer, Leo, Aquarius, or Pisces.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "भद्रा के मुख की 5 घटियाँ सर्वथा त्याज्य हैं, जबकि भद्रा के पुच्छ की अंतिम 3 घटियाँ कार्य में विजय और सिद्धि देती हैं।",
+          "exceptions_hi": "तिथि के उत्तरार्ध की भद्रा दिन में और पूर्वार्ध की भद्रा रात्रि में पड़े तो उसका दोष अत्यंत न्यून होकर शुभकारी माना गया है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_05",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "गुरु-शुक्र अस्त (मौढ्य), बाल्य-वृद्धत्व एवं मलमास निषेध",
+          "rule_hi": "जब गुरु या शुक्र अस्त, बाल्य या वृद्ध अवस्था में हों, अथवा अधिक मास (मलमास) या क्षय मास चल रहा हो, तब विवाह, उपनयन, मुंडन, कर्णवेध, गृहारंभ, गृहप्रवेश, देवप्रतिष्ठा, वधूप्रवेश और महादान जैसे बड़े मांगलिक कार्य वर्जित रहते हैं।",
+          "rule_en": "Major auspicious rites including marriage, Upanayana, Mundan, Griharambha, Griha Pravesh, and temple consecration are prohibited during Jupiter or Venus combustion (Asta), Balya/Vriddhatva, and Adhika/Kshaya months.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "बड़े संस्कारों और स्थावर निर्माण में गुरु और शुक्र दोनों का उदित एवं बली होना अनिवार्य है।",
+          "exceptions_hi": "नित्य कर्म, आवश्यक चिकित्सा, आपातकालीन यात्रा और सामान्य दैनिक क्रय-विक्रय पर यह कठोर निषेध लागू नहीं होता।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_06",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "यमघंटक, कुलिक, कालवेला एवं कंटक त्याज्य क्षण",
+          "rule_hi": "रविवार को मघा, सोमवार को विशाखा, मंगलवार को आर्द्रा, बुधवार को मूल, गुरुवार को कृत्तिका, शुक्रवार को रोहिणी और शनिवार को हस्त नक्षत्र होने पर यमघंटक योग बनता है, जिसे शुभ कार्यों और विशेषकर यात्रा में अवश्य त्यागना चाहिए। साथ ही दिन के सोलह भागों में पड़ने वाले कुलिक, कंटक, कालवेला और अर्धयाम क्षण भी वर्जित हैं।",
+          "rule_en": "Yamaghantaka Yoga (specific weekday-nakshatra pairs) and malefic diurnal divisions—Kulika, Kantaka, Kalavela, and Ardhayama—must be avoided in auspicious ceremonies and travel.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "यदि किसी दिन अशुभ योग के साथ प्रबल सुयोग (जैसे सर्वार्थ सिद्धि या शुद्ध लग्न) भी हो, तो सुयोग अयोग को शांत करता है।",
+          "exceptions_hi": "कुछ आचार्यों के अनुसार दिन के प्रथम प्रहर के बाद तथा प्रबल चंद्रबल होने पर दग्ध-क्रकच आदि दोष शांत हो जाते हैं।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_07",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "अभिजित मुहूर्त एवं कालहोरा का महत्व",
+          "rule_hi": "मध्याह्न के समय पड़ने वाला अभिजित मुहूर्त (दिन का आठवाँ मुहूर्त) अत्यंत बलवान होता है जो अधिकांश सामान्य दोषों को दूर कर कार्यसिद्धि देता है। इसी प्रकार किसी वार के लिए विहित कार्य उस वार के स्वामी ग्रह की कालहोरा में भी किया जा सकता है।",
+          "rule_en": "Abhijit Muhurta (the eighth diurnal Muhurta at midday) dispels ordinary astrological blemishes, and actions prescribed for a specific weekday may also be performed during that planet's Hora.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अभिजित"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "मंगलवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "होरा और अभिजित में कार्य करते समय भी दिशाशूल और परिघ दंड का विचार करना आवश्यक है।",
+          "exceptions_hi": "बुधवार के दिन अभिजित मुहूर्त को यात्रा और बड़े कार्यों में सावधानीपूर्वक परखा जाता है तथा दक्षिण दिशा की यात्रा में अभिजित का उपयोग टाला जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_08",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "panchang",
+          "title_hi": "नक्षत्रों की सात संज्ञाएं और तदनुरूप कार्य चयन",
+          "rule_hi": "ध्रुव/स्थिर (रोहिणी, तीनों उत्तरा) में गृह-निर्माण व स्थायी कार्य; चर (स्वाती, पुनर्वसु, श्रवण, धनिष्ठा, शतभिषा) में वाहन व गतिशील कार्य; क्षिप्र/लघु (हस्त, अश्विनी, पुष्य, अभिजित) में व्यापार, विद्या व आभूषण; मृदु (मृगशिरा, रेवती, चित्रा, अनुराधा) में वस्त्र, मित्रता व कला; तथा उग्र व तीक्ष्ण नक्षत्रों में कठोर व साहसिक कार्य सिद्ध होते हैं।",
+          "rule_en": "Nakshatras fall into seven functional classes—Dhruva (fixed), Chara (movable), Kshipra (swift), Mridu (soft), Mishra (mixed), Ugra (fierce), and Tikshna (sharp)—each best suited to matching activities.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "मृगशिरा",
+            "रेवती",
+            "चित्रा",
+            "अनुराधा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "जिस प्रकृति का कार्य आरंभ करना हो, उसी संज्ञा के नक्षत्र और उसी प्रकृति के वार का चयन करने से कार्य में स्थिर सफलता मिलती है।",
+          "exceptions_hi": "उग्र और तीक्ष्ण नक्षत्रों में कोमल मांगलिक कार्य जैसे विवाह या गृहप्रवेश नहीं किए जाते।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_09",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "business",
+          "title_hi": "विपणि (दुकान/प्रतिष्ठान) आरंभ एवं क्रय-विक्रय मुहूर्त",
+          "rule_hi": "नई दुकान या व्यावसायिक प्रतिष्ठान खोलने के लिए अनुराधा (मैत्र), ध्रुव (रोहिणी, तीनों उत्तरा) और क्षिप्र (अश्विनी, पुष्य, हस्त, अभिजित) नक्षत्र श्रेष्ठ हैं। लग्न में चंद्र-शुक्र, दूसरे-दसवें-ग्यारहवें भाव में शुभ ग्रह हों तथा आठवाँ व बारहवाँ भाव पापग्रहों से शुद्ध हो। वस्तु क्रय हेतु रेवती, शतभिषा, अश्विनी, स्वाती, श्रवण और चित्रा नक्षत्र उत्तम हैं।",
+          "rule_en": "Opening a shop or business is auspicious in Anuradha, Dhruva, and Kshipra nakshatras with benefics in houses 1, 2, 10, 11 and clean 8th/12th houses; purchasing goods favors Revati, Shatabhisha, Ashwini, Swati, Shravana, and Chitra.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अनुराधा",
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "रेवती",
+            "स्वाती",
+            "श्रवण",
+            "चित्रा"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "रविवार"
+          ],
+          "conditions_hi": "दुकान आरंभ में रिक्ता तिथि (4, 9, 14), मंगलवार और कुंभ लग्न का त्याग करना चाहिए। क्रय के नक्षत्र में विक्रय और विक्रय के नक्षत्र में क्रय नहीं करना चाहिए।",
+          "exceptions_hi": "व्यापार में विक्रय हेतु तीनों पूर्वा, विशाखा, कृत्तिका, आश्लेषा और भरणी नक्षत्र शुभ माने गए हैं।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_10",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "vahan",
+          "title_hi": "वाहन (अश्व/हस्ति/सवारी) क्रय एवं प्रथम आरोहण मुहूर्त",
+          "rule_hi": "नवीन वाहन (शास्त्रीय रूप से अश्व, हस्ति व यान) के क्रय व प्रथम आरोहण हेतु चर (स्वाती, पुनर्वसु, श्रवण, धनिष्ठा, शतभिषा), क्षिप्र (अश्विनी, पुष्य, हस्त) और मृदु (मृगशिरा, रेवती, चित्रा, अनुराधा) नक्षत्र अत्यंत शुभ हैं।",
+          "rule_en": "Purchasing or first riding a new vehicle is highly auspicious in Chara (Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha), Kshipra (Ashwini, Pushya, Hasta), and Mridu (Mrigashira, Revati, Chitra, Anuradha) nakshatras.",
+          "favorable_tithis": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती",
+            "मृगशिरा"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "रिक्ता तिथि (4, 9, 14) और मंगलवार को वाहन क्रय या अश्व-यान कर्म से बचना चाहिए; अष्टम भाव शुद्ध होना आवश्यक है।",
+          "exceptions_hi": "रविवार को भी यदि सर्वार्थ सिद्धि या चर-क्षिप्र नक्षत्र का संयोग हो तो वाहन क्रय किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_11",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "gold_investment",
+          "title_hi": "स्वर्ण-रत्न आभूषण निर्माण, धारण एवं धन निवेश (द्रव्य प्रयोग)",
+          "rule_hi": "स्वर्ण, मूँगा और नए आभूषण धारण करने के लिए रेवती, ध्रुव नक्षत्र, अश्विनी, हस्त, चित्रा, स्वाती, विशाखा, अनुराधा, धनिष्ठा, पुष्य और पुनर्वसु श्रेष्ठ हैं। धन निवेश या उधार देने (द्रव्य प्रयोग) के लिए स्वाती, पुनर्वसु, मृदु नक्षत्र, विशाखा, पुष्य, श्रवण, धनिष्ठा, शतभिषा और अश्विनी तथा चर लग्न शुभ हैं।",
+          "rule_en": "Gold and jewelry wearing favors Revati, Dhruva, Ashwini, Hasta, Chitra, Swati, Vishakha, Anuradha, Dhanishtha, Pushya, and Punarvasu; financial investment/lending favors Chara lagna and movable/soft/swift nakshatras.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "पुष्य",
+            "पुनर्वसु",
+            "अश्विनी",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "रेवती",
+            "रोहिणी"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "सोमवार"
+          ],
+          "conditions_hi": "निवेश के समय 5वाँ, 8वाँ और 9वाँ भाव शुद्ध होना चाहिए। मंगलवार, संक्रांति, वृद्धि योग, हस्त नक्षत्र और रविवार को ऋण नहीं लेना चाहिए; बुधवार को धन उधार नहीं देना चाहिए।",
+          "exceptions_hi": "तीक्ष्ण, मिश्र, ध्रुव या उग्र नक्षत्र, भद्रा और व्यतीपात में दिया या जमा किया धन शीघ्र वापस नहीं मिलता, अतः इनसे बचें।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_12",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "job",
+          "title_hi": "सेवा आरंभ (नौकरी/करियर जॉइनिंग) मुहूर्त",
+          "rule_hi": "नवीन सेवा या नौकरी आरंभ करने के लिए क्षिप्र नक्षत्र (अश्विनी, पुष्य, हस्त, अभिजित) तथा अनुराधा नक्षत्र और बुधवार, शुक्रवार, रविवार या गुरुवार अत्यंत शुभ हैं। सौम्य लग्न हो तथा दशम या एकादश भाव में सूर्य या मंगल स्थित हों तो पदोन्नति और स्थायित्व मिलता है।",
+          "rule_en": "Starting employment or service is best in Kshipra nakshatras (Ashwini, Pushya, Hasta, Abhijit) or Anuradha on Wednesday, Friday, Sunday, or Thursday, with a benefic lagna and Sun or Mars in the 10th or 11th house.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अभिजित",
+            "अनुराधा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "स्वामी (नियोक्ता) और सेवक के राशि-स्वामी तथा योनि में मैत्री होना अत्यंत शुभ फलदायी माना गया है।",
+          "exceptions_hi": "मंगलवार और शनिवार तथा रिक्ता तिथि में नवीन सेवा आरंभ करने से बचना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_13",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "पंचक काल एवं उसमें वर्जित पाँच प्रमुख कर्म",
+          "rule_hi": "जब चंद्रमा कुंभ या मीन राशि (धनिष्ठा के उत्तरार्ध से रेवती तक के पाँच नक्षत्र) में गोचर करता है, तब पंचक होता है। पंचक में दक्षिण दिशा की यात्रा, शय्या/पलंग निर्माण, घर की छत डालना, ईंधन/घास एकत्र करना और शवदाह (बिना शांति) वर्जित हैं।",
+          "rule_en": "Panchaka occurs while the Moon transits Aquarius and Pisces (second half of Dhanishtha through Revati); southbound travel, bed-making, roofing a house, storing fuel/wood, and unpropitiated cremation are prohibited.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "गृह निर्माण में छत ढलाई (गृहगोपन) और दक्षिण यात्रा के लिए पंचक का निषेध विशेष रूप से लागू होता है।",
+          "exceptions_hi": "रक्षाबंधन, विवाह या सामान्य व्यापारिक कार्यों के लिए पंचक के धनिष्ठा, शतभिषा, उत्तराभाद्रपदा और रेवती नक्षत्र वर्जित नहीं माने जाते।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_14",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "panchang",
+          "title_hi": "त्रिपुष्कर एवं द्विपुष्कर योग (शुभ-अशुभ फल की आवृत्ति)",
+          "rule_hi": "भद्रा तिथि (2, 7, 12) को रविवार, मंगलवार या शनिवार हो और विशाखा, उत्तराफाल्गुनी, पूर्वाभाद्रपदा, पुनर्वसु, कृत्तिका या उत्तराषाढ़ा नक्षत्र हो तो त्रिपुष्कर योग (फल तीन गुना) बनता है; इन्हीं वार-तिथियों में धनिष्ठा, चित्रा या मृगशिरा नक्षत्र होने पर द्विपुष्कर योग (फल दोगुना) बनता है।",
+          "rule_en": "Tripushkara Yoga (tripling outcomes) forms on Bhadra tithis (2, 7, 12) with Sun/Tue/Sat and 3-pada-shifting stars (Vishakha, U.Phalguni, P.Bhadra, Punarvasu, Krittika, U.Ashadha); Dvipushkara Yoga (doubling outcomes) forms with Dhanishtha, Chitra, or Mrigashira.",
+          "favorable_tithis": [
+            2,
+            7,
+            12
+          ],
+          "favorable_nakshatras": [
+            "कृत्तिका",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "उत्तराफाल्गुनी",
+            "चित्रा",
+            "विशाखा",
+            "उत्तराषाढ़ा",
+            "धनिष्ठा",
+            "पूर्वाभाद्रपदा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "मंगलवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "इस योग में संपत्ति, स्वर्ण या लाभदायक वस्तु का क्रय करने से वृद्धि की पुनरावृत्ति होती है।",
+          "exceptions_hi": "इस योग में किसी वस्तु का खोना, ऋण लेना या अशुभ घटना होना भी दो या तीन गुना आवृत्ति करता है, अतः हानिप्रद कार्यों से बचें।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_15",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "business",
+          "title_hi": "सर्वारंभ सिद्धि (उपचय लग्न व चंद्र स्थिति नियम)",
+          "rule_hi": "किसी भी नवीन कार्य के आरंभ में यदि अष्टम और द्वादश भाव पापग्रहों से शुद्ध हों, लग्न उपचय स्थान (3, 6, 10, 11) में हो और शुभ ग्रहों से युत या दृष्ट हो, तथा चंद्रमा तीसरे, छठे, दसवें या ग्यारहवें भाव में हो, तो सर्वारंभ की सिद्धि होती है।",
+          "rule_en": "Any new undertaking succeeds when the 8th and 12th houses are free of malefics, the ascendant is in an Upachaya sign aspected/occupied by benefics, and the Moon sits in the 3rd, 6th, 10th, or 11th house.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "रोहिणी",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "लग्न शुद्धि और अष्टम भाव की शुद्धि मुहूर्त शास्त्र का सर्वप्रमुख आधार है।",
+          "exceptions_hi": "अष्टम भाव में पापग्रह या चंद्रमा होने पर कार्य में बाधा आती है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_16",
+          "chapter": "गोचर प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "चंद्रबल विचार (जन्म राशि से गोचर चंद्रमा की शुद्धि)",
+          "rule_hi": "जातक की जन्म राशि से गोचर का चंद्रमा 1, 3, 6, 7, 10 और 11वें स्थान में हो तो अत्यंत शुभ (चंद्रबल युक्त) होता है। 4, 8 और 12वाँ चंद्रमा अशुभ माना गया है, जिसे घातक या प्रतिकूल चंद्र कहते हैं।",
+          "rule_en": "Transit Moon in the 1st, 3rd, 6th, 7th, 10th, or 11th sign from the natal Moon grants strong Chandra Bala; 4th, 8th, and 12th positions are unfavorable.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विवाह, यात्रा, गृहप्रवेश और संस्कारों में कर्ता के लिए चंद्रबल की शुद्धि अनिवार्य है।",
+          "exceptions_hi": "शुक्ल पक्ष में 2, 5, 9वाँ चंद्रमा मध्यम शुभ होता है तथा वृष, कर्क, कन्या, धनु आदि शुभ राशियों में कुछ आचार्यों के अनुसार विशेष परिहार से दोष कम होता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_17",
+          "chapter": "गोचर प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "ताराबल विचार (नवतारा चक्र शुद्धि)",
+          "rule_hi": "जन्म नक्षत्र से मुहूर्त के नक्षत्र तक गिनकर 9 से भाग देने पर शेष 1 (जन्म), 3 (विपत), 5 (प्रत्यरि) और 7 (वध/नैधन) तारा अशुभ होते हैं; जबकि शेष 2 (संपत), 4 (क्षेम), 6 (साधक), 8 (मित्र) और 9/0 (अतिमित्र) तारा अत्यंत शुभ होते हैं।",
+          "rule_en": "Counting from the natal nakshatra to the electional nakshatra modulo 9, Sampat (2), Kshema (4), Sadhaka (6), Mitra (8), and Atimitra (9) are auspicious, while Janma (1), Vipat (3), Pratyari (5), and Vadha (7) are unfavorable.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "प्रत्येक व्यक्तिगत मुहूर्त (यात्रा, व्यवसाय, नौकरी, विवाह, गृहप्रवेश) में शुभ ताराबल देखना अनिवार्य है।",
+          "exceptions_hi": "आवश्यकता होने पर दुष्ट तारा के केवल प्रारंभिक त्याज्य अंश (जन्म के 7, विपत के 3, प्रत्यरि के 8 और वध के 10 दंड) छोड़कर अथवा तारा दान करके कार्य किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_18",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "नामकरण संस्कार मुहूर्त",
+          "rule_hi": "शिशु के जन्म के 11वें अथवा 12वें दिन नामकरण संस्कार करना श्रेष्ठ है। इसके लिए ध्रुव (रोहिणी, तीनों उत्तरा), क्षिप्र (अश्विनी, पुष्य, हस्त), मृदु (मृगशिरा, रेवती, चित्रा, अनुराधा) और चर (पुनर्वसु, स्वाती, श्रवण, धनिष्ठा, शतभिषा) नक्षत्र तथा सोम, बुध, गुरु, शुक्र वार शुभ हैं।",
+          "rule_en": "Namakarana (naming ceremony) is best performed on the 11th or 12th day after birth in Dhruva, Kshipra, Mridu, or Chara nakshatras on Monday, Wednesday, Thursday, or Friday.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "रिक्ता तिथि (4, 9, 14), अमावस्या, भद्रा और अष्टम शुद्ध लग्न का विचार कर नामकरण करना चाहिए।",
+          "exceptions_hi": "यदि 11वें या 12वें दिन अशौच या अशुद्धि हो तो 101वें दिन अथवा प्रथम वर्ष में शुभ मुहूर्त देखकर संस्कार किया जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_19",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "अन्नप्राशन संस्कार मुहूर्त",
+          "rule_hi": "पुत्र का अन्नप्राशन जन्म से सम मासों (6, 8, 10, 12वें) और कन्या का विषम मासों (5, 7, 9, 11वें) में करना चाहिए। इसमें अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाती, अनुराधा, श्रवण, धनिष्ठा, शतभिषा और रेवती नक्षत्र तथा शुभ तिथियाँ (2, 3, 5, 7, 10, 11, 13) श्रेष्ठ हैं।",
+          "rule_en": "Annaprashana (first solid food) is performed in even months (6, 8, 10, 12) for boys and odd months (5, 7, 9, 11) for girls, under movable, swift, or soft nakshatras and auspicious tithis.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "दशम भाव शुद्ध होना चाहिए तथा मेष, वृश्चिक और मीन लग्न का त्याग करना चाहिए।",
+          "exceptions_hi": "नंदा और रिक्ता तिथियों तथा मंगलवार-शनिवार में अन्नप्राशन नहीं करना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_20",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "चूड़ाकर्म (मुंडन) संस्कार मुहूर्त",
+          "rule_hi": "मुंडन संस्कार उत्तरायण काल में (माघ से आषाढ़ तक, चैत्र छोड़कर) विषम वर्ष (1, 3, 5 या 7वें) में शुक्ल पक्ष की द्वितीया, तृतीया, पंचमी, सप्तमी, दशमी, एकादशी या त्रयोदशी तिथि में करना चाहिए। ज्येष्ठा, मृगशिरा, चित्रा, स्वाती, श्रवण, धनिष्ठा, शतभिषा, पुनर्वसु, पुष्य, अश्विनी, हस्त और रेवती नक्षत्र शुभ हैं।",
+          "rule_en": "Chudakarana (Mundan/first tonsure) is auspicious during Uttarayana in odd years (1st, 3rd, 5th) during Shukla Paksha on Monday, Wednesday, Thursday, or Friday in movable, swift, or soft nakshatras.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "ज्येष्ठा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गुरु और शुक्र उदित हों, चंद्रबल व ताराबल शुद्ध हो तथा शिशु की जन्म राशि या जन्म नक्षत्र व जन्म मास न हो।",
+          "exceptions_hi": "ज्येष्ठ पुत्र का मुंडन ज्येष्ठ मास में तथा माता के गर्भवती (5 माह से अधिक) होने पर वर्जित है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_21",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "विद्यारंभ (अक्षरारंभ) संस्कार मुहूर्त",
+          "rule_hi": "पाँचवें वर्ष में उत्तरायण के भीतर जब सूर्य मेष, वृष, मिथुन, कर्क या मकर-कुंभ में हो (अथवा माघ-फाल्गुन-वैशाख में), तब अश्विनी, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाती, श्रवण, धनिष्ठा, शतभिषा, रेवती, मृगशिरा और अनुराधा नक्षत्र में विद्यारंभ करना श्रेष्ठ है।",
+          "rule_en": "Vidyarambha (initiation into learning) is auspicious in the 5th year during Uttarayana in Ashwini, Punarvasu, Pushya, Hasta, Chitra, Swati, Shravana, Dhanishtha, Shatabhisha, Revati, Mrigashira, and Anuradha.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            6,
+            10,
+            11,
+            12
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "बुध, गुरु या शुक्र लग्न में हों तथा अष्टम भाव शुद्ध हो; अनध्याय तिथियों (1, 8, 14, 15) का त्याग आवश्यक है।",
+          "exceptions_hi": "वसंत पंचमी (माघ शुक्ल पंचमी) को विद्यारंभ के लिए अबूझ एवं सर्वोत्तम मुहूर्त माना जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_22",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह हेतु प्रशस्त मास, तिथि, वार एवं नक्षत्र",
+          "rule_hi": "विवाह के लिए माघ, फाल्गुन, वैशाख, ज्येष्ठ, आषाढ़ (देवशयनी से पूर्व) और मार्गशीर्ष मास श्रेष्ठ हैं। रोहिणी, मृगशिरा, मघा, उत्तराफाल्गुनी, हस्त, स्वाती, अनुराधा, मूल, उत्तराषाढ़ा, उत्तराभाद्रपदा और रेवती— ये 11 नक्षत्र विवाह हेतु सर्वोत्तम माने गए हैं।",
+          "rule_en": "Marriage is auspicious in Magha, Phalguna, Vaishakha, Jyeshtha, early Ashadha, and Margashirsha, under the 11 classical Vivaha nakshatras: Rohini, Mrigashira, Magha, U.Phalguni, Hasta, Swati, Anuradha, Mula, U.Ashadha, U.Bhadrapada, and Revati.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "मघा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "मूल",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गुरु और शुक्र का उदय होना, वर का सूर्यबल तथा कन्या का गुरुबल व दोनों का चंद्रबल शुद्ध होना अनिवार्य है।",
+          "exceptions_hi": "मघा और मूल के प्रथम चरण तथा रेवती के अंतिम चरण में गंडांत दोष होने से उनका त्याग किया जाता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_23",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह में त्रिबल शुद्धि (सूर्य, गुरु व चंद्र बल)",
+          "rule_hi": "विवाह मुहूर्त में वर के लिए गोचर सूर्य (1, 2, 5, 7, 9, 10, 11 शुभ; 4, 8, 12 अशुभ) का बल, कन्या के लिए गोचर गुरु (2, 5, 7, 9, 11 श्रेष्ठ; 1, 3, 6, 10 पूजा से शुभ; 4, 8, 12 वर्जित) का बल, तथा दोनों के लिए गोचर चंद्रमा (4, 8, 12 वर्जित) की शुद्धि देखना अनिवार्य है।",
+          "rule_en": "Tribala Shuddhi requires favorable transit Sun for the groom, favorable transit Jupiter for the bride (excluding 4th, 8th, 12th), and auspicious transit Moon for both partners.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "कन्या का 4, 8 या 12वाँ गुरु होने पर विवाह टाला जाता है, जबकि 1, 3, 6, 10वाँ गुरु विधिपूर्वक पूजन से ग्राह्य होता है।",
+          "exceptions_hi": "वर-कन्या के स्वराशि या उच्च राशि में स्थित गुरु-सूर्य के दोषों में शास्त्रोक्त शांति से परिहार संभव है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_24",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह लग्न शुद्धि एवं दश महादोष निवारण",
+          "rule_hi": "विवाह लग्न के लिए वृष, मिथुन, कन्या, तुला, धनु और मीन लग्न श्रेष्ठ हैं। लग्न से सप्तम भाव पूर्णतः शुद्ध (पापग्रह रहित) होना चाहिए, आठवें में मंगल व छठे में शुक्र न हो, तथा लत्ता, पात, युति, वेध, जामित्र, बाण, एकार्गल, उपग्रह, क्रांतिसाम्य और दग्धा इन दश महादोषों से लग्न मुक्त होना चाहिए।",
+          "rule_en": "Auspicious marriage ascendants are Taurus, Gemini, Virgo, Libra, Sagittarius, and Pisces, with an unblemished 7th house, no Mars in 8th or Venus in 6th, and freedom from the ten Mahadoshas.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गोधूलि लग्न में अनेक सामान्य दोष शांत हो जाते हैं, परंतु सप्तम भाव में पापग्रह और विवाह के मुख्य अशुभ नक्षत्रों से फिर भी बचना चाहिए।",
+          "exceptions_hi": "यदि लग्न में बली गुरु, शुक्र या बुध स्थित हों तो वे लत्ता, वेध आदि कई लग्न दोषों को शांत कर देते हैं।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_25",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "अष्टकूट गुण मिलान एवं नाड़ी-भकूट दोष परिहार",
+          "rule_hi": "विवाह पूर्व वर-कन्या के 36 गुणों का अष्टकूट मिलान (वर्ण 1, वश्य 2, तारा 3, योनि 4, ग्रह मैत्री 5, गण 6, भकूट 7, नाड़ी 8) किया जाता है, जिसमें न्यूनतम 18 गुण आवश्यक हैं। यदि वर-कन्या की राशि एक हो और नक्षत्र भिन्न हों, या नक्षत्र एक हो और चरण भिन्न हों, तो नाड़ी दोष का परिहार हो जाता है।",
+          "rule_en": "Ashtakoota compatibility evaluates 36 Gunas (minimum 18 recommended); Nadi Dosha is cancelled if the couple shares the same Rashi with different nakshatras, or the same nakshatra with different padas.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "भकूट दोष होने पर यदि वर-कन्या के राशि स्वामी एक हों या परस्पर मित्र हों अथवा नवांश स्वामी मित्र हों, तो भकूट दोष समाप्त हो जाता है।",
+          "exceptions_hi": "नाड़ी दोष मुख्यतः ब्राह्मणों के लिए, वर्ण दोष क्षत्रियों के लिए, गण दोष वैश्यों के लिए और योनि दोष सभी के लिए विशेष विचारणीय बताया गया है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_26",
+          "chapter": "यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "यात्रा हेतु शुभ नक्षत्र, तिथि एवं वार विचार",
+          "rule_hi": "शुभ यात्रा के लिए अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, अनुराधा, श्रवण, धनिष्ठा और रेवती नक्षत्र सर्वोत्तम हैं। द्वितीया, तृतीया, पंचमी, सप्तमी, दशमी, एकादशी और त्रयोदशी तिथियाँ यात्रा में सिद्धि देती हैं।",
+          "rule_en": "Auspicious travel favors Ashwini, Mrigashira, Punarvasu, Pushya, Hasta, Anuradha, Shravana, Dhanishtha, and Revati nakshatras on Tithis 2, 3, 5, 7, 10, 11, and 13.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "यात्रा प्रस्थान के समय अष्टम भाव शुद्ध हो तथा लग्न में शुभ ग्रह हों; रिक्ता तिथि और अमावस्या में यात्रा टालनी चाहिए।",
+          "exceptions_hi": "अपनी जन्म राशि के अनुसार शुभ चंद्रबल होने पर तात्कालिक यात्रा में कुछ सामान्य दोष क्षम्य होते हैं।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_27",
+          "chapter": "यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "दिशाशूल (वारशूल) एवं उसका शास्त्रीय परिहार",
+          "rule_hi": "सोमवार व शनिवार को पूर्व में, मंगलवार व बुधवार को उत्तर में, गुरुवार को दक्षिण में तथा शुक्रवार व रविवार को पश्चिम दिशा में दिशाशूल होता है। शूल की दिशा में यात्रा आरंभ करने से बाधा आती है।",
+          "rule_en": "Dishashula prohibits travel East on Mon/Sat, North on Tue/Wed, South on Thu, and West on Fri/Sun.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "मंगलवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "दिशाशूल के साथ सम्मुख चंद्रमा और दाहिनी ओर का चंद्रमा शुभ होता है, जबकि पीठ पीछे का चंद्रमा यात्रा में त्याज्य है।",
+          "exceptions_hi": "आवश्यक यात्रा में रविवार को घी/दलिया, सोमवार को दर्पण/दूध, मंगलवार को गुड़, बुधवार को धनिया/तिल, गुरुवार को दही, शुक्रवार को जौ और शनिवार को उड़द/अदरक ग्रहण कर प्रस्थान करने से दिशाशूल का परिहार होता है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_28",
+          "chapter": "वास्तु प्रकरण",
+          "topic": "property",
+          "title_hi": "गृहारंभ (भूमि पूजन / शिलान्यास) मुहूर्त एवं प्रशस्त मास",
+          "rule_hi": "गृह निर्माण आरंभ (भूमि पूजन व शिलान्यास) के लिए वैशाख, श्रावण, मार्गशीर्ष, पौष और फाल्गुन मास श्रेष्ठ हैं। रोहिणी, मृगशिरा, उत्तराफाल्गुनी, हस्त, चित्रा, स्वाती, अनुराधा, उत्तराषाढ़ा, श्रवण, धनिष्ठा, शतभिषा, उत्तराभाद्रपदा और रेवती नक्षत्र तथा स्थिर लग्न (वृष, सिंह, वृश्चिक, कुंभ) अत्यंत शुभ हैं।",
+          "rule_en": "Foundation laying (Bhumi Pujan/Griharambha) is auspicious in Vaishakha, Shravana, Margashirsha, Pausha, and Phalguna under fixed, soft, or movable nakshatras and fixed ascendants (Taurus, Leo, Scorpio, Aquarius).",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "भूमि पूजन में राहु मुख (सूर्य की राशि के अनुसार) को छोड़कर ईशान या आग्नेय कोण से खुदाई आरंभ करनी चाहिए और अष्टम भाव शुद्ध होना चाहिए।",
+          "exceptions_hi": "मंगलवार और रविवार तथा रिक्ता तिथियों में गृहारंभ वर्जित है; गुरु-शुक्र का उदय होना आवश्यक है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_29",
+          "chapter": "वास्तु प्रकरण",
+          "topic": "property",
+          "title_hi": "भूमि एवं संपत्ति क्रय (भू-खरीद / रजिस्ट्री) मुहूर्त",
+          "rule_hi": "भूमि, भूखंड अथवा अचल संपत्ति के क्रय हेतु अश्लेषा, मघा, विशाखा, अनुराधा, मूल, पुनर्वसु, मृगशिरा, पूर्वाफाल्गुनी, पूर्वाषाढ़ा और पूर्वाभाद्रपदा अथवा ध्रुव नक्षत्रों के साथ गुरुवार व शुक्रवार अत्यंत शुभ माने गए हैं।",
+          "rule_en": "Purchasing land or real estate is favorable on Thursdays and Fridays under auspicious fixed or land-specific nakshatras with benefic lunar and lagna strength.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "मृगशिरा",
+            "पुनर्वसु",
+            "अनुराधा",
+            "विशाखा",
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा"
+          ],
+          "favorable_varas": [
+            "गुरुवार",
+            "शुक्रवार",
+            "बुधवार"
+          ],
+          "conditions_hi": "संपत्ति क्रय में चतुर्थ भाव (भूमि कारक) व मंगल की शुभ स्थिति तथा भद्रा-रहित तिथि होना स्थायी सुख देता है।",
+          "exceptions_hi": "रिक्ता तिथि, अमावस्या और व्यतीपात-वैधृति योग में संपत्ति का अनुबंध या पंजीकरण टालना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_30",
+          "chapter": "गृहप्रवेश प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "नूतन (अपूर्व) गृहप्रवेश के शुभ मास, नक्षत्र और वार",
+          "rule_hi": "नवनिर्मित मकान में प्रथम (अपूर्व) गृहप्रवेश उत्तरायण में माघ, फाल्गुन, वैशाख और ज्येष्ठ मास में करना श्रेष्ठ है। इसके लिए ध्रुव (रोहिणी, तीनों उत्तरा), मृदु (मृगशिरा, चित्रा, अनुराधा, रेवती) और धनिष्ठा नक्षत्र तथा सोम, बुध, गुरु, शुक्र व शनिवार शुभ हैं।",
+          "rule_en": "First entry into a newly built house (Apurva Griha Pravesh) is best in Magha, Phalguna, Vaishakha, or Jyeshtha during Uttarayana in Dhruva or Mridu nakshatras on Mon, Wed, Thu, Fri, or Sat.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "चित्रा",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "धनिष्ठा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "गृहप्रवेश के समय गुरु-शुक्र उदित हों, चंद्रबल शुद्ध हो, द्वार-छत पूर्ण हों और वास्तु शांति व कलश स्थापन किया जाए।",
+          "exceptions_hi": "मंगलवार और रविवार तथा अमावस्या-रिक्ता तिथि में नूतन गृहप्रवेश वर्जित है।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_31",
+          "chapter": "गृहप्रवेश प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "गृहप्रवेश लग्न शुद्धि एवं सपूर्व/द्वान्द्व प्रवेश नियम",
+          "rule_hi": "गृहप्रवेश के समय स्थिर लग्न (वृष, सिंह, वृश्चिक, कुंभ) अथवा द्विस्वभाव लग्न श्रेष्ठ है। केंद्र व त्रिकोण में शुभ ग्रह, 3-6-11 में पापग्रह और अष्टम भाव पूर्णतः शुद्ध होना चाहिए। पुराने या मरम्मत किए घर (सपूर्व/द्वान्द्व) में प्रवेश हेतु माघ, फाल्गुन, वैशाख, ज्येष्ठ के अतिरिक्त कार्तिक व मार्गशीर्ष मास भी ग्राह्य हैं।",
+          "rule_en": "Griha Pravesh requires a fixed or dual ascendant with benefics in kendras/trikonas, malefics in 3/6/11, and a clean 8th house; renovated or previously occupied homes may also be entered in Kartika and Margashirsha.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गृहस्वामी की जन्म राशि से लग्न 8वाँ नहीं होना चाहिए तथा गृहप्रवेश के समय सूर्य-चंद्र का बल शुभ हो।",
+          "exceptions_hi": "किराये के मकान या यात्रा से लौटकर अपने पुराने घर में सपूर्व प्रवेश में गुरु-शुक्र अस्त का कठोर दोष लागू नहीं होता।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        },
+        {
+          "sutra_id": "MC_32",
+          "chapter": "राजाभिषेक प्रकरण",
+          "topic": "job",
+          "title_hi": "उच्च पद-ग्रहण (राज्याभिषेक/नेतृत्व भार) मुहूर्त",
+          "rule_hi": "उच्च प्रशासनिक पद, नेतृत्व या अधिकार ग्रहण करने के लिए शुक्ल पक्ष की द्वितीया, तृतीया, पंचमी, सप्तमी, दशमी, एकादशी या त्रयोदशी तिथि, ध्रुव व क्षिप्र नक्षत्र (रोहिणी, तीनों उत्तरा, पुष्य, हस्त, अश्विनी, पुनर्वसु, श्रवण) और स्थिर लग्न सर्वोत्तम होते हैं।",
+          "rule_en": "Assuming high office or leadership is auspicious during Shukla Paksha in Dhruva or Kshipra nakshatras (Rohini, three Uttaras, Pushya, Hasta, Ashwini, Punarvasu, Shravana) with a fixed ascendant.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "पुष्य",
+            "हस्त",
+            "अश्विनी",
+            "पुनर्वसु",
+            "श्रवण"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "लग्न और दशम भाव में शुभ ग्रह हों तथा सूर्य व गुरु बलवान हों तो दीर्घकालिक यश और अधिकार मिलता है।",
+          "exceptions_hi": "मंगलवार, शनिवार, रिक्ता तिथि और भद्रा में पद-ग्रहण से बचना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-chintamani-kedar-datt-joshi"
+        }
+      ]
+    },
+    {
+      "book_id": "muhurta_martanda",
+      "title_hi": "मुहूर्त मार्तण्ड",
+      "title_en": "Muhurta Martanda",
+      "author_hi": "आचार्य नारायण भट्ट",
+      "author_en": "Acharya Narayana Bhatta",
+      "category": "muhurta_shastra",
+      "archive_url": "https://archive.org/details/muhurta-martanda",
+      "archive_title": "मुहूर्तमार्तण्ड Muhurta Martanda",
+      "total_chapters": 12,
+      "summary_hi": "आचार्य नारायण भट्ट (नारायण दैवज्ञ) द्वारा रचित 'मुहूर्त मार्तण्ड' मुहूर्त शास्त्र का अत्यंत संक्षिप्त, सूत्रबद्ध एवं प्रामाणिक ग्रंथ है। इसमें त्याज्य काल, नक्षत्र संज्ञा, संस्कार, विवाह, गृह, यात्रा, मिश्र मुहूर्त, अनध्याय, गोचर और संक्रांति सहित कुल 12 प्रकरण हैं। अपनी संक्षिप्तता और सटीक नियमों के कारण यह ग्रंथ विद्वान ज्योतिषियों में अत्यंत लोकप्रिय है।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "त्याज्य प्रकरण",
+          "title_en": "Tyajya Prakarana",
+          "key_topics_hi": "शुभ कार्यों में त्याज्य तिथियाँ, गुरु-शुक्र अस्त, भद्रा, व्यतीपात, वैधृति, कुलिक, गंडांत व कुयोग विचार"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "नक्षत्र प्रकरण",
+          "title_en": "Nakshatra Prakarana",
+          "key_topics_hi": "28 नक्षत्रों के देवता, सात नक्षत्र संज्ञाएं (स्थिर, उग्र, चर, क्षिप्र, मृदु, मिश्र, तीक्ष्ण), वारों का स्वभाव व दिन-रात्रि के 30 मुहूर्त स्वामी"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "संस्कार प्रकरण",
+          "title_en": "Sanskar Prakarana",
+          "key_topics_hi": "गर्भाधान, पुंसवन, सीमंत, नामकरण, अन्नप्राशन, चूड़ाकर्म (मुंडन), विद्यारंभ, उपनयन व समावर्तन मुहूर्त"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "विवाह प्रकरण",
+          "title_en": "Vivah Prakarana",
+          "key_topics_hi": "विवाह के शुभ मास, नक्षत्र, कूट मिलान, त्रिबल शुद्धि, लग्न व सप्तशलाका वेध विचार"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "अग्न्याधान प्रकरण",
+          "title_en": "Agnyadhana Prakarana",
+          "key_topics_hi": "श्रौत-स्मार्त अग्नि स्थापना एवं यज्ञ आरंभ का संक्षिप्त मुहूर्त निर्णय"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "गृह प्रकरण",
+          "title_en": "Griha Prakarana",
+          "key_topics_hi": "गृहारंभ (शिलान्यास), वास्तु विचार, कालानल-राहुमुख, द्वार स्थापन व गृहप्रवेश मुहूर्त"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "यात्रा प्रकरण",
+          "title_en": "Yatra Prakarana",
+          "key_topics_hi": "यात्रा मुहूर्त, दिशाशूल, योगिनी वास, चंद्रवास, यात्रा लग्न व प्रस्थान नियम"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "मिश्र प्रकरण",
+          "title_en": "Mishra Prakarana",
+          "key_topics_hi": "व्यापार, क्रय-विक्रय, वाहन, कृषि, वस्त्र-आभूषण, औषधि, सेवा आरंभ, ऋण व देवप्रतिष्ठा मुहूर्त"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "अनध्याय प्रकरण",
+          "title_en": "Anadhyaya Prakarana",
+          "key_topics_hi": "वेदाध्ययन एवं स्वाध्याय निषिद्ध तिथियाँ व विशेष काल"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "गोचर प्रकरण",
+          "title_en": "Gochar Prakarana",
+          "key_topics_hi": "नवग्रहों का राशि गोचर फल, वेध व चंद्रबल-ताराबल विचार"
+        },
+        {
+          "chapter_num": 11,
+          "title_hi": "संक्रान्ति प्रकरण",
+          "title_en": "Sankranti Prakarana",
+          "key_topics_hi": "सूर्य संक्रांति का पुण्यकाल, मास गणना और संक्रांति फल"
+        },
+        {
+          "chapter_num": 12,
+          "title_hi": "ग्रन्थालंकार",
+          "title_en": "Granthalankara",
+          "key_topics_hi": "आचार्य नारायण भट्ट का आत्मपरिचय, वंश-परंपरा और ग्रंथ रचना काल का वर्णन"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MM_01",
+          "chapter": "त्याज्य प्रकरण",
+          "topic": "panchang",
+          "title_hi": "शुभ कार्यों में प्रमुख त्याज्य पंचांग दोष",
+          "rule_hi": "किसी भी मांगलिक कार्य में रिक्ता तिथि (4, 9, 14), अमावस्या, व्यतीपात, वैधृति, भद्रा (विष्टि), क्षय-अधिक मास, ग्रहण के पूर्व-पश्चात के तीन दिन तथा गुरु-शुक्र के अस्त, बाल्य व वृद्धत्व काल का त्याग करना चाहिए।",
+          "rule_en": "Auspicious undertakings must avoid Rikta tithis (4, 9, 14), Amavasya, Vyatipata, Vaidhriti, Bhadra, Adhika/Kshaya months, three days around eclipses, and Jupiter/Venus combustion.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विष्कंभ और वज्र की प्रारंभिक 3 घटी, शूल की 5, गंड-अतिगंड की 6, व्याघात की 9 तथा परिघ का पूर्वार्ध त्याज्य होता है।",
+          "exceptions_hi": "दैनिक नित्य कर्म, आपात चिकित्सा और अपरिहार्य यात्रा में केवल अत्यंत अशुभ काल छोड़कर कार्य किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_02",
+          "chapter": "त्याज्य प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "भद्रा वास एवं मृत्युलोक भद्रा का परिहार",
+          "rule_hi": "भद्रा जब पृथ्वी लोक (कर्क, सिंह, कुंभ, मीन के चंद्रमा) में हो तब सभी शुभ कार्यों में विघ्न करती है; स्वर्ग या पाताल वास होने पर उसका अशुभ प्रभाव पृथ्वी पर नहीं पड़ता।",
+          "rule_en": "Bhadra causes obstacles on Earth when the Moon is in Cancer, Leo, Aquarius, or Pisces; when residing in heaven or the netherworld, its malefic effect does not apply on Earth.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विशेषकर विवाह, गृहप्रवेश, रक्षाबंधन और यज्ञारंभ में भद्रा मुख व मृत्युलोक भद्रा का पूर्ण त्याग आवश्यक है।",
+          "exceptions_hi": "भद्रा की पूँछ (अंतिम तीन घटी) में किया गया कार्य सफल होता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_03",
+          "chapter": "त्याज्य प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "पंचक में वर्जित कर्म एवं सावधानी",
+          "rule_hi": "धनिष्ठा के तृतीय चरण से रेवती के अंत तक पाँच नक्षत्रों (कुंभ व मीन चंद्रमा) में पंचक रहता है। इस काल में दक्षिण यात्रा, छत डालना, चारपाई बुनना और ईंधन संग्रह वर्जित माना गया है।",
+          "rule_en": "During Panchaka (Moon in Aquarius and Pisces from Dhanishtha 3rd pada to Revati), southbound travel, roofing, bed weaving, and fuel gathering are forbidden.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "मकान निर्माण में छत ढलाई (गृहगोपन) पंचक समाप्त होने के बाद ही करनी चाहिए।",
+          "exceptions_hi": "व्यापार, वाहन क्रय और सामान्य कार्यालयी कार्यों में पंचक बाधक नहीं बनता।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_04",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "panchang",
+          "title_hi": "नक्षत्रों एवं वारों का सात वर्गों में स्वभाव विभाजन",
+          "rule_hi": "रोहिणी व तीनों उत्तरा स्थिर (ध्रुव); तीनों पूर्वा, मघा, भरणी उग्र; स्वाती, पुनर्वसु, श्रवण, धनिष्ठा, शतभिषा चर; अश्विनी, हस्त, अभिजित, पुष्य क्षिप्र; अनुराधा, रेवती, मृगशिरा, चित्रा मृदु; कृत्तिका, विशाखा मिश्र; तथा मूल, आश्लेषा, ज्येष्ठा, आर्द्रा तीक्ष्ण हैं। रविवार से शनिवार तक वार भी क्रमशः स्थिर, चर, उग्र, मिश्र, क्षिप्र, मृदु और तीक्ष्ण स्वभाव के होते हैं।",
+          "rule_en": "The 28 nakshatras and 7 weekdays mirror seven temperaments—Fixed (Sun), Movable (Mon), Fierce (Tue), Mixed (Wed), Swift (Thu), Soft (Fri), and Sharp (Sat)—guiding task selection.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अभिजित",
+            "मृगशिरा",
+            "रेवती",
+            "चित्रा",
+            "अनुराधा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विद्वान व्यक्ति को कार्य की प्रकृति के अनुरूप नक्षत्र और वार का चयन करने से सिद्धि मिलती है।",
+          "exceptions_hi": "क्षीण चंद्रमा, सूर्य, शनि, मंगल, राहु-केतु और उनके साथ युत बुध पाप फलदायी माने गए हैं।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_05",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "panchang",
+          "title_hi": "दिन व रात्रि के 30 मुहूर्त एवं अभिजित मुहूर्त का उपयोग",
+          "rule_hi": "दिन के 15 और रात्रि के 15 मुहूर्तों के स्वामी क्रमशः नक्षत्रों के देवता होते हैं। जिस नक्षत्र के लिए जो कार्य विहित है, वह उस नक्षत्र के देवता के मुहूर्त में किया जा सकता है। दिन का आठवाँ 'अभिजित' मुहूर्त सर्वाधिक शुभ और दोषनाशक है।",
+          "rule_en": "The 15 diurnal and 15 nocturnal Muhurtas are ruled by nakshatra deities; an activity prescribed for a nakshatra may be done in its deity's Muhurta, with midday Abhijit being supremely auspicious.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अभिजित"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "मंगलवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "जब उपयुक्त नक्षत्र न मिल रहा हो तब अभिजित अथवा तत्तद् देवता के मुहूर्त का आश्रय लिया जाता है।",
+          "exceptions_hi": "बुधवार को अभिजित मुहूर्त में बड़े शुभ कार्यों से बचने का निर्देश मिलता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_06",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "panchang",
+          "title_hi": "सर्वार्थ सिद्धि एवं अमृत सिद्धि योग का संक्षिप्त निर्णय",
+          "rule_hi": "गुरुवार को पुष्य, रविवार को हस्त, सोमवार को मृगशिरा, बुधवार को अनुराधा और शुक्रवार को रेवती नक्षत्र का संयोग अमृत सिद्धि तथा वार-नक्षत्र के विशिष्ट संयोग सर्वार्थ सिद्धि योग बनाकर सामान्य तिथि-वार दोषों को शांत करते हैं।",
+          "rule_en": "Amrit Siddhi and Sarvartha Siddhi weekday-nakshatra combinations neutralize routine blemishes and confer success in new ventures.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "पुष्य",
+            "हस्त",
+            "मृगशिरा",
+            "अनुराधा",
+            "रेवती",
+            "अश्विनी",
+            "रोहिणी",
+            "श्रवण"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "इन योगों में व्यवसाय, स्वर्ण क्रय, शिक्षा और अनुबंध अत्यंत लाभकारी रहते हैं।",
+          "exceptions_hi": "गुरु-पुष्य योग विवाह के लिए सर्वथा वर्जित माना गया है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_07",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "नामकरण एवं निष्क्रमण संस्कार मुहूर्त",
+          "rule_hi": "नामकरण जन्म के 11वें या 12वें दिन ध्रुव, मृदु, क्षिप्र या चर नक्षत्रों में शुभ वारों (सोम, बुध, गुरु, शुक्र) को करना चाहिए। निष्क्रमण (शिशु को पहली बार बाहर ले जाना) तीसरे या चौथे मास में इन्हीं शुभ नक्षत्रों व शुभ तिथियों में प्रशस्त है।",
+          "rule_en": "Namakarana (11th/12th day) and Nishkramana (3rd/4th month) are performed in Dhruva, Mridu, Kshipra, or Chara nakshatras on benefic weekdays.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "लग्न शुद्ध हो, रिक्ता तिथि व अमावस्या न हो तथा शिशु का चंद्रबल अनुकूल हो।",
+          "exceptions_hi": "मंगलवार और शनिवार को नामकरण और निष्क्रमण टालना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_08",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "अन्नप्राशन एवं चूड़ाकर्म (मुंडन) नियम",
+          "rule_hi": "अन्नप्राशन पुत्र का सम मास (6, 8, 10, 12) व कन्या का विषम मास (5, 7, 9, 11) में शुभ वार व मृदु-क्षिप्र-चर नक्षत्रों में करें। मुंडन संस्कार उत्तरायण में विषम वर्ष (1, 3, 5) में शुक्ल पक्ष और उदित गुरु-शुक्र में करना शुभ है।",
+          "rule_en": "Annaprashana occurs in even months for boys and odd months for girls; Mundan is done in odd years during Uttarayana, Shukla Paksha, with Jupiter and Venus risen.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "मुंडन में अष्टम भाव शुद्ध हो तथा जन्म मास, जन्म नक्षत्र और जन्म वार का त्याग किया जाए।",
+          "exceptions_hi": "चैत्र और पौष मास में मुंडन वर्जित माना गया है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_09",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "विद्यारंभ एवं उपनयन संस्कार मुहूर्त",
+          "rule_hi": "विद्यारंभ उत्तरायण के शुभ मासों में अश्विनी, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाती, श्रवण, धनिष्ठा, शतभिषा और रेवती नक्षत्र में बुध, गुरु या शुक्र के वार व लग्न में करें। उपनयन संस्कार माघ से ज्येष्ठ तक गुरुबल व सूर्यबल शुद्ध होने पर किया जाता है।",
+          "rule_en": "Vidyarambha is auspicious in Uttarayana on benefic weekdays under swift/movable nakshatras; Upanayana requires Magha–Jyeshtha with strong Jupiter and Sun.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            6,
+            10,
+            11,
+            12
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "प्रतिपदा, अष्टमी, चतुर्दशी, पूर्णिमा और अमावस्या (अनध्याय तिथियाँ) विद्यारंभ में त्याज्य हैं।",
+          "exceptions_hi": "माघ शुक्ल पंचमी (वसंत पंचमी) को विद्यारंभ के लिए सर्वदोषरहित शुभ दिन माना जाता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_10",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह हेतु शुभ मास, नक्षत्र एवं तिथि निर्णय",
+          "rule_hi": "मार्गशीर्ष, माघ, फाल्गुन, वैशाख, ज्येष्ठ और आषाढ़ (देवशयनी पूर्व) मास विवाह हेतु प्रशस्त हैं। रोहिणी, मृगशिरा, मघा, तीनों उत्तरा, हस्त, स्वाती, अनुराधा, मूल और रेवती नक्षत्रों में विवाह करने से दांपत्य सुख व समृद्धि मिलती है।",
+          "rule_en": "Marriage is favorable in Margashirsha, Magha, Phalguna, Vaishakha, Jyeshtha, and early Ashadha under the 11 classical marriage nakshatras.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "मघा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "मूल",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "वर का सूर्यबल, कन्या का गुरुबल, दोनों का चंद्रबल तथा गुरु-शुक्र का उदित होना अनिवार्य है।",
+          "exceptions_hi": "सूर्य के धनु और मीन राशि में रहने (खरमास) तथा चातुर्मास में विवाह सर्वथा वर्जित है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_11",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह लग्न, सप्तशलाका वेध एवं जामित्र शुद्धि",
+          "rule_hi": "विवाह लग्न में सप्तम (जामित्र) स्थान पापग्रहों से पूर्णतः रिक्त होना चाहिए, अष्टम में मंगल तथा षष्ठ में शुक्र न हो। सप्तशलाका चक्र के अनुसार विवाह नक्षत्र का किसी ग्रह द्वारा वेध न हो तो दांपत्य जीवन निष्कंटक रहता है।",
+          "rule_en": "In a marriage ascendant, the 7th house (Jamitra) must be free of malefics, Mars must not occupy the 8th nor Venus the 6th, and the marriage nakshatra must be free from Saptashalaka Vedha.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "लग्न में शुभ ग्रह (गुरु, शुक्र या बुध) होने से अनेक छोटे लग्न दोष शांत हो जाते हैं।",
+          "exceptions_hi": "गोधूलि वेला को आपात स्थिति में दोषनाशक विवाह लग्न माना गया है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_12",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "वर-कन्या अष्टकूट मिलान एवं दोष परिहार",
+          "rule_hi": "विवाह से पूर्व वर-कन्या के नक्षत्र व राशि से अष्टकूट (वर्ण, वश्य, तारा, योनि, ग्रहमैत्री, गण, भकूट, नाड़ी) की परीक्षा करनी चाहिए। इनमें ग्रहमैत्री, भकूट और नाड़ी का महत्व सर्वाधिक है।",
+          "rule_en": "Pre-marital Ashtakoota matching examines 8 factors from natal Moon signs and nakshatras, with Graha Maitri, Bhakoot, and Nadi carrying primary weight.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "नाड़ी दोष या भकूट दोष होने पर यदि राशि स्वामी परस्पर मित्र हों या एक ही हों तो दोष का शमन हो जाता है।",
+          "exceptions_hi": "रोहिणी, मृगशिरा, आर्द्रा, ज्येष्ठा, कृत्तिका, पुष्य, श्रवण, रेवती और उत्तराभाद्रपदा में एक नक्षत्र होने पर भी चरण भेद से नाड़ी दोष नहीं लगता।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_13",
+          "chapter": "गृह प्रकरण",
+          "topic": "property",
+          "title_hi": "गृहारंभ (भूमि पूजन व शिलान्यास) मुहूर्त",
+          "rule_hi": "नवीन गृह निर्माण का आरंभ वैशाख, श्रावण, मार्गशीर्ष, पौष और फाल्गुन मास में, रोहिणी, मृगशिरा, तीनों उत्तरा, हस्त, चित्रा, स्वाती, अनुराधा, श्रवण, धनिष्ठा, शतभिषा और रेवती नक्षत्र तथा स्थिर लग्न में करना शुभ है।",
+          "rule_en": "Starting house construction is auspicious in Vaishakha, Shravana, Margashirsha, Pausha, and Phalguna in Dhruva, Mridu, or Chara nakshatras with a fixed ascendant.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "गृहारंभ में सूर्य की स्थिति के अनुसार राहु का मुख देखकर उससे विपरीत कोण से नींव खोदनी चाहिए।",
+          "exceptions_hi": "मंगलवार, रविवार, रिक्ता तिथि और गुरु-शुक्र अस्त में गृहारंभ निषिद्ध है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_14",
+          "chapter": "गृह प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "अपूर्व (नवीन) गृहप्रवेश मुहूर्त नियम",
+          "rule_hi": "नवनिर्मित घर में प्रवेश उत्तरायण के माघ, फाल्गुन, वैशाख और ज्येष्ठ मास में शुक्ल पक्ष की शुभ तिथियों (2, 3, 5, 7, 10, 11, 13) तथा स्थिर व मृदु नक्षत्रों में करना अत्यंत धन-धान्यप्रद होता है।",
+          "rule_en": "Entering a newly constructed home is best in Magha, Phalguna, Vaishakha, or Jyeshtha during Shukla Paksha under fixed or soft nakshatras.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "चित्रा",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "धनिष्ठा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "लग्न स्थिर (वृष, सिंह, वृश्चिक, कुंभ) हो, केंद्र-त्रिकोण में शुभ ग्रह हों और अष्टम भाव पापग्रहों से शुद्ध हो।",
+          "exceptions_hi": "मंगलवार और रविवार को गृहप्रवेश नहीं करना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_15",
+          "chapter": "गृह प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "सपूर्व (पुराने/किराये के घर) में गृहप्रवेश नियम",
+          "rule_hi": "यदि पुराने या मरम्मत किए गए घर में पुनः प्रवेश करना हो तो उत्तरायण की अनिवार्यता नहीं रहती; कार्तिक और मार्गशीर्ष मास में भी शुभ तिथि, वार, नक्षत्र और शुद्ध चंद्रबल देखकर प्रवेश किया जा सकता है।",
+          "rule_en": "Re-entering a renovated or previously occupied home does not strictly require Uttarayana; Kartika and Margashirsha are also acceptable with auspicious Panchang and Chandra Bala.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "प्रवेश के दिन भद्रा, रिक्ता तिथि और कर्ता का घात चंद्रमा (4, 8, 12वाँ) न हो।",
+          "exceptions_hi": "दक्षिणायन में केवल अत्यंत आवश्यक होने पर ही वास्तु पूजन सहित सपूर्व प्रवेश किया जाता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_16",
+          "chapter": "यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "यात्रा के शुभ नक्षत्र, वार और प्रस्थान लग्न",
+          "rule_hi": "यात्रा के लिए अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, अनुराधा, श्रवण, धनिष्ठा और रेवती नक्षत्र श्रेष्ठ हैं। लग्न से केंद्र-त्रिकोण में शुभ ग्रह, 3-6-11 में पापग्रह और अष्टम भाव शुद्ध होने पर यात्रा सफल व सुरक्षित होती है।",
+          "rule_en": "Travel succeeds in Ashwini, Mrigashira, Punarvasu, Pushya, Hasta, Anuradha, Shravana, Dhanishtha, and Revati with benefics in kendra/trikona and a clean 8th house.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "यात्रा में भरणी, कृत्तिका, आर्द्रा, आश्लेषा, मघा और विशाखा नक्षत्रों का त्याग करना चाहिए।",
+          "exceptions_hi": "उसी दिन लौट आने वाली छोटी यात्रा में कठोर यात्रा मुहूर्त के स्थान पर केवल शुभ चौघड़िया/होरा और दिशाशूल देखा जाता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_17",
+          "chapter": "यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "योगिनी वास एवं दिशाशूल विचार",
+          "rule_hi": "यात्रा में योगिनी (तिथि के अनुसार दिशा विशेष में स्थित) का सम्मुख या दाहिनी ओर होना अशुभ माना गया है; वाम (बाईं) या पृष्ठ (पीठ पीछे) की योगिनी सफलता देती है। इसी प्रकार वार अनुसार दिशाशूल का भी विचार करना चाहिए।",
+          "rule_en": "In travel, Yogini (determined by Tithi) should be to the left or behind the traveler, never in front or on the right; weekday Dishashula must also be avoided.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "चंद्रमा सम्मुख या दाहिनी ओर हो तथा योगिनी बाईं या पीछे हो तो यात्रा निर्विघ्न पूर्ण होती है।",
+          "exceptions_hi": "रात्रि प्रवास या कार्यवश आवश्यक यात्रा में प्रस्थान (प्रस्थ) रखकर दिशाशूल का परिहार किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_18",
+          "chapter": "मिश्र प्रकरण",
+          "topic": "business",
+          "title_hi": "व्यापार, दुकान आरंभ एवं क्रय-विक्रय नियम",
+          "rule_hi": "नवीन व्यापार या दुकान आरंभ करने के लिए क्षिप्र (अश्विनी, पुष्य, हस्त, अभिजित), ध्रुव (रोहिणी, तीनों उत्तरा) और अनुराधा नक्षत्र तथा बुध, गुरु, शुक्र व सोमवार श्रेष्ठ हैं। वस्तु क्रय में रेवती, अश्विनी, स्वाती, श्रवण, चित्रा और शतभिषा नक्षत्र लाभकारी हैं।",
+          "rule_en": "Starting a business or shop favors Kshipra, Dhruva, and Anuradha nakshatras on Wed, Thu, Fri, or Mon; buying merchandise favors Revati, Ashwini, Swati, Shravana, Chitra, and Shatabhisha.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "अनुराधा",
+            "रेवती",
+            "स्वाती",
+            "श्रवण",
+            "चित्रा"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "रिक्ता तिथि, मंगलवार और कुंभ लग्न का त्याग कर शुभ लग्न में व्यापार आरंभ करने से निरंतर वृद्धि होती है।",
+          "exceptions_hi": "रविवार को भी यदि पुष्य या हस्त नक्षत्र हो तो दुकान व व्यापार आरंभ शुभ रहता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_19",
+          "chapter": "मिश्र प्रकरण",
+          "topic": "vahan",
+          "title_hi": "वाहन क्रय एवं प्रथम संचालन मुहूर्त",
+          "rule_hi": "नवीन वाहन (यान/सवारी) खरीदने या पहली बार चलाने के लिए चर (पुनर्वसु, स्वाती, श्रवण, धनिष्ठा, शतभिषा) और क्षिप्र (अश्विनी, पुष्य, हस्त) नक्षत्र तथा सोमवार, बुधवार, गुरुवार व शुक्रवार सर्वोत्तम हैं।",
+          "rule_en": "Buying or inaugurating a vehicle is most auspicious in Chara (Punarvasu, Swati, Shravana, Dhanishtha, Shatabhisha) and Kshipra (Ashwini, Pushya, Hasta) nakshatras on Mon, Wed, Thu, or Fri.",
+          "favorable_tithis": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "स्वाती",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "मृगशिरा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "चतुर्थ भाव (वाहन भाव) और लग्न शुद्ध हों तथा रिक्ता तिथि व मंगलवार न हो।",
+          "exceptions_hi": "राहुकाल और भद्रा छोड़कर सर्वार्थ सिद्धि योग में भी वाहन क्रय किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_20",
+          "chapter": "मिश्र प्रकरण",
+          "topic": "gold_investment",
+          "title_hi": "स्वर्ण-आभूषण क्रय, धारण एवं ऋण-धन व्यवहार",
+          "rule_hi": "स्वर्ण व आभूषण धारण तथा निवेश हेतु पुष्य, पुनर्वसु, हस्त, अश्विनी, चित्रा, स्वाती, अनुराधा, श्रवण, धनिष्ठा और रेवती नक्षत्र श्रेष्ठ हैं। मंगलवार, संक्रांति और रविवार को ऋण नहीं लेना चाहिए तथा बुधवार को धन उधार नहीं देना चाहिए।",
+          "rule_en": "Gold purchase, jewelry wearing, and investments thrive in Pushya, Punarvasu, Hasta, Ashwini, Chitra, Swati, Anuradha, Shravana, Dhanishtha, and Revati; avoid borrowing on Tue/Sun/Sankranti and lending on Wed.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "पुष्य",
+            "पुनर्वसु",
+            "हस्त",
+            "अश्विनी",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गुरु-पुष्य और रवि-पुष्य योग स्वर्ण क्रय एवं दीर्घकालिक निवेश के लिए सर्वाधिक प्रशस्त हैं।",
+          "exceptions_hi": "रिक्ता तिथि, भद्रा और अमावस्या में स्वर्ण निवेश व ऋण लेन-देन से बचना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_21",
+          "chapter": "मिश्र प्रकरण",
+          "topic": "job",
+          "title_hi": "सेवा ग्रहण (नौकरी आरंभ) एवं नियोक्ता-कर्मचारी मैत्री",
+          "rule_hi": "नई नौकरी या सेवा आरंभ करने के लिए अश्विनी, पुष्य, हस्त, अभिजित और अनुराधा नक्षत्र तथा रविवार, बुधवार, गुरुवार व शुक्रवार शुभ हैं। सौम्य लग्न में दशम या एकादश भाव में बलवान सूर्य या मंगल होने पर कार्यक्षेत्र में मान-सम्मान मिलता है।",
+          "rule_en": "Joining a new job is auspicious in Ashwini, Pushya, Hasta, Abhijit, or Anuradha on Sun, Wed, Thu, or Fri, with a benefic ascendant and strong Sun or Mars in the 10th or 11th house.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अभिजित",
+            "अनुराधा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "कर्मचारी का चंद्रबल व ताराबल शुद्ध होना तथा रिक्ता तिथि का न होना आवश्यक है।",
+          "exceptions_hi": "मंगलवार और शनिवार को प्रथम कार्य-दिवस आरंभ करने से बचना चाहिए।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_22",
+          "chapter": "मिश्र प्रकरण",
+          "topic": "property",
+          "title_hi": "भूमि क्रय-विक्रय एवं देव-प्रतिष्ठा मुहूर्त",
+          "rule_hi": "भूमि व अचल संपत्ति के क्रय हेतु ध्रुव नक्षत्र (रोहिणी, तीनों उत्तरा), मृगशिरा, पुनर्वसु, अनुराधा और विशाखा नक्षत्र तथा गुरुवार व शुक्रवार श्रेष्ठ हैं। देवप्रतिष्ठा और जलाशय निर्माण उत्तरायण में शुक्ल पक्ष व उदित गुरु-शुक्र में करना चाहिए।",
+          "rule_en": "Land transactions favor Thursdays and Fridays in Dhruva nakshatras, Mrigashira, Punarvasu, Anuradha, and Vishakha; deity/reservoir consecration requires Uttarayana and Shukla Paksha.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "अनुराधा",
+            "विशाखा"
+          ],
+          "favorable_varas": [
+            "गुरुवार",
+            "शुक्रवार",
+            "बुधवार",
+            "सोमवार"
+          ],
+          "conditions_hi": "अष्टम भाव शुद्ध हो तथा भद्रा, व्यतीपात और वैधृति योग न हों।",
+          "exceptions_hi": "मंगलवार और रिक्ता तिथियों में भूमि क्रय या प्रतिष्ठा कर्म वर्जित है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_23",
+          "chapter": "गोचर प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "चंद्रबल व नवग्रह गोचर वेध शुद्धि",
+          "rule_hi": "जन्म राशि से गोचर चंद्रमा 1, 3, 6, 7, 10, 11वें स्थान में शुभ होता है और 4, 8, 12वें में अशुभ। इसी प्रकार शुभ गोचर वाले ग्रह पर यदि वेध स्थान में कोई अन्य ग्रह स्थित हो तो शुभ फल रुक जाता है, अतः मुहूर्त में वेध शुद्धि भी देखनी चाहिए।",
+          "rule_en": "Transit Moon is auspicious in 1, 3, 6, 7, 10, 11 from natal Moon and unfavorable in 4, 8, 12; planetary Vedha (obstruction) should also be checked in Gochar evaluation.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "सूर्य-शनि और चंद्र-बुध में परस्पर वेध नहीं होता, यह गोचर का प्रमुख सिद्धांत है।",
+          "exceptions_hi": "शुक्ल पक्ष में 2, 5 और 9वाँ चंद्रमा सामान्य कार्यों में मध्यम शुभ फल देता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        },
+        {
+          "sutra_id": "MM_24",
+          "chapter": "गोचर प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "ताराबल शुद्धि एवं दुष्ट तारा निवारण",
+          "rule_hi": "जन्म नक्षत्र से मुहूर्त नक्षत्र की गणना में 2 (संपत), 4 (क्षेम), 6 (साधक), 8 (मित्र) और 9 (अतिमित्र) तारा शुभ होते हैं। 3 (विपत), 5 (प्रत्यरि) और 7 (वध) तारा में शुभ कार्य नहीं करने चाहिए।",
+          "rule_en": "Tarabala counts 2 (Sampat), 4 (Kshema), 6 (Sadhaka), 8 (Mitra), and 9 (Atimitra) are auspicious; 3 (Vipat), 5 (Pratyari), and 7 (Vadha) must be avoided.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विवाह, यात्रा, गृहप्रवेश और व्यवसाय आरंभ में ताराबल व चंद्रबल दोनों का अनुकूल होना श्रेष्ठ है।",
+          "exceptions_hi": "अत्यंत आवश्यक कार्य में विपत, प्रत्यरि या वध तारा का दोष गुड़, लवण या स्वर्ण दान से शांत किया जा सकता है।",
+          "source_url": "https://archive.org/details/muhurta-martanda"
+        }
+      ]
+    },
+    {
+      "book_id": "muhurta_ganapati",
+      "title_hi": "मुहूर्त गणपति",
+      "title_en": "Muhurta Ganapati",
+      "author_hi": "आचार्य गणपति रावल",
+      "author_en": "Acharya Ganapati Rawal",
+      "category": "muhurta_shastra",
+      "archive_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress",
+      "archive_title": "Muhurta Ganapati 1885 Naval Kishore Press",
+      "total_chapters": 25,
+      "summary_hi": "आचार्य गणपति रावल द्वारा विरचित 'मुहूर्त गणपति' वैदिक मुहूर्त शास्त्र का अत्यंत विशाल एवं विश्वकोशीय ग्रंथ है, जिसमें 25 प्रकरण और 2,000 से अधिक श्लोक संकलित हैं। इसमें पंचांग के पाँचों अंगों (तिथि, वार, नक्षत्र, योग, करण), चंद्र-ताराबल, लग्न शुद्धि, वस्त्र-आभूषण-व्यवसाय, संस्कार, विवाह, यात्रा, वास्तु और गृहप्रवेश का सूक्ष्म व सर्वांगीण विवेचन मिलता है।",
+      "chapters": [
+        {
+          "chapter_num": 1,
+          "title_hi": "संवत्सरादि प्रकरण",
+          "title_en": "Samvatsaradi Prakarana",
+          "key_topics_hi": "संवत्सर, अयन, ऋतु, मास और काल विभाग के नियम"
+        },
+        {
+          "chapter_num": 2,
+          "title_hi": "तिथि प्रकरण",
+          "title_en": "Tithi Prakarana",
+          "key_topics_hi": "प्रतिपदा से पूर्णिमा-अमावस्या तक तिथियों के देवता, संज्ञा और विहित कर्म"
+        },
+        {
+          "chapter_num": 3,
+          "title_hi": "वार प्रकरण",
+          "title_en": "Vara Prakarana",
+          "key_topics_hi": "सातों वारों के गुणधर्म, विहित-निषिद्ध कार्य और कालहोरा"
+        },
+        {
+          "chapter_num": 4,
+          "title_hi": "नक्षत्र प्रकरण",
+          "title_en": "Nakshatra Prakarana",
+          "key_topics_hi": "28 नक्षत्रों के देवता, वर्ग, मुख-दिशा, पंचक और कार्य विधान"
+        },
+        {
+          "chapter_num": 5,
+          "title_hi": "योग प्रकरण",
+          "title_en": "Yoga Prakarana",
+          "key_topics_hi": "विष्कंभादि 27 पंचांग योगों के शुभाशुभ फल और त्याज्य घटी"
+        },
+        {
+          "chapter_num": 6,
+          "title_hi": "करण प्रकरण",
+          "title_en": "Karana Prakarana",
+          "key_topics_hi": "11 करणों का स्वरूप तथा भद्रा (विष्टि) के मुख-पुच्छ व वास नियम"
+        },
+        {
+          "chapter_num": 7,
+          "title_hi": "चंद्रताराबल प्रकरण",
+          "title_en": "Chandra Tarabala Prakarana",
+          "key_topics_hi": "अवकहड़ा चक्र, चंद्रबल, चंद्र अवस्थाएं, ताराबल और दुष्ट तारा दान"
+        },
+        {
+          "chapter_num": 8,
+          "title_hi": "शुभाशुभ प्रकरण",
+          "title_en": "Shubhashubha Prakarana",
+          "key_topics_hi": "आनंदादि 28 योग, सर्वार्थ सिद्धि, अमृत सिद्धि, दग्ध, यमघंटक व मृत्यु योग"
+        },
+        {
+          "chapter_num": 9,
+          "title_hi": "त्याज्य प्रकरण",
+          "title_en": "Tyajya Prakarana",
+          "key_topics_hi": "गुरु-शुक्र अस्त, मलमास, ग्रहण और सर्वथा वर्जित काल"
+        },
+        {
+          "chapter_num": 10,
+          "title_hi": "लग्न प्रकरण",
+          "title_en": "Lagna Prakarana",
+          "key_topics_hi": "राशियों के स्वरूप, भाव शुद्धि, शुभ-अशुभ लग्न और लग्नबल"
+        },
+        {
+          "chapter_num": 11,
+          "title_hi": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "title_en": "Navambaralankaradharanadi Muhurta Prakarana",
+          "key_topics_hi": "वस्त्र-आभूषण धारण, स्वर्ण क्रय, दुकान-व्यापार, भूमि क्रय-विक्रय, वाहन, कृषि, ऋण व सेवा आरंभ"
+        },
+        {
+          "chapter_num": 12,
+          "title_hi": "संक्रांति प्रकरण",
+          "title_en": "Sankranti Prakarana",
+          "key_topics_hi": "सूर्य संक्रांति का पुण्यकाल, भेद और फल विचार"
+        },
+        {
+          "chapter_num": 13,
+          "title_hi": "गोचर प्रकरण",
+          "title_en": "Gochar Prakarana",
+          "key_topics_hi": "नवग्रहों का गोचर फल, वेध व पाद विचार"
+        },
+        {
+          "chapter_num": 14,
+          "title_hi": "संस्कार प्रकरण",
+          "title_en": "Sanskar Prakarana",
+          "key_topics_hi": "गर्भाधान से समावर्तन तक षोडश संस्कार, अभुक्त मूल और मूलवास"
+        },
+        {
+          "chapter_num": 15,
+          "title_hi": "विवाह प्रकरण",
+          "title_en": "Vivah Prakarana",
+          "key_topics_hi": "विस्तृत अष्टकूट मिलान, विवाह मास-तिथि-नक्षत्र, त्रिबल शुद्धि व लग्न महादोष"
+        },
+        {
+          "chapter_num": 16,
+          "title_hi": "वधूप्रवेश प्रकरण",
+          "title_en": "Vadhu Pravesh Prakarana",
+          "key_topics_hi": "नववधू का वर गृह में प्रथम प्रवेश मुहूर्त"
+        },
+        {
+          "chapter_num": 17,
+          "title_hi": "द्विरागमन प्रकरण",
+          "title_en": "Dviragamana Prakarana",
+          "key_topics_hi": "गौना / द्विरागमन के शुभ काल व शुक्र सम्मुख नियम"
+        },
+        {
+          "chapter_num": 18,
+          "title_hi": "अग्न्याधान प्रकरण",
+          "title_en": "Agnyadhana Prakarana",
+          "key_topics_hi": "यज्ञ-अग्नि स्थापन और अग्निवास विचार"
+        },
+        {
+          "chapter_num": 19,
+          "title_hi": "राज्याभिषेक प्रकरण",
+          "title_en": "Rajyabhisheka Prakarana",
+          "key_topics_hi": "राज्याभिषेक एवं उच्च पद-अधिकार ग्रहण मुहूर्त"
+        },
+        {
+          "chapter_num": 20,
+          "title_hi": "प्रवेशांतं यात्रा प्रकरण",
+          "title_en": "Praveshantam Yatra Prakarana",
+          "key_topics_hi": "यात्रा प्रस्थान, दिशाशूल, योगिनी, शकुन और गृह वापसी मुहूर्त"
+        },
+        {
+          "chapter_num": 21,
+          "title_hi": "वास्तु प्रकरण",
+          "title_en": "Vastu Prakarana",
+          "key_topics_hi": "भूमि परीक्षा, वास्तु पुरुष, गृहारंभ, शिलान्यास और द्वार स्थापना"
+        },
+        {
+          "chapter_num": 22,
+          "title_hi": "गृहप्रवेश प्रकरण",
+          "title_en": "Griha Pravesh Prakarana",
+          "key_topics_hi": "अपूर्व, सपूर्व व द्वान्द्व गृहप्रवेश के विस्तृत नियम और वास्तु शांति"
+        },
+        {
+          "chapter_num": 23,
+          "title_hi": "जलाशयारामदेवताप्रासादप्रतिष्ठा प्रकरण",
+          "title_en": "Jalashayarama Devata Prasada Pratishtha Prakarana",
+          "key_topics_hi": "कुआँ-तालाब, उद्यान और देव मंदिर प्राण-प्रतिष्ठा मुहूर्त"
+        },
+        {
+          "chapter_num": 24,
+          "title_hi": "मिश्र प्रकरण",
+          "title_en": "Mishra Prakarana",
+          "key_topics_hi": "शकुन, स्वप्न फल, वर्षा विचार और सामुद्रिक लक्षण"
+        },
+        {
+          "chapter_num": 25,
+          "title_hi": "ग्रंथालंकार प्रकरण",
+          "title_en": "Granthalankara Prakarana",
+          "key_topics_hi": "आचार्य गणपति रावल का वंश परिचय एवं ग्रंथ समापन विवरण"
+        }
+      ],
+      "sutras": [
+        {
+          "sutra_id": "MG_01",
+          "chapter": "तिथि प्रकरण",
+          "topic": "panchang",
+          "title_hi": "तिथि शुद्धि एवं नन्दादि पाँच वर्गों का कार्य विधान",
+          "rule_hi": "नन्दा तिथियों (1, 6, 11) में वास्तु, उत्सव व संगीत; भद्रा (2, 7, 12) में विवाह, यात्रा, वाहन व व्यापार; जया (3, 8, 13) में शस्त्र, न्याय व प्रतियोगिता; और पूर्णा (5, 10, 15) में सभी मांगलिक व दीर्घकालिक कार्य सिद्ध होते हैं।",
+          "rule_en": "Nanda tithis (1,6,11) suit festivities and Vastu; Bhadra (2,7,12) suits marriage, travel, vehicles, and trade; Jaya (3,8,13) suits competition/litigation; Purna (5,10,15) suits all major auspicious deeds.",
+          "favorable_tithis": [
+            1,
+            2,
+            3,
+            5,
+            6,
+            7,
+            10,
+            11,
+            12,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "रिक्ता तिथियाँ (4, 9, 14) और अमावस्या सामान्य मांगलिक कार्यों में त्याज्य हैं।",
+          "exceptions_hi": "शनिवार को रिक्ता तिथि पड़ने पर सिद्धा योग बनकर कठोर या न्यायिक कार्यों में सफलता देती है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_02",
+          "chapter": "करण प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "विष्टि (भद्रा) करण के त्याज्य व ग्राह्य कर्म",
+          "rule_hi": "विष्टि (भद्रा) करण में विवाह, उपनयन, गृहप्रवेश, यात्रा और नए व्यापार का आरंभ वर्जित है; परंतु भद्रा में दुर्गा पूजन, दान, शत्रु दमन और उग्र कार्य किए जा सकते हैं। मृत्युलोक वास (कर्क, सिंह, कुंभ, मीन के चंद्रमा) में ही भद्रा विशेष रूप से त्याज्य होती है।",
+          "rule_en": "Vishti (Bhadra) Karana forbids marriage, Upanayana, Griha Pravesh, travel, and new trade when residing on Earth (Moon in Cancer, Leo, Aquarius, Pisces), though Durga worship and charity remain permitted.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "भद्रा के मुख की पाँच घटियों का पूर्ण त्याग आवश्यक है, जबकि पुच्छ की अंतिम तीन घटियाँ विजयदायिनी हैं।",
+          "exceptions_hi": "स्वर्ग या पाताल में भद्रा का वास होने पर पृथ्वी पर शुभ कार्य में इसका दोष नहीं लगता।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_03",
+          "chapter": "नक्षत्र प्रकरण",
+          "topic": "bhadra_panchak",
+          "title_hi": "धनिष्ठादि पंचक नियम एवं पाँच वर्जित कर्म",
+          "rule_hi": "धनिष्ठा के उत्तरार्ध, शतभिषा, पूर्वाभाद्रपदा, उत्तराभाद्रपदा और रेवती— इन पाँच नक्षत्रों (पंचक) में दक्षिण दिशा की यात्रा, शय्या-निर्माण, घर की छत डालना, तृण-काष्ठ संग्रह और दाह-कर्म बिना शांति के वर्जित हैं।",
+          "rule_en": "During the five Panchaka nakshatras (second half of Dhanishtha through Revati), southbound travel, bed-making, house roofing, storing wood/grass, and unpropitiated cremation are prohibited.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "मकान की छत डालते समय पंचक का त्याग विशेष रूप से अनिवार्य है।",
+          "exceptions_hi": "संपत्ति पंजीकरण, व्यापार या सामान्य क्रय-विक्रय पर पंचक का निषेध लागू नहीं होता।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_04",
+          "chapter": "चंद्रताराबल प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "चंद्रबल शुद्धि एवं शुक्ल पक्ष विशेष नियम",
+          "rule_hi": "जन्म राशि से गोचर का चंद्रमा 1, 3, 6, 7, 10 और 11वें स्थान में अत्यंत शुभ फल देता है। 4, 8 और 12वाँ चंद्रमा अशुभ होता है। शुक्ल पक्ष में 2, 5 और 9वाँ चंद्रमा भी शुभ माना जाता है।",
+          "rule_en": "Transit Moon in 1, 3, 6, 7, 10, 11 from natal Moon gives strong Chandra Bala; 4, 8, 12 are unfavorable, while 2, 5, 9 are acceptable in Shukla Paksha.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "प्रत्येक शुभ संस्कार, यात्रा, गृहप्रवेश और विवाह में कर्ता के लिए शुद्ध चंद्रबल आवश्यक है।",
+          "exceptions_hi": "यदि चंद्रमा अपनी स्वराशि (कर्क) या उच्च राशि (वृष) में हो तो 4, 8, 12वें स्थान का दोष कम हो जाता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_05",
+          "chapter": "चंद्रताराबल प्रकरण",
+          "topic": "tara_chandra",
+          "title_hi": "नवतारा चक्र (ताराबल) एवं दुष्ट तारा दान परिहार",
+          "rule_hi": "जन्म नक्षत्र से मुहूर्त नक्षत्र तक गिनकर 9 से भाग देने पर 2 (संपत), 4 (क्षेम), 6 (साधक), 8 (मित्र) और 9 (अतिमित्र) तारा शुभ होते हैं। 1 (जन्म), 3 (विपत), 5 (प्रत्यरि) और 7 (वध) तारा अशुभ होते हैं।",
+          "rule_en": "In the 9-fold Tarabala cycle, 2 (Sampat), 4 (Kshema), 6 (Sadhaka), 8 (Mitra), and 9 (Atimitra) are auspicious; 1 (Janma), 3 (Vipat), 5 (Pratyari), and 7 (Vadha) are adverse.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "आवश्यक कार्य में दुष्ट तारा होने पर उसके त्याज्य प्रारंभिक अंश को छोड़कर कार्य किया जा सकता है।",
+          "exceptions_hi": "विपत तारा में गुड़, प्रत्यरि तारा में नमक तथा वध तारा में तिल व स्वर्ण दान से तारा दोष शांत होता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_06",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "आनंदादि 28 योग एवं दग्ध नक्षत्र निषेध",
+          "rule_hi": "वार और नक्षत्र के संयोग से आनंद, सिद्धि, शुभ, अमृत, छत्र, मित्र, मानस, श्रीवत्स, स्थिर और प्रवर्धमान जैसे शुभ योग तथा कालदंड, धूम्र, ध्वांक्ष, वज्र, मुद्गर, उत्पात, मृत्यु, काण और राक्षस जैसे अशुभ योग बनते हैं। इसी प्रकार शुक्रवार को ज्येष्ठा और शनिवार को रेवती आदि दग्ध नक्षत्र शुभ कार्यों में त्याज्य हैं।",
+          "rule_en": "Weekday-nakshatra pairings yield the 28 Anandadi Yogas (such as Ananda, Siddhi, Amrita, Shubha, Mitra vs. Kaladanda, Mrityu, Utpata) and Dagdha nakshatras (e.g., Fri-Jyeshtha, Sat-Revati) to be avoided.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "उत्पात, मृत्यु, कालदंड और राक्षस योग का संपूर्ण त्याग करना चाहिए।",
+          "exceptions_hi": "अन्य मध्यम अशुभ आनंदादि योगों की केवल प्रारंभिक 1 से 7 नाड़ियाँ छोड़कर शेष समय में कार्य किया जा सकता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_07",
+          "chapter": "शुभाशुभ प्रकरण",
+          "topic": "panchang",
+          "title_hi": "सर्वार्थ सिद्धि, अमृत सिद्धि एवं अभिजित मुहूर्त महिमा",
+          "rule_hi": "वार-नक्षत्र के विशिष्ट संयोग से बनने वाले सर्वार्थ सिद्धि और अमृत सिद्धि योग तथा मध्याह्न का अभिजित मुहूर्त समस्त साधारण कुयोगों का नाश करके कार्य में सुनिश्चित सिद्धि प्रदान करते हैं।",
+          "rule_en": "Sarvartha Siddhi Yoga, Amrit Siddhi Yoga, and midday Abhijit Muhurta overcome ordinary astrological defects and ensure success.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "अभिजित",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "अमृत सिद्धि योग में भी तिथि-वार विशेष से बनने वाले हुताशन या मृत्यु संयोगों का परीक्षण कर लेना चाहिए।",
+          "exceptions_hi": "विवाह में गुरु-पुष्य तथा दक्षिण यात्रा में अभिजित मुहूर्त का अपवाद स्वरूप त्याग किया जाता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_08",
+          "chapter": "लग्न प्रकरण",
+          "topic": "panchang",
+          "title_hi": "लग्न शुद्धि एवं कर्तरी-अष्टम दोष विचार",
+          "rule_hi": "लग्न मुहूर्त की आत्मा है। किसी भी शुभ कार्य में लग्न से 1, 4, 7, 10 (केंद्र) और 5, 9 (त्रिकोण) में शुभ ग्रह, 3, 6, 11 में पापग्रह हों तथा अष्टम भाव पूर्णतः शुद्ध हो और लग्न पापकर्तरी में न हो तो कार्य अवश्य सिद्ध होता है।",
+          "rule_en": "The ascendant is the soul of Muhurta: benefics in kendras/trikonas, malefics in 3/6/11, an unblemished 8th house, and freedom from Papakartari guarantee success.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "स्थिर कार्य (गृहारंभ, गृहप्रवेश) में स्थिर लग्न, गतिशील कार्य (वाहन, यात्रा) में चर लग्न और विवाह-शिक्षा में द्विस्वभाव या शुभ लग्न लेना चाहिए।",
+          "exceptions_hi": "लग्न में बली गुरु की स्थिति सैकड़ों सामान्य दोषों को शांत कर देती है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_09",
+          "chapter": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "topic": "property",
+          "title_hi": "भूमि एवं अचल संपत्ति क्रय-विक्रय (रजिस्ट्री) मुहूर्त",
+          "rule_hi": "भूमि या अचल संपत्ति के क्रय-विक्रय के लिए गुरुवार या शुक्रवार, नन्दा (1, 6, 11) या पूर्णा (5, 10, 15) तिथि तथा विशाखा, अनुराधा, मूल, पुनर्वसु, मृगशिरा, आश्लेषा, मघा, तीनों पूर्वा आदि 11 विशिष्ट भूमि-नक्षत्रों का संयोग अत्यंत शुभ होता है।",
+          "rule_en": "Buying or selling land is auspicious on Thursday or Friday combined with a Nanda (1,6,11) or Purna (5,10,15) tithi and one of the 11 classical land-transaction nakshatras.",
+          "favorable_tithis": [
+            1,
+            5,
+            6,
+            10,
+            11,
+            15
+          ],
+          "favorable_nakshatras": [
+            "मृगशिरा",
+            "पुनर्वसु",
+            "आश्लेषा",
+            "मघा",
+            "पूर्वाफाल्गुनी",
+            "विशाखा",
+            "अनुराधा",
+            "मूल",
+            "पूर्वाषाढ़ा",
+            "पूर्वाभाद्रपदा",
+            "रोहिणी"
+          ],
+          "favorable_varas": [
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "भूमि क्रय-विक्रय के समय भद्रा, गंडांत, व्यतीपात, वैधृति, पक्षरंध्र और अमावस्या का त्याग करना चाहिए।",
+          "exceptions_hi": "सामान्य वस्तुओं के क्रय-विक्रय के लिए पृथक-पृथक नक्षत्र हैं, परंतु भूमि के लिए यही नियम क्रेता व विक्रेता दोनों पर लागू होता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_10",
+          "chapter": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "topic": "business",
+          "title_hi": "नवीन व्यापार, विपणि (दुकान) और कार्यालय आरंभ मुहूर्त",
+          "rule_hi": "नवीन दुकान, कार्यालय या व्यापारिक प्रतिष्ठान आरंभ करने के लिए अनुराधा, रोहिणी, तीनों उत्तरा, अश्विनी, पुष्य, हस्त और अभिजित नक्षत्र श्रेष्ठ हैं। लग्न में शुभ ग्रह हों, अष्टम-द्वादश भाव शुद्ध हों तथा रिक्ता तिथि व मंगलवार न हो।",
+          "rule_en": "Inaugurating a shop, office, or business is auspicious in Anuradha, Rohini, three Uttaras, Ashwini, Pushya, Hasta, and Abhijit with benefics in lagna and clean 8th/12th houses.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अनुराधा",
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अभिजित"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "रविवार"
+          ],
+          "conditions_hi": "कुंभ लग्न को दुकान व क्रय-विक्रय आरंभ में विशेष रूप से त्याज्य बताया गया है।",
+          "exceptions_hi": "सर्वार्थ सिद्धि या अमृत सिद्धि योग होने पर सामान्य वार दोष शांत हो जाते हैं।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_11",
+          "chapter": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "topic": "vahan",
+          "title_hi": "वाहन क्रय एवं प्रथम आरोहण मुहूर्त",
+          "rule_hi": "नवीन वाहन खरीदने और प्रथम बार चलाने के लिए अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाती, अनुराधा, श्रवण, धनिष्ठा, शतभिषा और रेवती नक्षत्र तथा सोमवार, बुधवार, गुरुवार व शुक्रवार अत्यंत शुभ हैं।",
+          "rule_en": "Purchasing or first driving a vehicle is auspicious in Ashwini, Mrigashira, Punarvasu, Pushya, Hasta, Chitra, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, and Revati on Mon, Wed, Thu, or Fri.",
+          "favorable_tithis": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "चर या द्विस्वभाव लग्न हो, चतुर्थ व अष्टम भाव शुद्ध हों तथा मंगलवार व रिक्ता तिथि का त्याग किया जाए।",
+          "exceptions_hi": "रविवार को पुष्य, हस्त या चर नक्षत्र में भी वाहन क्रय किया जा सकता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_12",
+          "chapter": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "topic": "gold_investment",
+          "title_hi": "स्वर्ण, रत्न आभूषण क्रय-धारण एवं धन निवेश मुहूर्त",
+          "rule_hi": "स्वर्ण और नवीन आभूषण क्रय व धारण करने के लिए पुष्य, पुनर्वसु, हस्त, अश्विनी, रेवती, चित्रा, स्वाती, अनुराधा, धनिष्ठा और ध्रुव नक्षत्र अत्यंत शुभ हैं। धन निवेश व लेन-देन चर लग्न में शुद्ध 5-8-9 भाव के साथ करना चाहिए।",
+          "rule_en": "Buying/wearing gold and jewelry favors Pushya, Punarvasu, Hasta, Ashwini, Revati, Chitra, Swati, Anuradha, Dhanishtha, and Dhruva stars; investments favor Chara lagna with clean 5th, 8th, and 9th houses.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "पुष्य",
+            "पुनर्वसु",
+            "हस्त",
+            "अश्विनी",
+            "रेवती",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "धनिष्ठा",
+            "रोहिणी"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "मंगलवार, रविवार और संक्रांति को ऋण लेने से बचना चाहिए तथा बुधवार को धन उधार नहीं देना चाहिए।",
+          "exceptions_hi": "अक्षय तृतीया, धनतेरस और गुरु-पुष्य योग स्वर्ण क्रय के लिए सर्वोत्तम हैं।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_13",
+          "chapter": "नवाम्बरालङ्कारधारणाद्यनेककार्य मुहूर्त प्रकरण",
+          "topic": "job",
+          "title_hi": "नवीन सेवा (नौकरी/करियर) आरंभ मुहूर्त",
+          "rule_hi": "नवीन नौकरी अथवा सेवा आरंभ करने के लिए क्षिप्र नक्षत्र (अश्विनी, पुष्य, हस्त, अभिजित) तथा अनुराधा नक्षत्र और रविवार, बुधवार, गुरुवार व शुक्रवार शुभ हैं। लग्न सौम्य हो तथा दशम या एकादश में सूर्य-मंगल हों तो शीघ्र उन्नति होती है।",
+          "rule_en": "Starting a job or career is auspicious in Kshipra nakshatras or Anuradha on Sun, Wed, Thu, or Fri, with a benefic ascendant and Sun/Mars in the 10th or 11th house.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अभिजित",
+            "अनुराधा"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "कर्ता का चंद्रबल व ताराबल शुद्ध होना तथा रिक्ता तिथि व भद्रा का न होना आवश्यक है।",
+          "exceptions_hi": "यदि अनुबंध की तिथि निश्चित हो तो शुभ होरा व अभिजित मुहूर्त में कार्यभार ग्रहण किया जा सकता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_14",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "नामकरण एवं अन्नप्राशन संस्कार मुहूर्त",
+          "rule_hi": "नामकरण जन्म से 11वें या 12वें दिन ध्रुव, मृदु, क्षिप्र या चर नक्षत्रों में तथा अन्नप्राशन पुत्र का सम मास (6, 8, 10, 12) व कन्या का विषम मास (5, 7, 9, 11) में शुभ वार व शुभ तिथियों में करना चाहिए।",
+          "rule_en": "Namakarana (11th/12th day) and Annaprashana (even months for boys, odd months for girls) are auspicious in Dhruva, Mridu, Kshipra, or Chara nakshatras on benefic weekdays.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "रोहिणी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "अन्नप्राशन में दशम भाव शुद्ध हो तथा रिक्ता तिथि, अमावस्या और मंगलवार-शनिवार न हो।",
+          "exceptions_hi": "यदि 11वें या 12वें दिन नामकरण संभव न हो तो 101वें दिन शुभ मुहूर्त में करना चाहिए।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_15",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "चूड़ाकर्म (मुंडन) एवं विद्यारंभ मुहूर्त",
+          "rule_hi": "मुंडन संस्कार उत्तरायण में विषम वर्ष (1, 3, 5) में शुक्ल पक्ष और उदित गुरु-शुक्र में अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, चित्रा, स्वाती, ज्येष्ठा, श्रवण, धनिष्ठा, शतभिषा व रेवती नक्षत्र में करें। विद्यारंभ पाँचवें वर्ष में उत्तरायण में अनध्याय तिथियों को छोड़कर करें।",
+          "rule_en": "Mundan is auspicious in odd years during Uttarayana and Shukla Paksha with risen Jupiter/Venus; Vidyarambha is performed in the 5th year during Uttarayana avoiding Anadhyaya tithis.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "विद्यारंभ में प्रतिपदा, अष्टमी, चतुर्दशी, पूर्णिमा और अमावस्या वर्जित हैं।",
+          "exceptions_hi": "वसंत पंचमी विद्यारंभ हेतु सर्वोत्तम स्वयंसिद्ध मुहूर्त है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_16",
+          "chapter": "संस्कार प्रकरण",
+          "topic": "sanskar",
+          "title_hi": "अभुक्त मूल एवं मूलवास विचार",
+          "rule_hi": "ज्येष्ठा की अंतिम दो घटियाँ और मूल की प्रारंभिक दो घटियाँ 'अभुक्त मूल' कहलाती हैं। मूल का वास माघ, आषाढ़, भाद्रपद, आश्विन में स्वर्ग में; चैत्र, श्रावण, कार्तिक, पौष में पृथ्वी पर; तथा वैशाख, ज्येष्ठ, मार्गशीर्ष, फाल्गुन में पाताल में होता है। पृथ्वी वास में ही मूल दोष विशेष फलित होता है।",
+          "rule_en": "Abhukta Mula spans the last 2 ghatis of Jyeshtha and first 2 of Mula; Mula resides on Earth only in Chaitra, Shravana, Kartika, and Pausha, where its dosha is most active.",
+          "favorable_tithis": [],
+          "favorable_nakshatras": [],
+          "favorable_varas": [],
+          "conditions_hi": "गंडमूल या अभुक्त मूल में जन्म होने पर 27वें दिन उसी नक्षत्र के पुनः आने पर विधिपूर्वक मूल शांति करानी चाहिए।",
+          "exceptions_hi": "स्वर्ग या पाताल में मूलवास होने पर दोष अत्यंत अल्प होता है, फिर भी शांति कर्म श्रेष्ठ माना गया है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_17",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह हेतु प्रशस्त मास, नक्षत्र और त्रिबल शुद्धि",
+          "rule_hi": "माघ, फाल्गुन, वैशाख, ज्येष्ठ, आषाढ़ (देवशयनी पूर्व) और मार्गशीर्ष मास तथा रोहिणी, मृगशिरा, मघा, तीनों उत्तरा, हस्त, स्वाती, अनुराधा, मूल और रेवती नक्षत्र विवाह हेतु श्रेष्ठ हैं। वर का सूर्यबल, कन्या का गुरुबल और दोनों का चंद्रबल शुद्ध होना अनिवार्य है।",
+          "rule_en": "Marriage favors Magha, Phalguna, Vaishakha, Jyeshtha, early Ashadha, and Margashirsha under the 11 Vivaha nakshatras, requiring Tribala Shuddhi (groom's Sun, bride's Jupiter, and both Moons).",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "मघा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "मूल",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "गुरु-शुक्र का उदय होना, अष्टकूट मिलान और सप्तम भाव की पूर्ण शुद्धि आवश्यक है।",
+          "exceptions_hi": "खरमास, चातुर्मास, मलमास और गुरु-शुक्र अस्त में विवाह सर्वथा वर्जित है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_18",
+          "chapter": "विवाह प्रकरण",
+          "topic": "vivah",
+          "title_hi": "विवाह लग्न महादोष एवं गोधूलि लग्न का अपवाद",
+          "rule_hi": "विवाह लग्न में लत्ता, पात, युति, वेध, जामित्र, बाण, एकार्गल, उपग्रह, क्रांतिसाम्य और दग्धा— इन दश महादोषों का परिहार करना चाहिए। लग्न से 7वें में कोई पापग्रह, 8वें में मंगल तथा 6ठे में शुक्र न हो।",
+          "rule_en": "Marriage ascendants must avoid the 10 Mahadoshas, with no malefics in the 7th, no Mars in the 8th, and no Venus in the 6th.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "वृष, मिथुन, कन्या, तुला, धनु और मीन लग्न विवाह हेतु सर्वाधिक प्रशस्त हैं।",
+          "exceptions_hi": "यदि अन्य शुद्ध लग्न न मिले तो सूर्यास्त के समय गोधूलि लग्न अनेक दोषों को शांत करता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_19",
+          "chapter": "राज्याभिषेक प्रकरण",
+          "topic": "job",
+          "title_hi": "राज्याभिषेक एवं उच्च अधिकार/पद-ग्रहण मुहूर्त",
+          "rule_hi": "राज्याभिषेक, नेतृत्व या उच्च पद ग्रहण करने हेतु शुक्ल पक्ष की शुभ तिथियाँ, ध्रुव व क्षिप्र नक्षत्र (रोहिणी, तीनों उत्तरा, पुष्य, हस्त, अश्विनी, पुनर्वसु, श्रवण) और स्थिर लग्न सर्वोत्तम होते हैं।",
+          "rule_en": "Assuming authority or high office is most auspicious in Shukla Paksha during Dhruva or Kshipra nakshatras with a fixed ascendant.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा",
+            "पुष्य",
+            "हस्त",
+            "अश्विनी",
+            "पुनर्वसु",
+            "श्रवण"
+          ],
+          "favorable_varas": [
+            "रविवार",
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "लग्न और दशम भाव में शुभ ग्रह हों तथा सूर्य-गुरु बलवान हों।",
+          "exceptions_hi": "मंगलवार, शनिवार, रिक्ता तिथि और भद्रा में पद-ग्रहण टालना चाहिए।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_20",
+          "chapter": "प्रवेशांतं यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "यात्रा प्रस्थान मुहूर्त, दिशाशूल एवं चंद्रवास",
+          "rule_hi": "यात्रा प्रस्थान के लिए अश्विनी, मृगशिरा, पुनर्वसु, पुष्य, हस्त, अनुराधा, श्रवण, धनिष्ठा और रेवती नक्षत्र श्रेष्ठ हैं। वार अनुसार दिशाशूल (सोम-शनि पूर्व, मंगल-बुध उत्तर, गुरु दक्षिण, रवि-शुक्र पश्चिम) का त्याग करना चाहिए तथा सम्मुख या दाहिने चंद्रमा में प्रस्थान शुभ होता है।",
+          "rule_en": "Travel departure favors Ashwini, Mrigashira, Punarvasu, Pushya, Hasta, Anuradha, Shravana, Dhanishtha, and Revati, avoiding Dishashula and keeping the Moon in front or to the right.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "अश्विनी",
+            "मृगशिरा",
+            "पुनर्वसु",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "धनिष्ठा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "यात्रा लग्न में अष्टम भाव शुद्ध हो तथा लग्न में शुभ ग्रह स्थित हों।",
+          "exceptions_hi": "अपरिहार्य यात्रा में वारानुसार औषधि/भोज्य पदार्थ ग्रहण कर और प्रस्थान रखकर दिशाशूल का परिहार किया जा सकता है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_21",
+          "chapter": "प्रवेशांतं यात्रा प्रकरण",
+          "topic": "yatra",
+          "title_hi": "प्रवेशांत (यात्रा से गृह वापसी) मुहूर्त नियम",
+          "rule_hi": "दीर्घ यात्रा के पश्चात स्वगृह वापसी (प्रवेश) के लिए ध्रुव, मृदु और क्षिप्र नक्षत्र तथा शुभ तिथियाँ (2, 3, 5, 7, 10, 11, 13) श्रेष्ठ हैं। गृह वापसी में दिशाशूल और योगिनी का दोष प्रस्थान की भाँति कठोर नहीं होता।",
+          "rule_en": "Returning home after a long journey favors Dhruva, Mridu, and Kshipra nakshatras on auspicious tithis, with Dishashula and Yogini rules relaxed compared to outward travel.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "अश्विनी",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "रविवार"
+          ],
+          "conditions_hi": "गृह वापसी के समय रिक्ता तिथि, अमावस्या और भद्रा का त्याग करना शुभ रहता है।",
+          "exceptions_hi": "यदि परिवार के किसी आवश्यक कार्य हेतु लौटना पड़े तो शुभ होरा व अभिजीत मुहूर्त में वापसी की जा सकती है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_22",
+          "chapter": "वास्तु प्रकरण",
+          "topic": "property",
+          "title_hi": "गृहारंभ (शिलान्यास) एवं वास्तु पुरुष विचार",
+          "rule_hi": "गृह निर्माण आरंभ (शिलान्यास/भूमि पूजन) वैशाख, श्रावण, मार्गशीर्ष, पौष और फाल्गुन मास में रोहिणी, मृगशिरा, तीनों उत्तरा, हस्त, चित्रा, स्वाती, अनुराधा, श्रवण, धनिष्ठा, शतभिषा और रेवती नक्षत्र तथा स्थिर लग्न में करना चाहिए।",
+          "rule_en": "Griharambha (foundation laying) is auspicious in Vaishakha, Shravana, Margashirsha, Pausha, and Phalguna under Dhruva, Mridu, or Chara nakshatras and a fixed ascendant.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13,
+            15
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "हस्त",
+            "चित्रा",
+            "स्वाती",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "श्रवण",
+            "धनिष्ठा",
+            "शतभिषा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "राहु मुख और वास्तु पुरुष के मर्म स्थानों को बचाकर शिलान्यास व भूमि पूजन करने से भवन दीर्घायु व सुखप्रद होता है।",
+          "exceptions_hi": "मंगलवार, रविवार, रिक्ता तिथि और गुरु-शुक्र अस्त में शिलान्यास निषिद्ध है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_23",
+          "chapter": "गृहप्रवेश प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "नूतन (अपूर्व) गृहप्रवेश मुहूर्त और स्थिर लग्न नियम",
+          "rule_hi": "नवनिर्मित गृह में प्रथम प्रवेश उत्तरायण में माघ, फाल्गुन, वैशाख और ज्येष्ठ मास में, शुक्ल पक्ष की शुभ तिथियों, ध्रुव व मृदु नक्षत्रों (रोहिणी, तीनों उत्तरा, मृगशिरा, चित्रा, अनुराधा, रेवती, धनिष्ठा) और स्थिर लग्न में करना चाहिए।",
+          "rule_en": "Apurva Griha Pravesh (new home entry) is best in Magha, Phalguna, Vaishakha, or Jyeshtha during Uttarayana and Shukla Paksha under fixed/soft nakshatras and a fixed ascendant.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "उत्तराफाल्गुनी",
+            "चित्रा",
+            "अनुराधा",
+            "उत्तराषाढ़ा",
+            "धनिष्ठा",
+            "उत्तराभाद्रपदा",
+            "रेवती"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार",
+            "शनिवार"
+          ],
+          "conditions_hi": "प्रवेश के समय गुरु-शुक्र उदित हों, अष्टम भाव शुद्ध हो, गृहस्वामी का चंद्रबल अनुकूल हो और वास्तु शांति व मंगल कलश स्थापन किया जाए।",
+          "exceptions_hi": "मंगलवार, रविवार, रिक्ता तिथि और अमावस्या में नूतन गृहप्रवेश सर्वथा वर्जित है।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        },
+        {
+          "sutra_id": "MG_24",
+          "chapter": "गृहप्रवेश प्रकरण",
+          "topic": "griha_pravesh",
+          "title_hi": "जीर्णोद्धार (द्वान्द्व/सपूर्व) गृहप्रवेश नियम",
+          "rule_hi": "मरम्मत या जीर्णोद्धार किए गए घर अथवा किराये के घर में प्रवेश हेतु माघ, फाल्गुन, वैशाख, ज्येष्ठ के अतिरिक्त कार्तिक व मार्गशीर्ष मास भी शुभ हैं। इसमें शुद्ध चंद्रबल, शुभ तिथि-वार-नक्षत्र और अष्टम शुद्ध लग्न देखकर प्रवेश करना चाहिए।",
+          "rule_en": "Entering a renovated, repaired, or rented house (Sapurva/Dvandva Griha Pravesh) is also permitted in Kartika and Margashirsha with auspicious Panchang, clean 8th house, and strong Chandra Bala.",
+          "favorable_tithis": [
+            2,
+            3,
+            5,
+            7,
+            10,
+            11,
+            13
+          ],
+          "favorable_nakshatras": [
+            "रोहिणी",
+            "मृगशिरा",
+            "पुष्य",
+            "हस्त",
+            "अनुराधा",
+            "श्रवण",
+            "रेवती",
+            "उत्तराफाल्गुनी",
+            "उत्तराषाढ़ा",
+            "उत्तराभाद्रपदा"
+          ],
+          "favorable_varas": [
+            "सोमवार",
+            "बुधवार",
+            "गुरुवार",
+            "शुक्रवार"
+          ],
+          "conditions_hi": "प्रवेश से पूर्व गणेश पूजन, कलश स्थापन और नवग्रह-वास्तु शांति करने से घर में शांति व समृद्धि आती है।",
+          "exceptions_hi": "सपूर्व प्रवेश में गुरु-शुक्र अस्त या उत्तरायण का कठोर प्रतिबंध लागू नहीं होता।",
+          "source_url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress"
+        }
+      ]
+    }
+  ]
+}

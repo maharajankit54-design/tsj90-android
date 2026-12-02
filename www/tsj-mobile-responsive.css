@@ -1,0 +1,1162 @@
+/* ============================================================================
+ * Tekri Sarkar Jyotish (TSJ 9.0) — 100% Android Mobile-Responsive CSS Layer
+ * Portrait & Landscape Phone Layouts · Safe-Area Insets · Touch Targets (44px)
+ * Zero Horizontal Overflow across Parashara, Light, Dark & High-Contrast Themes
+ * ============================================================================ */
+
+:root {
+  --tsj-safe-top: env(safe-area-inset-top, 0px);
+  --tsj-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --tsj-safe-left: env(safe-area-inset-left, 0px);
+  --tsj-safe-right: env(safe-area-inset-right, 0px);
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+.tsj-mobile-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 10px;
+  margin-right: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--border, #d8ccb8);
+  background: var(--tsj-surface, #fffdf8);
+  color: var(--text, #2c1e10);
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.tsj-mobile-drawer-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.52);
+  z-index: 9990;
+  backdrop-filter: blur(2px);
+}
+
+/* Always keep charts, SVGs, images, and tables within viewport width */
+svg,
+img,
+canvas {
+  max-width: 100%;
+  height: auto;
+}
+
+.table-wrap,
+.data-table-wrap,
+.pl9-table-wrap,
+.tsj-table-scroll {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---- Tablet & Smartphone Breakpoint (<= 900px) ---- */
+@media (max-width: 900px) {
+  body {
+    padding-top: var(--tsj-safe-top);
+    padding-bottom: var(--tsj-safe-bottom);
+  }
+
+  .app-frame {
+    display: flex !important;
+    flex-direction: column !important;
+    width: 100% !important;
+    max-width: 100vw !important;
+    min-height: 100dvh;
+    overflow-x: hidden !important;
+  }
+
+  .tsj-mobile-menu-btn {
+    display: inline-flex !important;
+  }
+
+  /* Slide-out Off-Canvas Navigation Drawer */
+  .sidebar {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    bottom: 0 !important;
+    width: min(82vw, 300px) !important;
+    max-width: 300px !important;
+    z-index: 9995 !important;
+    transform: translateX(-105%) !important;
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1) !important;
+    padding-top: calc(10px + var(--tsj-safe-top)) !important;
+    padding-bottom: calc(12px + var(--tsj-safe-bottom)) !important;
+    overflow-y: auto !important;
+    box-shadow: 4px 0 24px rgba(0, 0, 0, 0.28) !important;
+  }
+
+  body.tsj-mobile-nav-open .sidebar {
+    transform: translateX(0) !important;
+  }
+
+  body.tsj-mobile-nav-open .tsj-mobile-drawer-backdrop {
+    display: block !important;
+  }
+
+  .sidebar .nav-item {
+    min-height: 44px !important;
+    padding: 10px 14px !important;
+    font-size: 15px !important;
+  }
+
+  .main-panel {
+    width: 100% !important;
+    max-width: 100vw !important;
+    margin-left: 0 !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+  }
+
+  /* Compact Sticky Topbar */
+  .topbar {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 500 !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 6px !important;
+    padding: 8px calc(10px + var(--tsj-safe-right)) 8px calc(10px + var(--tsj-safe-left)) !important;
+    min-height: 54px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  .breadcrumbs {
+    min-width: 0 !important;
+    flex: 1 1 auto !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+    font-size: 14px !important;
+  }
+
+  .breadcrumbs > span:first-child,
+  .breadcrumbs > .crumb-sep {
+    display: none !important;
+  }
+
+  .top-actions {
+    display: flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    flex-shrink: 0 !important;
+  }
+
+  .offline-indicator,
+  #openXmlTopBtn {
+    display: none !important;
+  }
+
+  .top-actions .icon-button,
+  .top-actions .button,
+  .top-actions .top-avatar {
+    min-width: 44px !important;
+    min-height: 44px !important;
+    padding: 6px 8px !important;
+    font-size: 13px !important;
+  }
+
+  /* Main Scrollable Content Area */
+  .page-scroll,
+  .pl9-workspace-host {
+    width: 100% !important;
+    max-width: 100vw !important;
+    padding: 12px calc(10px + var(--tsj-safe-right)) calc(20px + var(--tsj-safe-bottom)) calc(10px + var(--tsj-safe-left)) !important;
+    box-sizing: border-box !important;
+    overflow-x: hidden !important;
+  }
+
+  /* Horizontal scrollable sub-navigation & tab bars */
+  .vf3-subnav-bar,
+  .studio-tabs,
+  .tab-bar,
+  .panchang-tabs,
+  .granth-tabs,
+  .tsj-pc-toolbar,
+  .tsj-pc-btr-bar,
+  .tsj-pc-gochar-bar,
+  .tsj-sf-house-strip,
+  .tsj-sf-quick-chips {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    gap: 6px !important;
+    padding-bottom: 6px !important;
+    max-width: 100% !important;
+  }
+
+  .vf3-subnav-bar > *,
+  .studio-tabs > *,
+  .tab-bar > *,
+  .tsj-sf-house-strip > *,
+  .tsj-sf-quick-chips > * {
+    flex: 0 0 auto !important;
+    min-height: 44px !important;
+  }
+
+  /* Collapse multi-column grids cleanly to single column on phones */
+  .stats-grid,
+  .kpi-grid,
+  .dashboard-grid,
+  .form-grid,
+  .form-grid.two-col,
+  .two-col,
+  .three-col,
+  .four-col,
+  .split-layout,
+  .workspace-grid,
+  .pl9-grid,
+  .tsj-pc-grid,
+  .tsj-pc-multi-pane,
+  .tsj-sf-cards-grid,
+  .vf3-grid,
+  .settings-layout,
+  .report-studio-grid,
+  .matching-grid,
+  .granth-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .full-span {
+    grid-column: 1 / -1 !important;
+  }
+
+  /* Cards & Panels */
+  .card,
+  .panel,
+  .stat-card,
+  .client-row,
+  .client-card,
+  .tsj-pc-pane {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    padding: 12px !important;
+    overflow-wrap: break-word !important;
+  }
+
+  /* Touch-friendly Form Inputs (16px prevents Android WebView focus zoom) */
+  input[type="text"],
+  input[type="date"],
+  input[type="time"],
+  input[type="number"],
+  input[type="email"],
+  input[type="tel"],
+  input[type="search"],
+  input[type="password"],
+  select,
+  textarea {
+    font-size: 16px !important;
+    min-height: 44px !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+
+  button,
+  .button,
+  .btn {
+    min-height: 44px;
+    touch-action: manipulation;
+  }
+
+  /* Responsive Tables (Scroll smoothly without breaking page width) */
+  table {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    border-collapse: collapse;
+  }
+
+  /* Modals & Dialogs fit cleanly inside phone viewport */
+  dialog.modal-dialog,
+  .tsj-modal-card,
+  .tsj-preview-dialog,
+  .modal-card {
+    width: calc(100vw - 20px) !important;
+    max-width: calc(100vw - 20px) !important;
+    max-height: calc(100dvh - 24px - var(--tsj-safe-top) - var(--tsj-safe-bottom)) !important;
+    margin: auto !important;
+    overflow-y: auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .statusbar {
+    padding: 6px 10px calc(6px + var(--tsj-safe-bottom)) 10px !important;
+    font-size: 11px !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+  }
+}
+
+/* ---- Landscape Phone Optimization ---- */
+@media (max-width: 900px) and (orientation: landscape) {
+  .stats-grid,
+  .kpi-grid,
+  .tsj-sf-cards-grid,
+  .tsj-pc-multi-pane {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .topbar {
+    min-height: 46px !important;
+    padding-top: 4px !important;
+    padding-bottom: 4px !important;
+  }
+}
+
+/* ---- Very Small Phones (<= 400px) ---- */
+@media (max-width: 400px) {
+  .page-scroll {
+    padding: 8px 8px calc(16px + var(--tsj-safe-bottom)) 8px !important;
+  }
+
+  .card,
+  .panel {
+    padding: 10px !important;
+  }
+}
+
+.tsj-topbar-logo {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  object-fit: cover;
+  border: 1.5px solid #D97706;
+  margin-right: 8px;
+  flex-shrink: 0;
+  vertical-align: middle;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+}
+/* ============================================================================
+ * Android 5-Item Sticky Bottom Navigation Bar (<= 900px)
+ * ============================================================================ */
+.tsj-bottom-nav {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .tsj-bottom-nav {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 9980;
+    background: var(--tsj-surface, #FFFDF8);
+    border-top: 1px solid var(--border, #E2D2B5);
+    box-shadow: 0 -4px 18px rgba(44, 30, 16, 0.12);
+    padding: 4px calc(4px + var(--tsj-safe-right)) calc(4px + var(--tsj-safe-bottom)) calc(4px + var(--tsj-safe-left));
+    min-height: calc(58px + var(--tsj-safe-bottom));
+    box-sizing: border-box;
+  }
+
+  .tsj-bnav-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    min-height: 48px;
+    padding: 4px 2px;
+    border: none;
+    background: transparent;
+    color: var(--ink-muted, #6B5744);
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+  }
+
+  .tsj-bnav-item .tsj-bnav-icon {
+    font-size: 18px;
+    line-height: 1.1;
+  }
+
+  .tsj-bnav-item .tsj-bnav-label {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    line-height: 1.15;
+  }
+
+  .tsj-bnav-item.active {
+    color: var(--tsj-accent, #8C2D19);
+    background: rgba(217, 119, 6, 0.14);
+    font-weight: 700;
+  }
+
+  .page-scroll,
+  .pl9-workspace-host {
+    padding-bottom: calc(82px + var(--tsj-safe-bottom)) !important;
+  }
+
+  .statusbar {
+    margin-bottom: calc(62px + var(--tsj-safe-bottom));
+  }
+}
+
+/* ============================================================================
+ * AstroSage-Style New Kundli / Open Kundli Screen (.tsj-nk-*)
+ * ============================================================================ */
+.tsj-nk-wrap {
+  max-width: 680px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.tsj-nk-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  background: var(--tsj-surface-alt, #F4EBDC);
+  border: 1px solid var(--border, #E2D2B5);
+  border-radius: 12px;
+  padding: 4px;
+  gap: 4px;
+}
+
+.tsj-nk-tab {
+  min-height: 44px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--ink-muted, #5C4938);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.tsj-nk-tab.active {
+  background: linear-gradient(135deg, #D97706, #B45309);
+  color: #FFFFFF;
+  box-shadow: 0 2px 8px rgba(180, 83, 9, 0.28);
+}
+
+.tsj-nk-card {
+  background: var(--tsj-surface, #FFFDF8);
+  border: 1px solid var(--border, #E2D2B5);
+  border-radius: 14px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 2px 12px rgba(44, 30, 16, 0.06);
+}
+
+.tsj-nk-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tsj-nk-field label,
+.tsj-nk-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-muted, #5C4938);
+}
+
+.tsj-nk-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #D8CCB8);
+  background: var(--tsj-surface, #FFFFFF);
+  color: var(--text, #2C1E10);
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.tsj-nk-input:focus {
+  outline: none;
+  border-color: #D97706;
+  box-shadow: 0 0 0 3px rgba(217, 119, 6, 0.16);
+}
+
+.tsj-nk-row-2col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.tsj-nk-place-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #D8CCB8);
+  background: var(--tsj-surface-alt, #FAF3E4);
+  color: var(--text, #2C1E10);
+  text-align: left;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.tsj-nk-place-main {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.tsj-nk-place-city {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text, #2C1E10);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tsj-nk-place-coords {
+  font-size: 11.5px;
+  color: var(--ink-muted, #6B5744);
+  margin-top: 2px;
+}
+
+.tsj-nk-gender-seg {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.tsj-nk-gender-btn {
+  min-height: 44px;
+  border-radius: 10px;
+  border: 1.5px solid var(--border, #D8CCB8);
+  background: var(--tsj-surface, #FFFDF8);
+  color: var(--text, #2C1E10);
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tsj-nk-gender-btn.active {
+  background: rgba(217, 119, 6, 0.14);
+  border-color: #D97706;
+  color: var(--tsj-accent, #8C2D19);
+}
+
+.tsj-nk-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tsj-nk-save-check {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text, #2C1E10);
+  cursor: pointer;
+  min-height: 44px;
+}
+
+.tsj-nk-save-check input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: #D97706;
+}
+
+.tsj-nk-toggle-btn {
+  min-height: 44px;
+  padding: 6px 12px;
+  border-radius: 8px;
+  border: 1px dashed var(--border, #C8B598);
+  background: transparent;
+  color: var(--tsj-accent, #8C2D19);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tsj-nk-collapse-box {
+  padding: 12px;
+  border-radius: 10px;
+  background: var(--tsj-surface-alt, #FAF3E4);
+  border: 1px solid var(--border, #E2D2B5);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tsj-nk-cta-btn {
+  width: 100%;
+  min-height: 50px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #E07A00, #B45309);
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(180, 83, 9, 0.34);
+}
+
+.tsj-nk-saved-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.tsj-nk-saved-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--tsj-surface, #FFFDF8);
+  border: 1px solid var(--border, #E2D2B5);
+  flex-wrap: wrap;
+}
+
+.tsj-nk-saved-meta {
+  min-width: 0;
+  flex: 1 1 180px;
+}
+
+.tsj-nk-saved-meta strong {
+  display: block;
+  font-size: 15px;
+  color: var(--text, #2C1E10);
+}
+
+.tsj-nk-saved-meta span {
+  display: block;
+  font-size: 12px;
+  color: var(--ink-muted, #6B5744);
+  margin-top: 2px;
+}
+
+.tsj-nk-saved-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tsj-city-results {
+  max-height: 52vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 10px;
+}
+
+.tsj-city-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border, #E2D2B5);
+  background: var(--tsj-surface, #FFFDF8);
+  color: var(--text, #2C1E10);
+  text-align: left;
+  cursor: pointer;
+}
+
+.tsj-city-item:hover,
+.tsj-city-item:active {
+  border-color: #D97706;
+  background: rgba(217, 119, 6, 0.1);
+}
+
+.tsj-workspace-mode-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background: var(--tsj-surface-alt, #FAF3E4);
+  border: 1px solid var(--border, #E2D2B5);
+}
+
+@media (max-width: 900px) {
+  .tsj-nk-saved-actions .button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/* ============================================================================
+ * TSJ 9.0 Master Pro Ultimate Upgrade — Mobile Responsive & 360px Overflow Guard
+ * ============================================================================ */
+
+/* ---- 1. Drik Panchang-Style 2-Column Home Grid (.tsj-drik-grid / .tsj-drik-card) ---- */
+.tsj-drik-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+@media (min-width: 760px) {
+  .tsj-drik-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+  }
+}
+
+.tsj-drik-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 6px;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 88px;
+  padding: 12px;
+  border-radius: 14px;
+  border: 1px solid var(--tsj-border, var(--border, #E4D7C1));
+  border-top: 3px solid var(--tsj-accent, var(--accent, #7A1E1E));
+  background: linear-gradient(
+    180deg,
+    var(--tsj-surface, #FFFDF9) 0%,
+    var(--tsj-surface-alt, #F3ECE0) 100%
+  );
+  color: var(--tsj-ink, var(--text, #2B211C));
+  box-shadow: 0 2px 10px rgba(44, 30, 16, 0.08);
+  box-sizing: border-box;
+  overflow-wrap: break-word;
+  word-break: break-word;
+  text-align: left;
+  cursor: pointer;
+  transition: transform 0.14s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tsj-drik-card:hover,
+.tsj-drik-card:focus-visible {
+  border-color: var(--tsj-accent, var(--accent, #7A1E1E));
+  background: var(--tsj-surface-hover, var(--tsj-surface-alt, #EFE5D3));
+  box-shadow: 0 4px 14px rgba(44, 30, 16, 0.14);
+}
+
+.tsj-drik-card:active {
+  transform: scale(0.98);
+}
+
+.tsj-drik-card-icon,
+.tsj-drik-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: var(--tsj-surface-alt, #F3ECE0);
+  border: 1px solid var(--tsj-border-strong, var(--border, #CEBC9E));
+  color: var(--tsj-accent, var(--accent, #7A1E1E));
+  font-size: 18px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.tsj-drik-card-title,
+.tsj-drik-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: var(--tsj-ink, var(--text, #2B211C));
+  max-width: 100%;
+}
+
+.tsj-drik-card-sub,
+.tsj-drik-sub {
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--tsj-ink-muted, var(--ink-muted, #5A4A41));
+  max-width: 100%;
+}
+
+.tsj-drik-card-badge,
+.tsj-drik-badge {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: 999px;
+  font-size: 10.5px;
+  font-weight: 700;
+  background: var(--tsj-accent, var(--accent, #7A1E1E));
+  color: #FFFFFF;
+  max-width: 100%;
+}
+
+/* ---- 2. 360px Zero Horizontal Overflow Rules for Master Pro Views ---- */
+.tsj-upay-root,
+.tsj-upay-root *,
+.tsj-wc-wrap,
+.tsj-wc-wrap *,
+.tsj-pr-wrap,
+.tsj-pr-wrap *,
+.tsj-num-wrap,
+.tsj-num-wrap *,
+.tsj-lk-root,
+.tsj-lk-root *,
+.tsj-bk-wrap,
+.tsj-bk-wrap *,
+.tsj-backup-reminder-banner {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.tsj-upay-root,
+.tsj-wc-wrap,
+.tsj-pr-wrap,
+.tsj-num-wrap,
+.tsj-lk-root,
+.tsj-bk-wrap {
+  width: 100%;
+  overflow-x: hidden;
+  overflow-wrap: break-word;
+}
+
+@media (max-width: 600px) {
+  /* Collapse multi-column Master Pro grids cleanly on small phones */
+  .tsj-upay-cat-grid,
+  .tsj-upay-pillars-grid,
+  .tsj-upay-client-row,
+  .tsj-wc-grid,
+  .tsj-pr-grid,
+  .tsj-pr-kpis,
+  .tsj-num-grid,
+  .tsj-num-kpis,
+  .tsj-num-planes,
+  .tsj-loshu-wrap,
+  .tsj-lk-grid-2,
+  .tsj-lk-grid-3,
+  .tsj-bk-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 10px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  /* Keep Numerology Lo-Shu 3x3 Grid strictly 3 columns without overflow */
+  .tsj-loshu-grid {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 6px !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .tsj-loshu-cell {
+    min-width: 0 !important;
+    padding: 10px 4px !important;
+    overflow-wrap: break-word !important;
+  }
+
+  .tsj-loshu-num {
+    font-size: 1.15rem !important;
+  }
+
+  .tsj-loshu-cnt {
+    font-size: 0.68rem !important;
+  }
+
+  /* WhatsApp Card canvas & action buttons */
+  .tsj-wc-canvas-preview {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+  }
+
+  .tsj-wc-tabs,
+  .tsj-wc-actions,
+  .tsj-wc-theme-row,
+  .tsj-pr-btn-row,
+  .tsj-num-btn-row,
+  .tsj-lk-actions,
+  .tsj-lk-tabs,
+  .tsj-upay-topbar-actions,
+  .tsj-upay-hero-actions {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-wrap: wrap !important;
+  }
+
+  .tsj-wc-tab,
+  .tsj-lk-tab {
+    flex: 1 1 140px !important;
+    min-width: 0 !important;
+    text-align: center !important;
+  }
+
+  /* Lal Kitab & Backup tables/cards */
+  .tsj-lk-table-wrap {
+    width: 100% !important;
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .tsj-bk-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+}
+
+@media (max-width: 400px) {
+  .tsj-upay-root,
+  .tsj-wc-wrap,
+  .tsj-pr-wrap,
+  .tsj-num-wrap,
+  .tsj-lk-root,
+  .tsj-bk-wrap {
+    padding: 8px !important;
+  }
+
+  .tsj-drik-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .tsj-drik-card {
+    padding: 10px 9px !important;
+    min-height: 82px;
+  }
+
+  .tsj-drik-card-title,
+  .tsj-drik-title {
+    font-size: 12.5px;
+  }
+
+  .tsj-drik-card-sub,
+  .tsj-drik-sub {
+    font-size: 11px;
+  }
+
+  .tsj-wc-panel,
+  .tsj-pr-card,
+  .tsj-num-card,
+  .tsj-bk-card,
+  .tsj-upay-tracker-card,
+  .tsj-upay-pillar-card {
+    padding: 10px !important;
+  }
+
+  .tsj-bk-stats {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+}
+
+/* ---- 3. 5-Item Bottom Nav Bar Clean Spacing on 360px Screens ---- */
+@media (max-width: 420px) {
+  .tsj-bottom-nav {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+    gap: 2px !important;
+    padding: 4px calc(2px + var(--tsj-safe-right)) calc(4px + var(--tsj-safe-bottom)) calc(2px + var(--tsj-safe-left)) !important;
+  }
+
+  .tsj-bnav-item {
+    min-width: 0 !important;
+    padding: 4px 1px !important;
+    gap: 2px !important;
+    font-size: 10px !important;
+  }
+
+  .tsj-bnav-item .tsj-bnav-icon {
+    font-size: 16px !important;
+    line-height: 1.1 !important;
+  }
+
+  .tsj-bnav-item .tsj-bnav-label {
+    font-size: 10px !important;
+    line-height: 1.15 !important;
+    letter-spacing: -0.015em;
+    white-space: nowrap !important;
+    overflow: visible !important;
+    text-overflow: clip !important;
+    max-width: 100% !important;
+    text-align: center;
+  }
+}
+
+/* === Parashara Classic / TSJ 9.0 Smooth Mobile Scrolling Unlock === */
+@media (max-width: 1100px) {
+  .pl-zero-scroll-page,
+  .page-scroll,
+  .page-scroll:has(#parasharaWorkstationHost),
+  .pl-zero-scroll-page #parasharaWorkstationHost,
+  .page-scroll:has(#parasharaWorkstationHost) #parasharaWorkstationHost,
+  .gw-zero-scroll-shell {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  .pw-root,
+  .pw-grid,
+  .pw-panel,
+  .pw-panel-body,
+  .pw-chart-box {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .pw-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+}
+
+
+/* === TSJ 9.0 / PL9 Full Mobile Scroll & Clean Responsive Stack === */
+@media (max-width: 1100px) {
+  .pl9-shell-root,
+  .pl9-workspace-grid,
+  .pl9-pane,
+  .pl9-pane-body,
+  .tsj-pl-workstation,
+  .tsj-pl-top-row,
+  .tsj-pl-right-stack,
+  .tsj-pl-bottom-row,
+  .tsj-pl-pane,
+  .tsj-pl-pane-body,
+  #tsjParasharaClassicHost {
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    overflow: visible !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  .tsj-pl-top-row,
+  .tsj-pl-bottom-row,
+  .pl9-workspace-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 12px !important;
+  }
+  .tsj-pl-chart-svg,
+  .tsj-pl-varga-svg {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}
+
+
+/* === Gold-Standard 360px Clearance & Touch Targets === */
+@media (max-width: 1100px) {
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+  }
+  #pageContainer,
+  .page-scroll {
+    padding-bottom: 88px !important;
+    box-sizing: border-box !important;
+  }
+  .tsj-bnav-item,
+  .tsj-nk-cta-btn,
+  .button-primary {
+    min-height: 44px !important;
+  }
+}
+
+
+/* === Clean Topbar on Narrow Mobile (No Squished Text) === */
+@media (max-width: 600px) {
+  .topbar {
+    gap: 6px !important;
+    padding: 6px 8px !important;
+    flex-wrap: nowrap !important;
+  }
+  .topbar .topbar-brand-title,
+  .topbar #pageCrumb {
+    display: none !important;
+  }
+  .topbar .profile-meta {
+    display: none !important;
+  }
+}
+
+
+/* === TSJ 9.0 / PL9 Full Mobile Touch Scroll & Compact Top Strips === */
+@media (max-width: 1100px) {
+  #pl9WorkspaceHost,
+  .pl9-workspace-host {
+    display: block !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: calc(100dvh - 56px) !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+    -webkit-overflow-scrolling: touch !important;
+    padding-bottom: 100px !important;
+  }
+  .pl9-shell-root,
+  .pl9-worksheet-stage,
+  .tsj-pl-workstation {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  .pl9-menubar,
+  .pl9-toolbar {
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+    white-space: nowrap !important;
+    scrollbar-width: none;
+  }
+  .pl9-menubar > *,
+  .pl9-toolbar > * {
+    flex-shrink: 0 !important;
+  }
+}

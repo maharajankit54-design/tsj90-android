@@ -1,0 +1,23 @@
+{
+  "name": "tekri-sarkar-jyotish-android",
+  "version": "9.0.0",
+  "description": "Tekri Sarkar Jyotish (TSJ 9.0) — 100% Offline Vedic Astrology Android App (CapacitorJS)",
+  "private": true,
+  "author": "Pandit Ankit Sharma",
+  "scripts": {
+    "cap:add": "npx cap add android",
+    "cap:sync": "npx cap sync android",
+    "cap:open": "npx cap open android",
+    "apk:debug": "npx cap sync android && cd android && gradlew.bat assembleDebug",
+    "apk:release": "npx cap sync android && cd android && gradlew.bat assembleRelease"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "@capacitor/filesystem": "^6.0.1",
+    "@capacitor/share": "^6.0.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0"
+  }
+}

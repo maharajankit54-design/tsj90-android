@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://generativelanguage.googleapis.com data: blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#8C4A1C">
+  <link rel="icon" type="image/png" href="./assets/tekri-sarkar-logo.png">
+  <title>Tekri Sarkar Jyotish — TSJ 9.0</title>
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./tsj-layout-repair.css">
+  <link rel="stylesheet" href="./tsj-theme-engine.css">
+  <link rel="stylesheet" href="./tsj-parashara-classic.css">
+  <link rel="stylesheet" href="./tsj-mobile-responsive.css">
+  <!-- 100% Offline Bundled Vedic Engines & Capacitor IndexedDB/localStorage Bridge -->
+  <script src="./engine/tsj-browser-engines.js"></script>
+  <script src="./engine/tsj-parashara-special-calc.js"></script>
+  <script src="./engine/tsj-panchang-muhurta-engine.js"></script>
+  <script src="./engine/bhava-siddhi-v2-engine.js"></script>
+  <script src="./tsj-android-bridge.js"></script>
+  <!-- TSJ 9.0 Complete UI Modules (100% Relative ./ Paths) -->
+  <script defer src="./studio-views.js"></script>
+  <script defer src="./phase4-views.js"></script>
+  <script defer src="./phase5-views.js"></script>
+  <script defer src="./brain-views.js"></script>
+  <script defer src="./cockpit-views.js"></script>
+  <script defer src="./granth-reader.js"></script>
+  <script defer src="./classic-pdf-template.js"></script>
+  <script defer src="./report-templates.js"></script>
+  <script defer src="./gochar-wheels-view.js"></script>
+  <script defer src="./question-cockpit-view.js"></script>
+  <script defer src="./shabd-kosh-casebook-views.js"></script>
+  <script defer src="./security-audit-views.js"></script>
+  <script defer src="./sutra-manager-view.js"></script>
+  <script defer src="./parashara-workstation.js"></script>
+  <script defer src="./live-consult-drawer.js"></script>
+  <script defer src="./cockpit-workspace.js"></script>
+  <script defer src="./workspaces-views.js"></script>
+  <script defer src="./sjk-astro-analysis.js"></script>
+  <script defer src="./sjk-research-engine.js"></script>
+  <script defer src="./sjk-guruji-book.js"></script>
+  <script defer src="./sjk-knowledge-graph.js"></script>
+  <script defer src="./sjk-report-builder.js"></script>
+  <script defer src="./sjk-pkm-workflow.js"></script>
+  <script defer src="./sjk-calc-verification.js"></script>
+  <script defer src="./sjk-parashari-engine.js"></script>
+  <script defer src="./sjk-varga-strength.js"></script>
+  <script defer src="./sjk-dasha-timing.js"></script>
+  <script defer src="./sjk-editable-overlays.js"></script>
+  <script defer src="./sjk-faladesh-engine.js"></script>
+  <script defer src="./sjk-phase3-panels.js"></script>
+  <script defer src="./sjk-planetary-conditions.js"></script>
+  <script defer src="./sjk-extended-yogas.js"></script>
+  <script defer src="./sjk-strength-varga-ext.js"></script>
+  <script defer src="./sjk-timing-ext.js"></script>
+  <script defer src="./sjk-life-domains-ext.js"></script>
+  <script defer src="./sjk-shastra-guruji-ext.js"></script>
+  <script defer src="./sjk-reusable-analysis-hub.js"></script>
+  <script defer src="./pl9-core-state.js"></script>
+  <script defer src="./pl9-charts-vargas.js"></script>
+  <script defer src="./pl9-dasha-transit-kp.js"></script>
+  <script defer src="./pl9-specialized-vedic.js"></script>
+  <script defer src="./pl9-explorers-research.js"></script>
+  <script defer src="./pl9-worksheet-engine.js"></script>
+  <script defer src="./pl9-shell-ui.js"></script>
+  <script defer src="./tsj-branding-config.js"></script>
+  <script defer src="./tsj-i18n.js"></script>
+  <script defer src="./tsj-chart-editor.js"></script>
+  <script defer src="./tsj-vedic-renderers.js"></script>
+  <script defer src="./tsj-explorers-bridge.js"></script>
+  <script defer src="./tsj-actions-controller.js"></script>
+  <script defer src="./faladesh-3page-pdf.js"></script>
+  <script defer src="./faladesh-v3-workspace-ui.js"></script>
+  <script defer src="./tsj-parashara-classic-view.js"></script>
+  <script defer src="./pl9-dual-bridge.js"></script>
+  <script defer src="./sjk-single-workspace.js"></script>
+  <script defer src="./tsj-settings-center.js"></script>
+  <script defer src="./tsj-panchang-muhurta-ui.js"></script>
+  <script defer src="./tsj-single-faladesh-ui.js"></script>
+  <script defer src="./tsj-client-edit-modal.js"></script>
+  <script defer src="./tsj-report-preview-modal.js"></script>
+  <script defer src="./tsj-pdf-saver.js"></script>
+  <script defer src="./tsj-vastu-ui.js"></script>
+  <script defer src="./tsj-simple-kundli-view.js"></script>
+  <script defer src="./tsj-upay-76-catalog.js"></script>
+  <script defer src="./tsj-upay-ui.js"></script>
+  <script defer src="./tsj-whatsapp-card.js"></script>
+  <script defer src="./tsj-backup.js"></script>
+  <script defer src="./tsj-prashna-ui.js"></script>
+  <script defer src="./tsj-numerology-ui.js"></script>
+  <script defer src="./tsj-lalkitab-ui.js"></script>
+  <script defer src="./tsj-gemini-ai.js"></script>
+  <script defer src="./tsj-ai-astrologer-ui.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="app-frame">
+    <div class="tsj-mobile-drawer-backdrop" id="tsjMobileDrawerBackdrop"></div>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-lockup">
+        <div class="brand-mark" style="padding:0;overflow:hidden"><img src="./assets/tekri-sarkar-logo.png" alt="श्री टेकरी सरकार" style="width:100%;height:100%;object-fit:cover;border-radius:10px;display:block"></div>
+        <div class="brand-words"><strong>श्री जी ज्योतिष केंद्र</strong><span>पं. अंकित शर्मा</span></div>
+        <button class="sidebar-collapse" id="sidebarToggle" title="Sidebar">☰</button>
+      </div>
+      <div class="edition-label"><span class="live-dot"></span><span data-i18n="personalEdition">PERSONAL EDITION</span></div>
+      <nav class="nav-list" id="navigation">
+        <div class="nav-section">TSJ 9.0 · मुख्य मेनू</div>
+        <button class="nav-item active" data-page="dashboard"><span class="nav-icon">⌂</span><span data-i18n="dashboard">डैशबोर्ड</span></button>
+        <button class="nav-item" data-page="clients"><span class="nav-icon">♙</span><span data-i18n="clients">जातक एवं कुंडली</span></button>
+        <button class="nav-item" data-page="kundli-workspace"><span class="nav-icon">▦</span><span data-i18n="kundliWorkspace">कुंडली स्टूडियो</span></button>
+        <button class="nav-item" data-page="verified-faladesh"><span class="nav-icon">✦</span><span data-i18n="verifiedFaladesh">प्रमाणित फलादेश 3.0</span></button>
+        <button class="nav-item" data-page="matching"><span class="nav-icon">♡</span><span data-i18n="matching">कुंडली मिलान</span></button>
+        <button class="nav-item" data-page="panchang-muhurta"><span class="nav-icon">☸</span><span data-i18n="panchangMuhurta">पंचांग एवं मुहूर्त</span></button>
+        <button class="nav-item" data-page="prashna"><span class="nav-icon">❓</span><span>प्रश्‍न कुण्डली</span></button>
+        <button class="nav-item" data-page="upay"><span class="nav-icon">🪷</span><span>उपायों का उपाय (21-दिन)</span></button>
+        <button class="nav-item" data-page="vastu"><span class="nav-icon">🧭</span><span data-i18n="vastu">वास्तु शास्त्र</span></button>
+        <button class="nav-item" data-page="lalkitab"><span class="nav-icon">📕</span><span>लाल किताब व वर्षफल</span></button>
+        <button class="nav-item" data-page="numerology"><span class="nav-icon">🔢</span><span>अंक ज्योतिष (Lo-Shu)</span></button>
+        <button class="nav-item" data-page="whatsapp-card"><span class="nav-icon">📲</span><span>WhatsApp व स्टेटस कार्ड</span></button>
+        <button class="nav-item" data-page="granth"><span class="nav-icon">▤</span><span data-i18n="granthLibrary">शास्त्र ग्रंथालय</span></button>
+        <button class="nav-item" data-page="reports"><span class="nav-icon">▧</span><span data-i18n="reports">रिपोर्ट्स</span></button>
+        <button class="nav-item" data-page="backup"><span class="nav-icon">💾</span><span>बैकअप व ब्रांडिंग</span></button>
+        <button class="nav-item" data-page="settings"><span class="nav-icon">⚙</span><span data-i18n="settings">सेटिंग्स एवं AI</span></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="profile-chip" role="button" tabindex="0" title="सेटिंग्स खोलें"><div class="avatar">AS</div><div class="profile-meta"><strong>पं. अंकित शर्मा</strong><span data-i18n="astrologyWorkspace">Astrology Workspace</span></div><span class="profile-menu">⋯</span></div>
+      </div>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <button type="button" class="tsj-mobile-menu-btn" id="tsjMobileMenuBtn" aria-label="मेनू खोलें">☰</button>
+        <div class="breadcrumbs"><img src="./assets/tekri-sarkar-logo.png" alt="TSJ" class="tsj-topbar-logo"><span data-i18n="appName">श्री जी ज्योतिष केंद्र</span><span class="crumb-sep">/</span><strong id="pageCrumb">डैशबोर्ड</strong></div>
+        <div class="top-actions">
+          <div id="dualWorkspaceToggleHost" class="pl9-dual-toggle-slot"></div>
+          <button class="button small" id="openXmlTopBtn" title="BirthData .xml कुंडली खोलें (Ctrl+O)">📂 XML खोलें</button>
+          <div class="offline-indicator"><span class="live-dot"></span><span data-i18n="offlineReady">ऑफलाइन तैयार</span></div>
+          <button class="icon-button" id="langToggle" title="Switch language">हि / EN</button>
+          <button class="icon-button" id="themeToggle" title="Theme">◐</button>
+          <button type="button" class="top-avatar" title="सेटिंग्स खोलें · Ankit Sharma">AS</button>
+        </div>
+      </header>
+      <div class="page-scroll" id="pageContainer" aria-live="polite">
+        <div class="loading-state"><div class="loader"></div><span>श्री जी ज्योतिष केंद्र लोड हो रहा है…</span></div>
+      </div>
+      <div id="pl9WorkspaceHost" class="pl9-workspace-host" style="display:none"></div>
+      <footer class="statusbar"><span><i class="status-dot"></i><span data-i18n="localDatabase">ऑफलाइन Android डेटाबेस सक्रिय</span></span><span id="appVersion">v9.0 Android · टेकरी सरकार ज्योतिष</span></footer>
+    </main>
+  </div>
+
+
+  <nav class="tsj-bottom-nav" id="tsjBottomNav" aria-label="मोबाइल मुख्य नेविगेशन">
+    <button type="button" class="tsj-bnav-item active" data-page="dashboard"><span class="tsj-bnav-icon">🏠</span><span class="tsj-bnav-label">होम</span></button>
+    <button type="button" class="tsj-bnav-item" data-page="kundli-workspace"><span class="tsj-bnav-icon">🔮</span><span class="tsj-bnav-label">कुंडली</span></button>
+    <button type="button" class="tsj-bnav-item" data-page="panchang"><span class="tsj-bnav-icon">📅</span><span class="tsj-bnav-label">पंचांग</span></button>
+    <button type="button" class="tsj-bnav-item" data-page="upay"><span class="tsj-bnav-icon">🪷</span><span class="tsj-bnav-label">उपाय व टूल</span></button>
+    <button type="button" class="tsj-bnav-item" data-page="more-hub"><span class="tsj-bnav-icon">☰</span><span class="tsj-bnav-label">अधिक</span></button>
+  </nav>
+
+  <dialog id="clientDialog" class="modal-dialog">
+    <form method="dialog" id="clientForm" class="modal-card">
+      <div class="modal-head"><div><span class="eyebrow" data-i18n="clientProfile">CLIENT PROFILE</span><h2 id="clientDialogTitle">नया जातक जोड़ें</h2></div><button type="button" class="icon-button close-dialog" data-close-dialog>×</button></div>
+      <input type="hidden" name="id">
+      <div class="form-grid two-col">
+        <label class="field"><span data-i18n="fullName">पूरा नाम *</span><input name="displayName" required maxlength="120" placeholder="जातक का नाम"></label>
+        <label class="field"><span data-i18n="mobile">मोबाइल नंबर</span><input name="phone" maxlength="24" placeholder="+91"></label>
+        <label class="field"><span data-i18n="email">ईमेल</span><input name="email" type="email" maxlength="254" placeholder="name@example.com"></label>
+        <label class="field"><span data-i18n="gender">लिंग</span><select name="gender"><option value="">—</option><option value="male">पुरुष</option><option value="female">महिला</option><option value="other">अन्य</option><option value="prefer_not_to_say">न बताना चाहें</option></select></label>
+        <label class="field full-span"><span data-i18n="tags">टैग (कॉमा से अलग करें)</span><input name="tags" placeholder="करियर, विवाह, व्यापार"></label>
+        <label class="field full-span"><span data-i18n="notes">नोट्स</span><textarea name="notes" rows="3" maxlength="12000" placeholder="जातक से संबंधित नोट्स…"></textarea></label>
+      </div>
+      <div class="modal-actions"><button type="button" class="button button-quiet" data-close-dialog data-i18n="cancel">रद्द करें</button><button type="submit" class="button button-primary" data-i18n="saveClient">जातक सेव करें</button></div>
+    </form>
+  </dialog>
+
+  <div class="toast-region" id="toastRegion" role="status" aria-live="polite"></div>
+</body>
+</html>

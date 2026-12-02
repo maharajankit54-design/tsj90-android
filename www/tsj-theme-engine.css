@@ -1,0 +1,2259 @@
+/* ==========================================================================
+ * TEKRI SARKAR JYOTISH — TSJ 9.0
+ * Global Theme Engine & Design Token Override Stylesheet
+ * File: src/ui/tsj-theme-engine.css
+ *
+ * Supports:
+ *   1. parashara  — Sattvic Gurukul / Parashara Classic (default parchment)
+ *   2. light      — Clean Daylight / High-Contrast White
+ *   3. dark       — High-Contrast Obsidian Dark (#141210 / #1E1B18 / #282420 /
+ *                   #F3ECE2 / #E5B85C / #3D352E)
+ *   4. system     — Follows OS prefers-color-scheme automatically
+ *
+ * Covers every TSJ 9.0 screen: Dashboard, Clients & Kundli, Kundli Studio,
+ * TSJ 9.0 Classic Mode (.pl9-*), Verified Faladesh 3.0 (.fv3-*), Granth
+ * Reader (inline #FFFDF9/#FAF3E4 overrides), Report Previews, Modals,
+ * Tooltips, SVG Charts, and the 12-Category TSJ Settings Center.
+ * ========================================================================== */
+
+/* --------------------------------------------------------------------------
+ * 1. Base / Parashara Classic Tokens (:root, parashara-theme)
+ * -------------------------------------------------------------------------- */
+:root,
+html[data-theme="parashara"],
+body.parashara-theme {
+  --tsj-bg: #FAF6EE;
+  --tsj-surface: #FFFDF9;
+  --tsj-surface-alt: #F3ECE0;
+  --tsj-surface-hover: #EFE5D3;
+  --tsj-ink: #2B211C;
+  --tsj-ink-muted: #5A4A41;
+  --tsj-accent: #7A1E1E;
+  --tsj-accent-strong: #5B1414;
+  --tsj-gold: #C48B28;
+  --tsj-saffron: #D96B16;
+  --tsj-border: #E4D7C1;
+  --tsj-border-strong: #CEBC9E;
+  --tsj-shubh-bg: #EAF6EE;
+  --tsj-shubh-fg: #1E6B3A;
+  --tsj-varjit-bg: #FDECEC;
+  --tsj-varjit-fg: #9E1C1C;
+  --tsj-warn-bg: #FEF6E4;
+  --tsj-warn-fg: #8C5A08;
+  --tsj-info-bg: #EBF3FC;
+  --tsj-info-fg: #1E4E8C;
+  --tsj-chart-bg: #FFFDF9;
+  --tsj-chart-stroke: #8C5E2A;
+  --tsj-chart-text: #2B211C;
+  --tsj-shadow: 0 4px 16px rgba(43, 33, 28, 0.08);
+  --tsj-shadow-soft: 0 2px 8px rgba(43, 33, 28, 0.05);
+
+  /* Legacy & styles.css token bindings */
+  --bg-parchment: var(--tsj-bg);
+  --bg-card: var(--tsj-surface);
+  --bg-subtle: var(--tsj-surface-alt);
+  --kumkum: var(--tsj-accent);
+  --kumkum-dark: var(--tsj-accent-strong);
+  --kesari: var(--tsj-saffron);
+  --gold: var(--tsj-gold);
+  --gold-2: #9C6A14;
+  --border-sandal: var(--tsj-border);
+  --ink-primary: var(--tsj-ink);
+  --ink-muted: var(--tsj-ink-muted);
+  --shubh-bg: var(--tsj-shubh-bg);
+  --shubh-fg: var(--tsj-shubh-fg);
+  --varjit-bg: var(--tsj-varjit-bg);
+  --varjit-fg: var(--tsj-varjit-fg);
+  --bg: var(--tsj-bg);
+  --panel: var(--tsj-surface);
+  --panel-2: #FBF7EF;
+  --panel-3: var(--tsj-surface-alt);
+  --line: var(--tsj-border);
+  --border: var(--tsj-border);
+  --text: var(--tsj-ink);
+  --muted: var(--tsj-ink-muted);
+  --accent: var(--tsj-accent);
+  --green: var(--tsj-shubh-fg);
+  --red: var(--tsj-varjit-fg);
+  --blue: #2C5282;
+  --shadow: var(--tsj-shadow);
+  --shadow-soft: var(--tsj-shadow-soft);
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+ * 2. Light Theme Tokens (Clean Daylight White)
+ * -------------------------------------------------------------------------- */
+html[data-theme="light"],
+body.light-theme {
+  --tsj-bg: #F5F6F8;
+  --tsj-surface: #FFFFFF;
+  --tsj-surface-alt: #EDF0F4;
+  --tsj-surface-hover: #E3E8EF;
+  --tsj-ink: #1A1D21;
+  --tsj-ink-muted: #47505A;
+  --tsj-accent: #8B1E24;
+  --tsj-accent-strong: #6A1419;
+  --tsj-gold: #B57C1E;
+  --tsj-saffron: #CC5C12;
+  --tsj-border: #D5DBE3;
+  --tsj-border-strong: #B8C2CE;
+  --tsj-shubh-bg: #E7F7ED;
+  --tsj-shubh-fg: #146336;
+  --tsj-varjit-bg: #FDECEC;
+  --tsj-varjit-fg: #A31B1B;
+  --tsj-warn-bg: #FFF7E0;
+  --tsj-warn-fg: #855200;
+  --tsj-info-bg: #EAF3FF;
+  --tsj-info-fg: #1A4E8A;
+  --tsj-chart-bg: #FFFFFF;
+  --tsj-chart-stroke: #6E5132;
+  --tsj-chart-text: #1A1D21;
+  --tsj-shadow: 0 4px 16px rgba(15, 23, 42, 0.07);
+  --tsj-shadow-soft: 0 2px 8px rgba(15, 23, 42, 0.04);
+
+  --bg-parchment: var(--tsj-bg);
+  --bg-card: var(--tsj-surface);
+  --bg-subtle: var(--tsj-surface-alt);
+  --kumkum: var(--tsj-accent);
+  --kumkum-dark: var(--tsj-accent-strong);
+  --kesari: var(--tsj-saffron);
+  --gold: var(--tsj-gold);
+  --gold-2: #8E5F10;
+  --border-sandal: var(--tsj-border);
+  --ink-primary: var(--tsj-ink);
+  --ink-muted: var(--tsj-ink-muted);
+  --shubh-bg: var(--tsj-shubh-bg);
+  --shubh-fg: var(--tsj-shubh-fg);
+  --varjit-bg: var(--tsj-varjit-bg);
+  --varjit-fg: var(--tsj-varjit-fg);
+  --bg: var(--tsj-bg);
+  --panel: var(--tsj-surface);
+  --panel-2: #FAFBFD;
+  --panel-3: var(--tsj-surface-alt);
+  --line: var(--tsj-border);
+  --border: var(--tsj-border);
+  --text: var(--tsj-ink);
+  --muted: var(--tsj-ink-muted);
+  --accent: var(--tsj-accent);
+  --green: var(--tsj-shubh-fg);
+  --red: var(--tsj-varjit-fg);
+  --blue: #1D4ED8;
+  --shadow: var(--tsj-shadow);
+  --shadow-soft: var(--tsj-shadow-soft);
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+ * 3. Dark Theme Tokens (High-Contrast Obsidian Dark)
+ *    Required palette: #141210, #1E1B18, #282420, #F3ECE2, #E5B85C, #3D352E
+ * -------------------------------------------------------------------------- */
+html[data-theme="dark"],
+body.dark-theme {
+  --tsj-bg: #141210;
+  --tsj-surface: #1E1B18;
+  --tsj-surface-alt: #282420;
+  --tsj-surface-hover: #332D27;
+  --tsj-ink: #F3ECE2;
+  --tsj-ink-muted: #B9ADA0;
+  --tsj-accent: #C85A5A;
+  --tsj-accent-strong: #9E3838;
+  --tsj-gold: #E5B85C;
+  --tsj-saffron: #F0944D;
+  --tsj-border: #3D352E;
+  --tsj-border-strong: #54493F;
+  --tsj-shubh-bg: #173322;
+  --tsj-shubh-fg: #6EE7A0;
+  --tsj-varjit-bg: #3C1B1B;
+  --tsj-varjit-fg: #FCA5A5;
+  --tsj-warn-bg: #3A2C14;
+  --tsj-warn-fg: #F5CF7A;
+  --tsj-info-bg: #172B42;
+  --tsj-info-fg: #8CC4FF;
+  --tsj-chart-bg: #1E1B18;
+  --tsj-chart-stroke: #E5B85C;
+  --tsj-chart-text: #F3ECE2;
+  --tsj-shadow: 0 6px 22px rgba(0, 0, 0, 0.52);
+  --tsj-shadow-soft: 0 2px 10px rgba(0, 0, 0, 0.36);
+
+  --bg-parchment: #141210;
+  --bg-card: #1E1B18;
+  --bg-subtle: #282420;
+  --kumkum: #C85A5A;
+  --kumkum-dark: #9E3838;
+  --kesari: #F0944D;
+  --gold: #E5B85C;
+  --gold-2: #E5B85C;
+  --border-sandal: #3D352E;
+  --ink-primary: #F3ECE2;
+  --ink-muted: #B9ADA0;
+  --shubh-bg: #173322;
+  --shubh-fg: #6EE7A0;
+  --varjit-bg: #3C1B1B;
+  --varjit-fg: #FCA5A5;
+  --bg: #141210;
+  --panel: #1E1B18;
+  --panel-2: #24201C;
+  --panel-3: #282420;
+  --line: #3D352E;
+  --border: #3D352E;
+  --text: #F3ECE2;
+  --muted: #B9ADA0;
+  --accent: #E5B85C;
+  --green: #6EE7A0;
+  --red: #FCA5A5;
+  --blue: #8CC4FF;
+  --shadow: var(--tsj-shadow);
+  --shadow-soft: var(--tsj-shadow-soft);
+  color-scheme: dark;
+}
+
+/* --------------------------------------------------------------------------
+ * 4. Comprehensive Dark Theme Overrides (Explicit Dark Mode)
+ * -------------------------------------------------------------------------- */
+html[data-theme="dark"],
+html[data-theme="dark"] body,
+body.dark-theme {
+  background: #141210 !important;
+  color: #F3ECE2 !important;
+}
+
+/* 4.1 App Shell: Sidebar, Topbar, Statusbar, Main Surfaces */
+body.dark-theme .app-frame,
+html[data-theme="dark"] .app-frame,
+body.dark-theme .main-panel,
+html[data-theme="dark"] .main-panel,
+body.dark-theme .page-scroll,
+html[data-theme="dark"] .page-scroll {
+  background: #141210 !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .sidebar,
+html[data-theme="dark"] .sidebar,
+body.dark-theme .topbar,
+html[data-theme="dark"] .topbar,
+body.dark-theme .statusbar,
+html[data-theme="dark"] .statusbar {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .brand-lockup,
+html[data-theme="dark"] .brand-lockup,
+body.dark-theme .sidebar-bottom,
+html[data-theme="dark"] .sidebar-bottom {
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .brand-words strong,
+html[data-theme="dark"] .brand-words strong,
+body.dark-theme .breadcrumbs strong,
+html[data-theme="dark"] .breadcrumbs strong,
+body.dark-theme .profile-meta strong,
+html[data-theme="dark"] .profile-meta strong {
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .brand-words span,
+html[data-theme="dark"] .brand-words span,
+body.dark-theme .breadcrumbs,
+html[data-theme="dark"] .breadcrumbs,
+body.dark-theme .nav-section,
+html[data-theme="dark"] .nav-section,
+body.dark-theme .edition-label,
+html[data-theme="dark"] .edition-label,
+body.dark-theme .profile-meta span,
+html[data-theme="dark"] .profile-meta span,
+body.dark-theme .muted,
+html[data-theme="dark"] .muted {
+  color: #B9ADA0 !important;
+}
+
+body.dark-theme .profile-chip,
+html[data-theme="dark"] .profile-chip,
+body.dark-theme .offline-indicator,
+html[data-theme="dark"] .offline-indicator {
+  background: #282420 !important;
+  border-color: #3D352E !important;
+  color: #F3ECE2 !important;
+}
+
+/* 4.2 Cards, Panels, Surfaces, Settings Cards, Welcome & Workspace Cards */
+body.dark-theme .surface-card,
+html[data-theme="dark"] .surface-card,
+body.dark-theme .card,
+html[data-theme="dark"] .card,
+body.dark-theme .side-note,
+html[data-theme="dark"] .side-note,
+body.dark-theme .form-section,
+html[data-theme="dark"] .form-section,
+body.dark-theme .coming-card,
+html[data-theme="dark"] .coming-card,
+body.dark-theme .empty-state,
+html[data-theme="dark"] .empty-state,
+body.dark-theme .pl-panel,
+html[data-theme="dark"] .pl-panel,
+body.dark-theme .rotary-dial-card,
+html[data-theme="dark"] .rotary-dial-card,
+body.dark-theme .sjk-ws-card,
+html[data-theme="dark"] .sjk-ws-card,
+body.dark-theme .sjk-ws-panel,
+html[data-theme="dark"] .sjk-ws-panel,
+body.dark-theme .sjk-ws-syncbar,
+html[data-theme="dark"] .sjk-ws-syncbar,
+body.dark-theme .sjk-ws-research-drawer,
+html[data-theme="dark"] .sjk-ws-research-drawer,
+body.dark-theme .lc-bhava-siddhi-box,
+html[data-theme="dark"] .lc-bhava-siddhi-box,
+body.dark-theme .lc-bhava-window-card,
+html[data-theme="dark"] .lc-bhava-window-card,
+body.dark-theme .tsj-settings-card,
+html[data-theme="dark"] .tsj-settings-card {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.42) !important;
+}
+
+body.dark-theme .welcome-card,
+html[data-theme="dark"] .welcome-card {
+  background: linear-gradient(135deg, #282420 0%, #1E1B18 100%) !important;
+  border: 1px solid #3D352E !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .welcome-card h2,
+html[data-theme="dark"] .welcome-card h2,
+body.dark-theme .eyebrow,
+html[data-theme="dark"] .eyebrow {
+  color: #E5B85C !important;
+}
+
+body.dark-theme .pl-panel-head,
+html[data-theme="dark"] .pl-panel-head,
+body.dark-theme .pl-panel-header,
+html[data-theme="dark"] .pl-panel-header,
+body.dark-theme .sjk-ws-card-head,
+html[data-theme="dark"] .sjk-ws-card-head,
+body.dark-theme .sjk-ws-panel-head,
+html[data-theme="dark"] .sjk-ws-panel-head,
+body.dark-theme .setting-row,
+html[data-theme="dark"] .setting-row {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .setting-row,
+html[data-theme="dark"] .setting-row {
+  background: transparent !important;
+}
+
+body.dark-theme .setting-info strong,
+html[data-theme="dark"] .setting-info strong {
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .setting-info span,
+html[data-theme="dark"] .setting-info span,
+body.dark-theme .form-hint,
+html[data-theme="dark"] .form-hint {
+  color: #B9ADA0 !important;
+}
+
+/* 4.3 Navigation, Tabs, Buttons, Pills & Controls */
+body.dark-theme .nav-item,
+html[data-theme="dark"] .nav-item {
+  color: #F3ECE2 !important;
+  background: transparent !important;
+}
+
+body.dark-theme .nav-item:hover,
+html[data-theme="dark"] .nav-item:hover {
+  background: #282420 !important;
+  color: #E5B85C !important;
+}
+
+body.dark-theme .nav-item.active,
+html[data-theme="dark"] .nav-item.active {
+  background: #282420 !important;
+  color: #E5B85C !important;
+  border: 1px solid #E5B85C !important;
+}
+
+body.dark-theme .button,
+html[data-theme="dark"] .button,
+body.dark-theme .button-quiet,
+html[data-theme="dark"] .button-quiet,
+body.dark-theme .icon-button,
+html[data-theme="dark"] .icon-button,
+body.dark-theme .studio-tab,
+html[data-theme="dark"] .studio-tab,
+body.dark-theme .pl-tool-btn,
+html[data-theme="dark"] .pl-tool-btn,
+body.dark-theme .pl-pill-btn,
+html[data-theme="dark"] .pl-pill-btn,
+body.dark-theme .pl-varga-btn,
+html[data-theme="dark"] .pl-varga-btn,
+body.dark-theme .pl-rib-btn,
+html[data-theme="dark"] .pl-rib-btn,
+body.dark-theme .pl-mode-btn,
+html[data-theme="dark"] .pl-mode-btn,
+body.dark-theme .lc-compact-btn,
+html[data-theme="dark"] .lc-compact-btn,
+body.dark-theme .lc-compact-chip,
+html[data-theme="dark"] .lc-compact-chip,
+body.dark-theme .sjk-ws-panel-btns button,
+html[data-theme="dark"] .sjk-ws-panel-btns button {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .button:hover,
+html[data-theme="dark"] .button:hover,
+body.dark-theme .icon-button:hover,
+html[data-theme="dark"] .icon-button:hover,
+body.dark-theme .studio-tab:hover,
+html[data-theme="dark"] .studio-tab:hover,
+body.dark-theme .pl-rib-btn:hover,
+html[data-theme="dark"] .pl-rib-btn:hover {
+  background: #332D27 !important;
+  border-color: #E5B85C !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .button-primary,
+html[data-theme="dark"] .button-primary,
+body.dark-theme .studio-tab.active,
+html[data-theme="dark"] .studio-tab.active,
+body.dark-theme .pl-tool-btn.active,
+html[data-theme="dark"] .pl-tool-btn.active,
+body.dark-theme .pl-pill-btn.active,
+html[data-theme="dark"] .pl-pill-btn.active,
+body.dark-theme .pl-varga-btn.active,
+html[data-theme="dark"] .pl-varga-btn.active,
+body.dark-theme .pl-rib-btn.active,
+html[data-theme="dark"] .pl-rib-btn.active,
+body.dark-theme .pl-mode-btn.active,
+html[data-theme="dark"] .pl-mode-btn.active,
+body.dark-theme .mode-switch-pill button.active,
+html[data-theme="dark"] .mode-switch-pill button.active,
+body.dark-theme .sjk-ws-style-toggle button.active,
+html[data-theme="dark"] .sjk-ws-style-toggle button.active,
+body.dark-theme .lc-compact-chip.active,
+html[data-theme="dark"] .lc-compact-chip.active,
+body.dark-theme .lc-compact-btn.primary,
+html[data-theme="dark"] .lc-compact-btn.primary,
+body.dark-theme .pl9-btn-primary,
+html[data-theme="dark"] .pl9-btn-primary {
+  background: #E5B85C !important;
+  color: #141210 !important;
+  border-color: #E5B85C !important;
+  font-weight: 600;
+}
+
+body.dark-theme .button-danger,
+html[data-theme="dark"] .button-danger {
+  background: #5C1F1F !important;
+  color: #FCA5A5 !important;
+  border-color: #8E3333 !important;
+}
+
+/* 4.4 Inputs, Selects, Textareas & Search Boxes */
+body.dark-theme input,
+html[data-theme="dark"] input,
+body.dark-theme select,
+html[data-theme="dark"] select,
+body.dark-theme textarea,
+html[data-theme="dark"] textarea,
+body.dark-theme .search-box,
+html[data-theme="dark"] .search-box,
+body.dark-theme .sjk-ws-select,
+html[data-theme="dark"] .sjk-ws-select,
+body.dark-theme .sjk-ws-input,
+html[data-theme="dark"] .sjk-ws-input,
+body.dark-theme .sjk-ws-date-input,
+html[data-theme="dark"] .sjk-ws-date-input,
+body.dark-theme .lc-compact-input,
+html[data-theme="dark"] .lc-compact-input {
+  background: #141210 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme input::placeholder,
+html[data-theme="dark"] input::placeholder,
+body.dark-theme textarea::placeholder,
+html[data-theme="dark"] textarea::placeholder {
+  color: #A69A8C !important;
+}
+
+body.dark-theme input:focus,
+html[data-theme="dark"] input:focus,
+body.dark-theme select:focus,
+html[data-theme="dark"] select:focus,
+body.dark-theme textarea:focus,
+html[data-theme="dark"] textarea:focus {
+  outline: none !important;
+  border-color: #E5B85C !important;
+  box-shadow: 0 0 0 2px rgba(229, 184, 92, 0.22) !important;
+}
+
+body.dark-theme option,
+html[data-theme="dark"] option {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+}
+
+/* 4.5 Tables (All Global, Studio, Dasha, Muhurat, PL9 & Faladesh Tables) */
+body.dark-theme table,
+html[data-theme="dark"] table,
+body.dark-theme .data-table,
+html[data-theme="dark"] .data-table,
+body.dark-theme .planet-table,
+html[data-theme="dark"] .planet-table,
+body.dark-theme .muhurat-table,
+html[data-theme="dark"] .muhurat-table,
+body.dark-theme .pl-compact-table,
+html[data-theme="dark"] .pl-compact-table,
+body.dark-theme .sjk-ws-table,
+html[data-theme="dark"] .sjk-ws-table,
+body.dark-theme .pl9-table,
+html[data-theme="dark"] .pl9-table,
+body.dark-theme .pl9-planet-table,
+html[data-theme="dark"] .pl9-planet-table,
+body.dark-theme .pl9-data-table,
+html[data-theme="dark"] .pl9-data-table,
+body.dark-theme .pl9-degrees-table,
+html[data-theme="dark"] .pl9-degrees-table,
+body.dark-theme .pl9-status-table,
+html[data-theme="dark"] .pl9-status-table,
+body.dark-theme .fv3-compact-table,
+html[data-theme="dark"] .fv3-compact-table {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme th,
+html[data-theme="dark"] th,
+body.dark-theme thead th,
+html[data-theme="dark"] thead th,
+body.dark-theme .pl9-table th,
+html[data-theme="dark"] .pl9-table th {
+  background: #282420 !important;
+  color: #E5B85C !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme td,
+html[data-theme="dark"] td,
+body.dark-theme .pl9-table td,
+html[data-theme="dark"] .pl9-table td {
+  background: transparent !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme tbody tr:nth-child(even),
+html[data-theme="dark"] tbody tr:nth-child(even) {
+  background: #24201C !important;
+}
+
+body.dark-theme tbody tr:hover,
+html[data-theme="dark"] tbody tr:hover,
+body.dark-theme .pl-graha-row:hover,
+html[data-theme="dark"] .pl-graha-row:hover {
+  background: #302A24 !important;
+}
+
+/* 4.6 Modals, Dialogs, Popovers, Tooltips & Toasts */
+body.dark-theme dialog,
+html[data-theme="dark"] dialog,
+body.dark-theme .modal-dialog,
+html[data-theme="dark"] .modal-dialog,
+body.dark-theme .modal-card,
+html[data-theme="dark"] .modal-card,
+body.dark-theme .pl9-modal,
+html[data-theme="dark"] .pl9-modal,
+body.dark-theme .pl9-modal-dialog,
+html[data-theme="dark"] .pl9-modal-dialog,
+body.dark-theme .pl9-picker-modal,
+html[data-theme="dark"] .pl9-picker-modal,
+body.dark-theme .pl9-f5-modal,
+html[data-theme="dark"] .pl9-f5-modal,
+body.dark-theme .pl9-search-dialog,
+html[data-theme="dark"] .pl9-search-dialog,
+body.dark-theme .lc-result-popover,
+html[data-theme="dark"] .lc-result-popover,
+body.dark-theme .lc-fee-popover,
+html[data-theme="dark"] .lc-fee-popover,
+body.dark-theme .sjk-ws-qsearch-menu,
+html[data-theme="dark"] .sjk-ws-qsearch-menu {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.7) !important;
+}
+
+body.dark-theme .modal-head,
+html[data-theme="dark"] .modal-head,
+body.dark-theme .pl9-modal-header,
+html[data-theme="dark"] .pl9-modal-header {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .tooltip,
+html[data-theme="dark"] .tooltip,
+body.dark-theme [role="tooltip"],
+html[data-theme="dark"] [role="tooltip"],
+body.dark-theme .toast,
+html[data-theme="dark"] .toast {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border: 1px solid #E5B85C !important;
+}
+
+body.dark-theme .toast.error,
+html[data-theme="dark"] .toast.error {
+  background: #3C1B1B !important;
+  color: #FCA5A5 !important;
+  border-color: #C85A5A !important;
+}
+
+body.dark-theme .section-warning,
+html[data-theme="dark"] .section-warning {
+  background: #3A2C14 !important;
+  color: #F5CF7A !important;
+  border-color: #6B4E1B !important;
+}
+
+/* 4.7 SVG Charts & Kundli Canvas / Diamond / South Indian / Sudarshana */
+body.dark-theme .pl-chart-stage,
+html[data-theme="dark"] .pl-chart-stage,
+body.dark-theme .pl-chart-box,
+html[data-theme="dark"] .pl-chart-box,
+body.dark-theme .ni-frame,
+html[data-theme="dark"] .ni-frame,
+body.dark-theme .pl9-chart-stage,
+html[data-theme="dark"] .pl9-chart-stage,
+body.dark-theme .pl9-chart-box,
+html[data-theme="dark"] .pl9-chart-box,
+body.dark-theme .pl9-dual-card,
+html[data-theme="dark"] .pl9-dual-card,
+body.dark-theme .pl9-superimposed-card,
+html[data-theme="dark"] .pl9-superimposed-card {
+  background: #1E1B18 !important;
+  border-color: #3D352E !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme svg rect[fill="#FFFDF9"],
+html[data-theme="dark"] svg rect[fill="#FFFDF9"],
+body.dark-theme svg rect[fill="#fffdf9"],
+html[data-theme="dark"] svg rect[fill="#fffdf9"],
+body.dark-theme svg rect[fill="#FAF6EE"],
+html[data-theme="dark"] svg rect[fill="#FAF6EE"],
+body.dark-theme svg rect[fill="#FAF3E4"],
+html[data-theme="dark"] svg rect[fill="#FAF3E4"],
+body.dark-theme svg rect[fill="#FFFFFF"],
+html[data-theme="dark"] svg rect[fill="#FFFFFF"],
+body.dark-theme svg rect[fill="#ffffff"],
+html[data-theme="dark"] svg rect[fill="#ffffff"],
+body.dark-theme svg rect[fill="#fff"],
+html[data-theme="dark"] svg rect[fill="#fff"],
+body.dark-theme svg rect[fill="white"],
+html[data-theme="dark"] svg rect[fill="white"],
+body.dark-theme svg polygon[fill="#FFFDF9"],
+html[data-theme="dark"] svg polygon[fill="#FFFDF9"],
+body.dark-theme svg polygon[fill="#FAF6EE"],
+html[data-theme="dark"] svg polygon[fill="#FAF6EE"],
+body.dark-theme svg polygon[fill="#FFFFFF"],
+html[data-theme="dark"] svg polygon[fill="#FFFFFF"],
+body.dark-theme svg circle[fill="#FFFDF9"],
+html[data-theme="dark"] svg circle[fill="#FFFDF9"],
+body.dark-theme svg circle[fill="#FFFFFF"],
+html[data-theme="dark"] svg circle[fill="#FFFFFF"] {
+  fill: #1E1B18 !important;
+}
+
+body.dark-theme svg rect[fill="#F3ECE0"],
+html[data-theme="dark"] svg rect[fill="#F3ECE0"],
+body.dark-theme svg rect[fill="#EFE6D5"],
+html[data-theme="dark"] svg rect[fill="#EFE6D5"],
+body.dark-theme svg polygon[fill="#F3ECE0"],
+html[data-theme="dark"] svg polygon[fill="#F3ECE0"] {
+  fill: #282420 !important;
+}
+
+body.dark-theme svg line,
+html[data-theme="dark"] svg line,
+body.dark-theme svg rect[stroke],
+html[data-theme="dark"] svg rect[stroke],
+body.dark-theme svg polygon[stroke],
+html[data-theme="dark"] svg polygon[stroke],
+body.dark-theme svg path[stroke],
+html[data-theme="dark"] svg path[stroke] {
+  stroke: #E5B85C !important;
+}
+
+body.dark-theme svg text,
+html[data-theme="dark"] svg text {
+  fill: #F3ECE2 !important;
+}
+
+body.dark-theme .sud-ring-1,
+html[data-theme="dark"] .sud-ring-1,
+body.dark-theme .sud-ring-3,
+html[data-theme="dark"] .sud-ring-3,
+body.dark-theme .sud-center-circle,
+html[data-theme="dark"] .sud-center-circle {
+  fill: #1E1B18 !important;
+  stroke: #E5B85C !important;
+}
+
+/* 4.8 Granth Reader Inline #FFFDF9 / #FAF3E4 Cards */
+body.dark-theme .granth-book-card,
+html[data-theme="dark"] .granth-book-card,
+body.dark-theme .granth-shelf-grid > *,
+html[data-theme="dark"] .granth-shelf-grid > *,
+body.dark-theme [data-open-book],
+html[data-theme="dark"] [data-open-book],
+body.dark-theme [data-open-lesson],
+html[data-theme="dark"] [data-open-lesson],
+body.dark-theme [data-search-lesson],
+html[data-theme="dark"] [data-search-lesson],
+body.dark-theme [data-search-rule-book],
+html[data-theme="dark"] [data-search-rule-book],
+body.dark-theme [style*="#FFFDF9"],
+html[data-theme="dark"] [style*="#FFFDF9"],
+body.dark-theme [style*="#fffdf9"],
+html[data-theme="dark"] [style*="#fffdf9"],
+body.dark-theme [style*="#FAF3E4"],
+html[data-theme="dark"] [style*="#FAF3E4"],
+body.dark-theme [style*="#faf3e4"],
+html[data-theme="dark"] [style*="#faf3e4"],
+body.dark-theme [style*="#FAF6EE"],
+html[data-theme="dark"] [style*="#FAF6EE"],
+body.dark-theme [style*="#faf6ee"],
+html[data-theme="dark"] [style*="#faf6ee"],
+body.dark-theme [style*="#FBF7EF"],
+html[data-theme="dark"] [style*="#FBF7EF"],
+body.dark-theme [style*="#FFFFFF"],
+html[data-theme="dark"] [style*="#FFFFFF"],
+body.dark-theme [style*="#ffffff"],
+html[data-theme="dark"] [style*="#ffffff"] {
+  background: #1E1B18 !important;
+  background-color: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+/* 4.9 Verified Faladesh 3.0 Cards & Panels (.fv3-*) */
+body.dark-theme .fv3-card,
+html[data-theme="dark"] .fv3-card,
+body.dark-theme .fv3-header,
+html[data-theme="dark"] .fv3-header,
+body.dark-theme .fv3-n5-card,
+html[data-theme="dark"] .fv3-n5-card,
+body.dark-theme .fv3-n8-box,
+html[data-theme="dark"] .fv3-n8-box,
+body.dark-theme .fv3-n9-card,
+html[data-theme="dark"] .fv3-n9-card,
+body.dark-theme .fv3-n10-card,
+html[data-theme="dark"] .fv3-n10-card,
+body.dark-theme .fv3-n11-panel,
+html[data-theme="dark"] .fv3-n11-panel,
+body.dark-theme .fv3-dup-group,
+html[data-theme="dark"] .fv3-dup-group,
+body.dark-theme .fv3-guruji-sep-box,
+html[data-theme="dark"] .fv3-guruji-sep-box {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .fv3-n11-subbox,
+html[data-theme="dark"] .fv3-n11-subbox,
+body.dark-theme .fv3-inline-drawer,
+html[data-theme="dark"] .fv3-inline-drawer,
+body.dark-theme .fv3-sub-panel,
+html[data-theme="dark"] .fv3-sub-panel,
+body.dark-theme .fv3-n8-col,
+html[data-theme="dark"] .fv3-n8-col,
+body.dark-theme .fv3-level-bar,
+html[data-theme="dark"] .fv3-level-bar,
+body.dark-theme .fv3-n7-bar,
+html[data-theme="dark"] .fv3-n7-bar,
+body.dark-theme .fv3-n12-bar,
+html[data-theme="dark"] .fv3-n12-bar {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .fv3-chip,
+html[data-theme="dark"] .fv3-chip,
+body.dark-theme .fv3-chip-neutral,
+html[data-theme="dark"] .fv3-chip-neutral,
+body.dark-theme .fv3-chip-muted,
+html[data-theme="dark"] .fv3-chip-muted {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .fv3-chip-gold,
+html[data-theme="dark"] .fv3-chip-gold {
+  background: #3A2C14 !important;
+  color: #E5B85C !important;
+  border-color: #6B4E1B !important;
+}
+
+body.dark-theme .fv3-chip-shubh,
+html[data-theme="dark"] .fv3-chip-shubh {
+  background: #173322 !important;
+  color: #6EE7A0 !important;
+  border-color: #26593A !important;
+}
+
+body.dark-theme .fv3-chip-varjit,
+html[data-theme="dark"] .fv3-chip-varjit {
+  background: #3C1B1B !important;
+  color: #FCA5A5 !important;
+  border-color: #6E2D2D !important;
+}
+
+/* 4.10 Report Previews & Print Preview Cards */
+body.dark-theme .report-preview,
+html[data-theme="dark"] .report-preview,
+body.dark-theme .report-preview-card,
+html[data-theme="dark"] .report-preview-card,
+body.dark-theme .report-sheet,
+html[data-theme="dark"] .report-sheet,
+body.dark-theme .report-page,
+html[data-theme="dark"] .report-page,
+body.dark-theme .pl9-pdf-preview-sheet,
+html[data-theme="dark"] .pl9-pdf-preview-sheet,
+body.dark-theme .pl9-print-doc,
+html[data-theme="dark"] .pl9-print-doc,
+body.dark-theme .pl9-print-panel,
+html[data-theme="dark"] .pl9-print-panel {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+/* 4.11 TSJ 9.0 Classic Mode (.pl9-shell-root, .pl9-menubar, .pl9-toolbar,
+ *      .pl9-pane, .pl9-native-strip, .pl9-statusbar, .pl9-table, etc.) */
+body.dark-theme .pl9-workspace-host,
+html[data-theme="dark"] .pl9-workspace-host,
+body.dark-theme .pl9-shell-root,
+html[data-theme="dark"] .pl9-shell-root,
+body.dark-theme .pl9-shell,
+html[data-theme="dark"] .pl9-shell,
+body.dark-theme .pl9-viewport,
+html[data-theme="dark"] .pl9-viewport,
+body.dark-theme .pl9-worksheet-stage,
+html[data-theme="dark"] .pl9-worksheet-stage,
+body.dark-theme .pl9-grid-stage,
+html[data-theme="dark"] .pl9-grid-stage {
+  background: #141210 !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .pl9-menubar,
+html[data-theme="dark"] .pl9-menubar,
+body.dark-theme .pl9-toolbar,
+html[data-theme="dark"] .pl9-toolbar,
+body.dark-theme .pl9-native-strip,
+html[data-theme="dark"] .pl9-native-strip,
+body.dark-theme .pl9-statusbar,
+html[data-theme="dark"] .pl9-statusbar,
+body.dark-theme .pl9-ws-tabs,
+html[data-theme="dark"] .pl9-ws-tabs {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .pl9-menu-trigger,
+html[data-theme="dark"] .pl9-menu-trigger,
+body.dark-theme .pl9-tb-btn,
+html[data-theme="dark"] .pl9-tb-btn,
+body.dark-theme .pl9-toolbar-btn,
+html[data-theme="dark"] .pl9-toolbar-btn,
+body.dark-theme .pl9-ws-tab,
+html[data-theme="dark"] .pl9-ws-tab,
+body.dark-theme .pl9-panel-btn,
+html[data-theme="dark"] .pl9-panel-btn,
+body.dark-theme .pl9-icon-btn,
+html[data-theme="dark"] .pl9-icon-btn,
+body.dark-theme .pl9-btn,
+html[data-theme="dark"] .pl9-btn {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .pl9-menu-trigger:hover,
+html[data-theme="dark"] .pl9-menu-trigger:hover,
+body.dark-theme .pl9-tb-btn:hover,
+html[data-theme="dark"] .pl9-tb-btn:hover,
+body.dark-theme .pl9-ws-tab.active,
+html[data-theme="dark"] .pl9-ws-tab.active {
+  background: #332D27 !important;
+  color: #E5B85C !important;
+  border-color: #E5B85C !important;
+}
+
+body.dark-theme .pl9-menu-dropdown,
+html[data-theme="dark"] .pl9-menu-dropdown,
+body.dark-theme .pl9-context-menu,
+html[data-theme="dark"] .pl9-context-menu {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border: 1px solid #3D352E !important;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.65) !important;
+}
+
+body.dark-theme .pl9-menu-item,
+html[data-theme="dark"] .pl9-menu-item,
+body.dark-theme .pl9-ctx-item,
+html[data-theme="dark"] .pl9-ctx-item {
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .pl9-menu-item:hover,
+html[data-theme="dark"] .pl9-menu-item:hover,
+body.dark-theme .pl9-ctx-item:hover,
+html[data-theme="dark"] .pl9-ctx-item:hover {
+  background: #282420 !important;
+  color: #E5B85C !important;
+}
+
+body.dark-theme .pl9-pane,
+html[data-theme="dark"] .pl9-pane,
+body.dark-theme .pl9-panel,
+html[data-theme="dark"] .pl9-panel,
+body.dark-theme .pl9-card,
+html[data-theme="dark"] .pl9-card,
+body.dark-theme .pl9-rule-card,
+html[data-theme="dark"] .pl9-rule-card,
+body.dark-theme .pl9-f5-card,
+html[data-theme="dark"] .pl9-f5-card,
+body.dark-theme .pl9-dasha-pane,
+html[data-theme="dark"] .pl9-dasha-pane {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .pl9-pane-head,
+html[data-theme="dark"] .pl9-pane-head,
+body.dark-theme .pl9-panel-header,
+html[data-theme="dark"] .pl9-panel-header {
+  background: #282420 !important;
+  color: #E5B85C !important;
+  border-bottom: 1px solid #3D352E !important;
+}
+
+body.dark-theme .pl9-pane-body,
+html[data-theme="dark"] .pl9-pane-body,
+body.dark-theme .pl9-panel-body,
+html[data-theme="dark"] .pl9-panel-body {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .pl9-strip-badge,
+html[data-theme="dark"] .pl9-strip-badge,
+body.dark-theme .pl9-badge,
+html[data-theme="dark"] .pl9-badge,
+body.dark-theme .pl9-badge-rashi,
+html[data-theme="dark"] .pl9-badge-rashi,
+body.dark-theme .pl9-source-tag,
+html[data-theme="dark"] .pl9-source-tag,
+body.dark-theme .status-pill,
+html[data-theme="dark"] .status-pill,
+body.dark-theme .pill-soon,
+html[data-theme="dark"] .pill-soon {
+  background: #282420 !important;
+  color: #E5B85C !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .pl9-dasha-node,
+html[data-theme="dark"] .pl9-dasha-node,
+body.dark-theme .dasha-md-block,
+html[data-theme="dark"] .dasha-md-block,
+body.dark-theme .dasha-ad-row,
+html[data-theme="dark"] .dasha-ad-row,
+body.dark-theme .sjk-ws-md-row,
+html[data-theme="dark"] .sjk-ws-md-row,
+body.dark-theme .sjk-ws-ad-row,
+html[data-theme="dark"] .sjk-ws-ad-row {
+  background: #24201C !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+body.dark-theme .dasha-md-block.current-md,
+html[data-theme="dark"] .dasha-md-block.current-md,
+body.dark-theme .dasha-ad-row.active-dasha,
+html[data-theme="dark"] .dasha-ad-row.active-dasha,
+body.dark-theme .pd-row.active-dasha,
+html[data-theme="dark"] .pd-row.active-dasha,
+body.dark-theme .md-chip.current,
+html[data-theme="dark"] .md-chip.current {
+  background: #3A2C14 !important;
+  color: #E5B85C !important;
+  border-color: #E5B85C !important;
+}
+
+/* --------------------------------------------------------------------------
+ * 5. System Theme Support (@media prefers-color-scheme: dark)
+ * -------------------------------------------------------------------------- */
+@media (prefers-color-scheme: dark) {
+  html[data-theme="system"],
+  body.system-theme {
+    --tsj-bg: #141210;
+    --tsj-surface: #1E1B18;
+    --tsj-surface-alt: #282420;
+    --tsj-surface-hover: #332D27;
+    --tsj-ink: #F3ECE2;
+    --tsj-ink-muted: #B9ADA0;
+    --tsj-accent: #C85A5A;
+    --tsj-accent-strong: #9E3838;
+    --tsj-gold: #E5B85C;
+    --tsj-saffron: #F0944D;
+    --tsj-border: #3D352E;
+    --tsj-border-strong: #54493F;
+    --tsj-shubh-bg: #173322;
+    --tsj-shubh-fg: #6EE7A0;
+    --tsj-varjit-bg: #3C1B1B;
+    --tsj-varjit-fg: #FCA5A5;
+    --tsj-chart-bg: #1E1B18;
+    --tsj-chart-stroke: #E5B85C;
+    --tsj-chart-text: #F3ECE2;
+    --bg-parchment: #141210;
+    --bg-card: #1E1B18;
+    --bg-subtle: #282420;
+    --kumkum: #C85A5A;
+    --kumkum-dark: #9E3838;
+    --kesari: #F0944D;
+    --gold: #E5B85C;
+    --gold-2: #E5B85C;
+    --border-sandal: #3D352E;
+    --ink-primary: #F3ECE2;
+    --ink-muted: #B9ADA0;
+    --bg: #141210;
+    --panel: #1E1B18;
+    --panel-2: #24201C;
+    --panel-3: #282420;
+    --line: #3D352E;
+    --border: #3D352E;
+    --text: #F3ECE2;
+    --muted: #B9ADA0;
+    --accent: #E5B85C;
+    color-scheme: dark;
+  }
+
+  html[data-theme="system"],
+  html[data-theme="system"] body,
+  body.system-theme {
+    background: #141210 !important;
+    color: #F3ECE2 !important;
+  }
+
+  html[data-theme="system"] .app-frame,
+  html[data-theme="system"] .main-panel,
+  html[data-theme="system"] .page-scroll,
+  html[data-theme="system"] .pl9-shell-root {
+    background: #141210 !important;
+    color: #F3ECE2 !important;
+  }
+
+  html[data-theme="system"] .sidebar,
+  html[data-theme="system"] .topbar,
+  html[data-theme="system"] .statusbar,
+  html[data-theme="system"] .surface-card,
+  html[data-theme="system"] .pl9-menubar,
+  html[data-theme="system"] .pl9-toolbar,
+  html[data-theme="system"] .pl9-pane,
+  html[data-theme="system"] .pl9-panel,
+  html[data-theme="system"] .pl9-native-strip,
+  html[data-theme="system"] .pl9-statusbar,
+  html[data-theme="system"] .pl9-table,
+  html[data-theme="system"] .fv3-card,
+  html[data-theme="system"] .granth-book-card,
+  html[data-theme="system"] .tsj-settings-card,
+  html[data-theme="system"] [style*="#FFFDF9"],
+  html[data-theme="system"] [style*="#FAF3E4"] {
+    background: #1E1B18 !important;
+    color: #F3ECE2 !important;
+    border-color: #3D352E !important;
+  }
+
+  html[data-theme="system"] input,
+  html[data-theme="system"] select,
+  html[data-theme="system"] textarea {
+    background: #141210 !important;
+    color: #F3ECE2 !important;
+    border-color: #3D352E !important;
+  }
+
+  html[data-theme="system"] svg rect[fill="#FFFDF9"],
+  html[data-theme="system"] svg rect[fill="#FAF6EE"],
+  html[data-theme="system"] svg rect[fill="#FFFFFF"] {
+    fill: #1E1B18 !important;
+  }
+
+  html[data-theme="system"] svg text {
+    fill: #F3ECE2 !important;
+  }
+
+  html[data-theme="system"] svg line,
+  html[data-theme="system"] svg polygon[stroke] {
+    stroke: #E5B85C !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 6. TSJ 9.0 12-Category Settings Center Layout & Components (Theme-Aware)
+ * -------------------------------------------------------------------------- */
+.tsj-settings-root {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 1220px;
+  margin: 0 auto;
+  color: var(--tsj-ink);
+}
+
+.tsj-settings-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 18px 20px;
+  background: var(--tsj-surface);
+  border: 1px solid var(--tsj-border);
+  border-radius: 12px;
+  box-shadow: var(--tsj-shadow-soft);
+}
+
+.tsj-settings-header h1 {
+  margin: 4px 0 4px;
+  font-size: 20px;
+  line-height: 1.25;
+  color: var(--tsj-ink);
+}
+
+.tsj-settings-header p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--tsj-ink-muted);
+}
+
+.tsj-settings-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.tsj-settings-banner {
+  padding: 10px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  border: 1px solid var(--tsj-border);
+  background: var(--tsj-surface-alt);
+  color: var(--tsj-ink);
+}
+
+.tsj-settings-banner.is-success {
+  background: var(--tsj-shubh-bg);
+  color: var(--tsj-shubh-fg);
+  border-color: var(--tsj-shubh-fg);
+}
+
+.tsj-settings-banner.is-error {
+  background: var(--tsj-varjit-bg);
+  color: var(--tsj-varjit-fg);
+  border-color: var(--tsj-varjit-fg);
+}
+
+.tsj-settings-shell {
+  display: grid;
+  grid-template-columns: 256px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.tsj-settings-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  background: var(--tsj-surface);
+  border: 1px solid var(--tsj-border);
+  border-radius: 12px;
+  position: sticky;
+  top: 12px;
+}
+
+.tsj-settings-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--tsj-ink);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.tsj-settings-nav-item:hover {
+  background: var(--tsj-surface-alt);
+}
+
+.tsj-settings-nav-item.active {
+  background: var(--tsj-surface-alt);
+  border-color: var(--tsj-gold);
+  color: var(--tsj-accent);
+  font-weight: 700;
+}
+
+body.dark-theme .tsj-settings-nav-item.active,
+html[data-theme="dark"] .tsj-settings-nav-item.active {
+  color: #E5B85C !important;
+  background: #282420 !important;
+  border-color: #E5B85C !important;
+}
+
+.tsj-settings-nav-num {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  background: var(--tsj-surface-alt);
+  color: var(--tsj-ink-muted);
+  flex: 0 0 auto;
+}
+
+.tsj-settings-nav-item.active .tsj-settings-nav-num {
+  background: var(--tsj-gold);
+  color: #141210;
+}
+
+.tsj-settings-content {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tsj-settings-card {
+  background: var(--tsj-surface);
+  border: 1px solid var(--tsj-border);
+  border-radius: 12px;
+  padding: 18px 20px;
+  box-shadow: var(--tsj-shadow-soft);
+}
+
+.tsj-settings-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--tsj-border);
+}
+
+.tsj-settings-card-head h2 {
+  margin: 0;
+  font-size: 16px;
+  color: var(--tsj-ink);
+}
+
+.tsj-settings-card-head p {
+  margin: 2px 0 0;
+  font-size: 12.5px;
+  color: var(--tsj-ink-muted);
+}
+
+.tsj-setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px dashed var(--tsj-border);
+}
+
+.tsj-setting-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.tsj-setting-label {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.tsj-setting-label strong {
+  font-size: 13.5px;
+  color: var(--tsj-ink);
+}
+
+.tsj-setting-label span {
+  font-size: 12px;
+  color: var(--tsj-ink-muted);
+}
+
+.tsj-setting-control {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+}
+
+.tsj-setting-control select,
+.tsj-setting-control input[type="text"],
+.tsj-setting-control input[type="password"],
+.tsj-setting-control input[type="number"] {
+  min-width: 210px;
+  padding: 7px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--tsj-border);
+  background: var(--tsj-bg);
+  color: var(--tsj-ink);
+  font-size: 13px;
+}
+
+.tsj-toggle-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--tsj-ink);
+}
+
+.tsj-toggle-label input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--tsj-gold);
+  cursor: pointer;
+}
+
+/* Theme Swatch Selector Grid */
+.tsj-theme-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.tsj-theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 11px;
+  border-radius: 10px;
+  border: 2px solid var(--tsj-border);
+  background: var(--tsj-surface-alt);
+  color: var(--tsj-ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.15s ease, transform 0.12s ease;
+}
+
+.tsj-theme-card:hover {
+  border-color: var(--tsj-gold);
+}
+
+.tsj-theme-card.active {
+  border-color: var(--tsj-gold);
+  box-shadow: 0 0 0 2px rgba(229, 184, 92, 0.25);
+}
+
+.tsj-theme-swatch {
+  height: 38px;
+  border-radius: 6px;
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  display: flex;
+  overflow: hidden;
+}
+
+.tsj-theme-swatch span {
+  flex: 1;
+}
+
+.tsj-theme-preview {
+  border-radius: 10px;
+  border: 1px solid var(--tsj-border);
+  overflow: hidden;
+  margin: 12px 0;
+}
+
+.tsj-theme-preview-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.tsj-theme-preview-body {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 10px;
+  padding: 12px;
+  font-size: 12px;
+}
+
+.tsj-settings-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 14px 18px;
+  background: var(--tsj-surface);
+  border: 1px solid var(--tsj-border);
+  border-radius: 12px;
+}
+
+.tsj-about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+}
+
+.tsj-about-tile {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid var(--tsj-border);
+  background: var(--tsj-surface-alt);
+}
+
+.tsj-about-tile span {
+  display: block;
+  font-size: 11.5px;
+  color: var(--tsj-ink-muted);
+}
+
+.tsj-about-tile strong {
+  display: block;
+  margin-top: 3px;
+  font-size: 13.5px;
+  color: var(--tsj-ink);
+}
+
+@media (max-width: 860px) {
+  .tsj-settings-shell {
+    grid-template-columns: 1fr;
+  }
+  .tsj-settings-nav {
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .tsj-settings-nav-item {
+    width: auto;
+  }
+  .tsj-setting-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 7. WCAG AA Contrast Polish & New Interactive Surfaces (Cycles 37–38)
+ *    Covers Light, Parashara Classic, Dark, and System-Dark for:
+ *    - Editable inputs, textareas, selects & contenteditable controls
+ *    - .tsj-modal-overlay
+ *    - .tsj-rectify-bar
+ *    - .tsj-faladesh-edit-box
+ *    - .tsj-report-preview-modal
+ *    - .tsj-switch / .tsj-slider & .tsj-settings-back-btn
+ * -------------------------------------------------------------------------- */
+
+/* 7.1 Settings Back Button & Accessible Toggle Switch */
+.tsj-settings-back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  color: var(--tsj-accent);
+  border: 1px solid var(--tsj-border-strong);
+  background: var(--tsj-surface-alt);
+}
+
+.tsj-settings-back-btn:hover {
+  background: var(--tsj-surface-hover);
+  border-color: var(--tsj-accent);
+  color: var(--tsj-accent-strong);
+}
+
+.tsj-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 44px;
+  height: 24px;
+  cursor: pointer;
+}
+
+.tsj-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+  position: absolute;
+}
+
+.tsj-slider {
+  position: absolute;
+  inset: 0;
+  background: var(--tsj-border-strong);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 999px;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.tsj-slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 2px;
+  top: 2px;
+  border-radius: 50%;
+  background: var(--tsj-surface);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+  transition: transform 0.18s ease;
+}
+
+.tsj-switch input:checked + .tsj-slider {
+  background: var(--tsj-accent);
+  border-color: var(--tsj-accent);
+}
+
+.tsj-switch input:checked + .tsj-slider::before {
+  transform: translateX(20px);
+}
+
+.tsj-switch input:focus-visible + .tsj-slider {
+  outline: 2px solid var(--tsj-gold);
+  outline-offset: 2px;
+}
+
+/* 7.2 Base (Parashara Classic & Light) Editable Inputs & Interactive Surfaces */
+html[data-theme="parashara"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html[data-theme="parashara"] select,
+html[data-theme="parashara"] textarea,
+html[data-theme="parashara"] [contenteditable="true"],
+html[data-theme="light"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+html[data-theme="light"] select,
+html[data-theme="light"] textarea,
+html[data-theme="light"] [contenteditable="true"],
+body.parashara-theme input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+body.parashara-theme select,
+body.parashara-theme textarea,
+body.light-theme input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+body.light-theme select,
+body.light-theme textarea {
+  background-color: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+}
+
+html[data-theme="parashara"] input::placeholder,
+html[data-theme="parashara"] textarea::placeholder,
+html[data-theme="light"] input::placeholder,
+html[data-theme="light"] textarea::placeholder {
+  color: var(--tsj-ink-muted);
+  opacity: 0.92;
+}
+
+html[data-theme="parashara"] input:focus,
+html[data-theme="parashara"] select:focus,
+html[data-theme="parashara"] textarea:focus,
+html[data-theme="light"] input:focus,
+html[data-theme="light"] select:focus,
+html[data-theme="light"] textarea:focus {
+  border-color: var(--tsj-accent);
+  box-shadow: 0 0 0 2px rgba(122, 30, 30, 0.16);
+  outline: none;
+}
+
+/* Modal Overlay (Shared Theme-Aware Foundation) */
+.tsj-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: rgba(20, 16, 12, 0.58);
+  backdrop-filter: blur(3px);
+}
+
+.tsj-modal-overlay > *,
+.tsj-modal-overlay .modal-card,
+.tsj-modal-overlay .tsj-modal-dialog {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 12px;
+  box-shadow: var(--tsj-shadow);
+}
+
+.tsj-modal-overlay h1,
+.tsj-modal-overlay h2,
+.tsj-modal-overlay h3,
+.tsj-modal-overlay label,
+.tsj-modal-overlay strong {
+  color: var(--tsj-ink);
+}
+
+.tsj-modal-overlay p,
+.tsj-modal-overlay .muted {
+  color: var(--tsj-ink-muted);
+}
+
+/* Birth Time Rectification Bar (.tsj-rectify-bar) */
+.tsj-rectify-bar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: var(--tsj-surface-alt);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+}
+
+.tsj-rectify-bar label,
+.tsj-rectify-bar span,
+.tsj-rectify-bar strong {
+  color: var(--tsj-ink);
+}
+
+.tsj-rectify-bar button {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 6px;
+  padding: 5px 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tsj-rectify-bar button:hover {
+  background: var(--tsj-surface-hover);
+  border-color: var(--tsj-accent);
+  color: var(--tsj-accent);
+}
+
+.tsj-rectify-bar button.primary,
+.tsj-rectify-bar button.active {
+  background: var(--tsj-accent);
+  color: #FFFFFF;
+  border-color: var(--tsj-accent);
+}
+
+.tsj-rectify-bar input,
+.tsj-rectify-bar select {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 6px;
+  padding: 5px 8px;
+}
+
+/* Faladesh Editable Prediction Box (.tsj-faladesh-edit-box) */
+.tsj-faladesh-edit-box {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1.5px solid var(--tsj-border-strong);
+  border-radius: 10px;
+  padding: 12px 14px;
+  line-height: 1.65;
+  box-shadow: var(--tsj-shadow-soft);
+}
+
+.tsj-faladesh-edit-box textarea,
+.tsj-faladesh-edit-box input,
+.tsj-faladesh-edit-box [contenteditable="true"] {
+  width: 100%;
+  background: var(--tsj-bg);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.tsj-faladesh-edit-box textarea:focus,
+.tsj-faladesh-edit-box input:focus,
+.tsj-faladesh-edit-box [contenteditable="true"]:focus {
+  border-color: var(--tsj-accent);
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(122, 30, 30, 0.16);
+}
+
+.tsj-faladesh-edit-box label,
+.tsj-faladesh-edit-box strong,
+.tsj-faladesh-edit-box h3,
+.tsj-faladesh-edit-box h4 {
+  color: var(--tsj-ink);
+}
+
+.tsj-faladesh-edit-box .muted,
+.tsj-faladesh-edit-box small {
+  color: var(--tsj-ink-muted);
+}
+
+/* Report Preview Modal (.tsj-report-preview-modal) */
+.tsj-report-preview-modal {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+  border: 1px solid var(--tsj-border-strong);
+  border-radius: 14px;
+  box-shadow: var(--tsj-shadow);
+  overflow: hidden;
+}
+
+.tsj-report-preview-modal header,
+.tsj-report-preview-modal .modal-head,
+.tsj-report-preview-modal .tsj-report-preview-header {
+  background: var(--tsj-surface-alt);
+  color: var(--tsj-ink);
+  border-bottom: 1px solid var(--tsj-border);
+  padding: 12px 16px;
+}
+
+.tsj-report-preview-modal .tsj-report-preview-body,
+.tsj-report-preview-modal .report-sheet,
+.tsj-report-preview-modal .report-page {
+  background: var(--tsj-surface);
+  color: var(--tsj-ink);
+}
+
+.tsj-report-preview-modal h1,
+.tsj-report-preview-modal h2,
+.tsj-report-preview-modal h3,
+.tsj-report-preview-modal th,
+.tsj-report-preview-modal td,
+.tsj-report-preview-modal p,
+.tsj-report-preview-modal li {
+  color: var(--tsj-ink);
+}
+
+.tsj-report-preview-modal .muted {
+  color: var(--tsj-ink-muted);
+}
+
+/* 7.3 Dark Theme Explicit High-Contrast Overrides for New Interactive Surfaces */
+body.dark-theme .tsj-settings-back-btn,
+html[data-theme="dark"] .tsj-settings-back-btn {
+  background: #282420 !important;
+  color: #E5B85C !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-settings-back-btn:hover,
+html[data-theme="dark"] .tsj-settings-back-btn:hover {
+  background: #332D27 !important;
+  border-color: #E5B85C !important;
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .tsj-switch .tsj-slider,
+html[data-theme="dark"] .tsj-switch .tsj-slider {
+  background: #3D352E !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-switch input:checked + .tsj-slider,
+html[data-theme="dark"] .tsj-switch input:checked + .tsj-slider {
+  background: #E5B85C !important;
+  border-color: #E5B85C !important;
+}
+
+body.dark-theme .tsj-switch .tsj-slider::before,
+html[data-theme="dark"] .tsj-switch .tsj-slider::before {
+  background: #141210 !important;
+}
+
+body.dark-theme .tsj-modal-overlay,
+html[data-theme="dark"] .tsj-modal-overlay {
+  background: rgba(0, 0, 0, 0.76) !important;
+}
+
+body.dark-theme .tsj-modal-overlay > *,
+html[data-theme="dark"] .tsj-modal-overlay > *,
+body.dark-theme .tsj-report-preview-modal,
+html[data-theme="dark"] .tsj-report-preview-modal,
+body.dark-theme .tsj-faladesh-edit-box,
+html[data-theme="dark"] .tsj-faladesh-edit-box {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-rectify-bar,
+html[data-theme="dark"] .tsj-rectify-bar,
+body.dark-theme .tsj-report-preview-modal header,
+html[data-theme="dark"] .tsj-report-preview-modal header,
+body.dark-theme .tsj-report-preview-modal .modal-head,
+html[data-theme="dark"] .tsj-report-preview-modal .modal-head,
+body.dark-theme .tsj-report-preview-modal .tsj-report-preview-header,
+html[data-theme="dark"] .tsj-report-preview-modal .tsj-report-preview-header {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-rectify-bar button,
+html[data-theme="dark"] .tsj-rectify-bar button {
+  background: #1E1B18 !important;
+  color: #F3ECE2 !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-rectify-bar button:hover,
+html[data-theme="dark"] .tsj-rectify-bar button:hover {
+  background: #332D27 !important;
+  color: #E5B85C !important;
+  border-color: #E5B85C !important;
+}
+
+body.dark-theme .tsj-rectify-bar button.primary,
+html[data-theme="dark"] .tsj-rectify-bar button.primary,
+body.dark-theme .tsj-rectify-bar button.active,
+html[data-theme="dark"] .tsj-rectify-bar button.active {
+  background: #E5B85C !important;
+  color: #141210 !important;
+  border-color: #E5B85C !important;
+}
+
+body.dark-theme .tsj-faladesh-edit-box textarea,
+html[data-theme="dark"] .tsj-faladesh-edit-box textarea,
+body.dark-theme .tsj-faladesh-edit-box input,
+html[data-theme="dark"] .tsj-faladesh-edit-box input,
+body.dark-theme .tsj-faladesh-edit-box [contenteditable="true"],
+html[data-theme="dark"] .tsj-faladesh-edit-box [contenteditable="true"],
+body.dark-theme .tsj-rectify-bar input,
+html[data-theme="dark"] .tsj-rectify-bar input,
+body.dark-theme .tsj-rectify-bar select,
+html[data-theme="dark"] .tsj-rectify-bar select,
+body.dark-theme [contenteditable="true"],
+html[data-theme="dark"] [contenteditable="true"] {
+  background: #141210 !important;
+  color: #F3ECE2 !important;
+  border-color: #54493F !important;
+}
+
+body.dark-theme .tsj-report-preview-modal .tsj-report-preview-body,
+html[data-theme="dark"] .tsj-report-preview-modal .tsj-report-preview-body,
+body.dark-theme .tsj-report-preview-modal h1,
+html[data-theme="dark"] .tsj-report-preview-modal h1,
+body.dark-theme .tsj-report-preview-modal h2,
+html[data-theme="dark"] .tsj-report-preview-modal h2,
+body.dark-theme .tsj-report-preview-modal h3,
+html[data-theme="dark"] .tsj-report-preview-modal h3,
+body.dark-theme .tsj-report-preview-modal p,
+html[data-theme="dark"] .tsj-report-preview-modal p,
+body.dark-theme .tsj-report-preview-modal td,
+html[data-theme="dark"] .tsj-report-preview-modal td,
+body.dark-theme .tsj-report-preview-modal li,
+html[data-theme="dark"] .tsj-report-preview-modal li,
+body.dark-theme .tsj-modal-overlay h1,
+html[data-theme="dark"] .tsj-modal-overlay h1,
+body.dark-theme .tsj-modal-overlay h2,
+html[data-theme="dark"] .tsj-modal-overlay h2,
+body.dark-theme .tsj-modal-overlay h3,
+html[data-theme="dark"] .tsj-modal-overlay h3,
+body.dark-theme .tsj-modal-overlay label,
+html[data-theme="dark"] .tsj-modal-overlay label,
+body.dark-theme .tsj-faladesh-edit-box label,
+html[data-theme="dark"] .tsj-faladesh-edit-box label,
+body.dark-theme .tsj-faladesh-edit-box strong,
+html[data-theme="dark"] .tsj-faladesh-edit-box strong {
+  color: #F3ECE2 !important;
+}
+
+body.dark-theme .tsj-report-preview-modal th,
+html[data-theme="dark"] .tsj-report-preview-modal th {
+  color: #E5B85C !important;
+}
+
+/* 7.4 System Dark Mode Parity for New Interactive Surfaces */
+@media (prefers-color-scheme: dark) {
+  html[data-theme="system"] .tsj-modal-overlay {
+    background: rgba(0, 0, 0, 0.76) !important;
+  }
+
+  html[data-theme="system"] .tsj-modal-overlay > *,
+  html[data-theme="system"] .tsj-report-preview-modal,
+  html[data-theme="system"] .tsj-faladesh-edit-box {
+    background: #1E1B18 !important;
+    color: #F3ECE2 !important;
+    border-color: #54493F !important;
+  }
+
+  html[data-theme="system"] .tsj-rectify-bar,
+  html[data-theme="system"] .tsj-report-preview-modal header,
+  html[data-theme="system"] .tsj-report-preview-modal .tsj-report-preview-header {
+    background: #282420 !important;
+    color: #F3ECE2 !important;
+    border-color: #54493F !important;
+  }
+
+  html[data-theme="system"] .tsj-faladesh-edit-box textarea,
+  html[data-theme="system"] .tsj-faladesh-edit-box input,
+  html[data-theme="system"] .tsj-faladesh-edit-box [contenteditable="true"],
+  html[data-theme="system"] [contenteditable="true"] {
+    background: #141210 !important;
+    color: #F3ECE2 !important;
+    border-color: #54493F !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 8. P7-01: Collapsed Sidebar Toggle Visibility & Section Label Cleanup
+ * -------------------------------------------------------------------------- */
+body.sidebar-collapsed .brand-lockup,
+.sidebar-collapsed .brand-lockup,
+.sidebar.collapsed .brand-lockup,
+.sidebar.is-collapsed .brand-lockup {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+body.sidebar-collapsed #sidebarToggle,
+body.sidebar-collapsed .sidebar-collapse,
+.sidebar-collapsed #sidebarToggle,
+.sidebar-collapsed .sidebar-collapse,
+.sidebar.collapsed #sidebarToggle,
+.sidebar.collapsed .sidebar-collapse,
+.sidebar.is-collapsed #sidebarToggle,
+.sidebar.is-collapsed .sidebar-collapse {
+  display: inline-flex !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  margin-left: 0 !important;
+  align-items: center;
+  justify-content: center;
+}
+
+body.sidebar-collapsed .nav-section,
+.sidebar-collapsed .nav-section,
+.sidebar.collapsed .nav-section,
+.sidebar.is-collapsed .nav-section {
+  display: none !important;
+}
+
+/* --------------------------------------------------------------------------
+ * 9. P7-03: Quick Subnav Bar (.vf3-subnav-bar) Dark-Mode Overrides
+ * -------------------------------------------------------------------------- */
+[data-theme="dark"] .vf3-subnav-bar,
+html[data-theme="dark"] .vf3-subnav-bar,
+body.dark-theme .vf3-subnav-bar {
+  background: #1E1B18 !important;
+  border-color: #3D352E !important;
+  color: #F3ECE2 !important;
+}
+
+[data-theme="dark"] .vf3-subnav-bar > span,
+html[data-theme="dark"] .vf3-subnav-bar > span,
+body.dark-theme .vf3-subnav-bar > span {
+  color: #E5B85C !important;
+}
+
+[data-theme="dark"] .vf3-subnav-bar button,
+html[data-theme="dark"] .vf3-subnav-bar button,
+body.dark-theme .vf3-subnav-bar button {
+  background: #282420 !important;
+  color: #F3ECE2 !important;
+  border-color: #3D352E !important;
+}
+
+[data-theme="dark"] .vf3-subnav-bar button:hover,
+[data-theme="dark"] .vf3-subnav-bar button:focus-visible,
+html[data-theme="dark"] .vf3-subnav-bar button:hover,
+html[data-theme="dark"] .vf3-subnav-bar button:focus-visible,
+body.dark-theme .vf3-subnav-bar button:hover,
+body.dark-theme .vf3-subnav-bar button:focus-visible {
+  background: #332D27 !important;
+  color: #E5B85C !important;
+  border-color: #E5B85C !important;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="system"] .vf3-subnav-bar {
+    background: #1E1B18 !important;
+    border-color: #3D352E !important;
+    color: #F3ECE2 !important;
+  }
+
+  html[data-theme="system"] .vf3-subnav-bar > span {
+    color: #E5B85C !important;
+  }
+
+  html[data-theme="system"] .vf3-subnav-bar button {
+    background: #282420 !important;
+    color: #F3ECE2 !important;
+    border-color: #3D352E !important;
+  }
+
+  html[data-theme="system"] .vf3-subnav-bar button:hover,
+  html[data-theme="system"] .vf3-subnav-bar button:focus-visible {
+    background: #332D27 !important;
+    color: #E5B85C !important;
+    border-color: #E5B85C !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+ * 10. Reading Comfort (Font Scale) & High-Contrast Mode
+ *     Supports Parashara Classic, Light, Dark, and System Themes
+ * -------------------------------------------------------------------------- */
+html[data-font-scale="90"] {
+  --tsj-font-scale: 0.90;
+  font-size: 90%;
+}
+
+html[data-font-scale="100"] {
+  --tsj-font-scale: 1.00;
+  font-size: 100%;
+}
+
+html[data-font-scale="110"] {
+  --tsj-font-scale: 1.10;
+  font-size: 110%;
+}
+
+html[data-font-scale="120"] {
+  --tsj-font-scale: 1.20;
+  font-size: 120%;
+}
+
+html[data-font-scale] body {
+  font-size: calc(14px * var(--tsj-font-scale, 1));
+}
+
+html[data-font-scale="90"] .page-scroll,
+html[data-font-scale="90"] .pl9-workspace-host {
+  zoom: 0.90;
+}
+
+html[data-font-scale="100"] .page-scroll,
+html[data-font-scale="100"] .pl9-workspace-host {
+  zoom: 1;
+}
+
+html[data-font-scale="110"] .page-scroll,
+html[data-font-scale="110"] .pl9-workspace-host {
+  zoom: 1.10;
+}
+
+html[data-font-scale="120"] .page-scroll,
+html[data-font-scale="120"] .pl9-workspace-host {
+  zoom: 1.20;
+}
+
+/* 10.1 High-Contrast Base & Parashara Classic */
+html[data-high-contrast="true"],
+html[data-theme="parashara"][data-high-contrast="true"],
+html[data-effective-theme="parashara"][data-high-contrast="true"] {
+  --tsj-bg: #FFFDF7;
+  --tsj-surface: #FFFFFF;
+  --tsj-surface-alt: #F6EFE0;
+  --tsj-surface-hover: #EDE1C7;
+  --tsj-ink: #120C08;
+  --tsj-ink-muted: #2E2219;
+  --tsj-accent: #680E0E;
+  --tsj-accent-strong: #4B0808;
+  --tsj-gold: #8F5A00;
+  --tsj-border: #8B7355;
+  --tsj-border-strong: #5E4A32;
+  --tsj-chart-bg: #FFFFFF;
+  --tsj-chart-stroke: #4A2E0E;
+  --tsj-chart-text: #120C08;
+  --bg-parchment: var(--tsj-bg);
+  --bg-card: var(--tsj-surface);
+  --bg-subtle: var(--tsj-surface-alt);
+  --ink-primary: var(--tsj-ink);
+  --ink-muted: var(--tsj-ink-muted);
+  --border-sandal: var(--tsj-border);
+  --text: var(--tsj-ink);
+  --muted: var(--tsj-ink-muted);
+  --border: var(--tsj-border);
+  --line: var(--tsj-border);
+}
+
+/* 10.2 High-Contrast Light Theme */
+html[data-theme="light"][data-high-contrast="true"],
+html[data-effective-theme="light"][data-high-contrast="true"],
+body.light-theme.high-contrast-mode {
+  --tsj-bg: #FFFFFF;
+  --tsj-surface: #FFFFFF;
+  --tsj-surface-alt: #F0F2F5;
+  --tsj-surface-hover: #E2E6EC;
+  --tsj-ink: #000000;
+  --tsj-ink-muted: #1F2937;
+  --tsj-accent: #6E0D14;
+  --tsj-accent-strong: #4A070C;
+  --tsj-gold: #7A4B00;
+  --tsj-border: #4B5563;
+  --tsj-border-strong: #111827;
+  --tsj-chart-bg: #FFFFFF;
+  --tsj-chart-stroke: #111827;
+  --tsj-chart-text: #000000;
+  --bg-parchment: var(--tsj-bg);
+  --bg-card: var(--tsj-surface);
+  --bg-subtle: var(--tsj-surface-alt);
+  --ink-primary: var(--tsj-ink);
+  --ink-muted: var(--tsj-ink-muted);
+  --border-sandal: var(--tsj-border);
+  --text: var(--tsj-ink);
+  --muted: var(--tsj-ink-muted);
+  --border: var(--tsj-border);
+  --line: var(--tsj-border);
+}
+
+/* 10.3 High-Contrast Dark Theme */
+html[data-theme="dark"][data-high-contrast="true"],
+html[data-effective-theme="dark"][data-high-contrast="true"],
+body.dark-theme.high-contrast-mode {
+  --tsj-bg: #080706;
+  --tsj-surface: #12100E;
+  --tsj-surface-alt: #1D1916;
+  --tsj-surface-hover: #2A241E;
+  --tsj-ink: #FFFFFF;
+  --tsj-ink-muted: #E5DCD0;
+  --tsj-accent: #FF8A8A;
+  --tsj-accent-strong: #FF6B6B;
+  --tsj-gold: #FFD26A;
+  --tsj-border: #8C7A68;
+  --tsj-border-strong: #FFD26A;
+  --tsj-chart-bg: #0D0B0A;
+  --tsj-chart-stroke: #FFD26A;
+  --tsj-chart-text: #FFFFFF;
+  --bg-parchment: var(--tsj-bg);
+  --bg-card: var(--tsj-surface);
+  --bg-subtle: var(--tsj-surface-alt);
+  --ink-primary: var(--tsj-ink);
+  --ink-muted: var(--tsj-ink-muted);
+  --border-sandal: var(--tsj-border);
+  --text: var(--tsj-ink);
+  --muted: var(--tsj-ink-muted);
+  --border: var(--tsj-border);
+  --line: var(--tsj-border);
+}
+
+/* 10.4 High-Contrast Structural Clarity (Borders, Inputs, Buttons, Tables, Focus) */
+[data-high-contrast="true"] .card,
+[data-high-contrast="true"] .surface-card,
+[data-high-contrast="true"] .tsj-settings-card,
+[data-high-contrast="true"] .tsj-theme-card,
+[data-high-contrast="true"] .pl-panel,
+[data-high-contrast="true"] .fv3-card,
+[data-high-contrast="true"] table,
+[data-high-contrast="true"] th,
+[data-high-contrast="true"] td {
+  border-color: var(--tsj-border-strong) !important;
+}
+
+[data-high-contrast="true"] .card,
+[data-high-contrast="true"] .surface-card,
+[data-high-contrast="true"] .tsj-settings-card,
+[data-high-contrast="true"] .tsj-theme-card {
+  border-width: 1.5px !important;
+}
+
+[data-high-contrast="true"] input,
+[data-high-contrast="true"] select,
+[data-high-contrast="true"] textarea,
+[data-high-contrast="true"] .button {
+  border-width: 1.5px !important;
+  border-color: var(--tsj-border-strong) !important;
+  font-weight: 500;
+}
+
+[data-high-contrast="true"] .muted,
+[data-high-contrast="true"] .tsj-setting-label span,
+[data-high-contrast="true"] .form-hint {
+  color: var(--tsj-ink-muted) !important;
+  opacity: 1 !important;
+}
+
+[data-high-contrast="true"] :focus-visible {
+  outline: 2.5px solid var(--tsj-gold) !important;
+  outline-offset: 2px !important;
+}
+
+[data-high-contrast="true"] svg text {
+  font-weight: 700;
+}
+
+html[data-theme="dark"][data-high-contrast="true"] body,
+html[data-effective-theme="dark"][data-high-contrast="true"] body {
+  background: #080706 !important;
+  color: #FFFFFF !important;
+}
+
+html[data-theme="dark"][data-high-contrast="true"] .tsj-settings-card,
+html[data-effective-theme="dark"][data-high-contrast="true"] .tsj-settings-card,
+html[data-theme="dark"][data-high-contrast="true"] .surface-card,
+html[data-effective-theme="dark"][data-high-contrast="true"] .surface-card {
+  background: #12100E !important;
+  color: #FFFFFF !important;
+  border-color: #8C7A68 !important;
+}
+
+html[data-theme="dark"][data-high-contrast="true"] svg text,
+html[data-effective-theme="dark"][data-high-contrast="true"] svg text {
+  fill: #FFFFFF !important;
+}
+
+html[data-theme="dark"][data-high-contrast="true"] svg line,
+html[data-effective-theme="dark"][data-high-contrast="true"] svg line,
+html[data-theme="dark"][data-high-contrast="true"] svg rect[stroke],
+html[data-effective-theme="dark"][data-high-contrast="true"] svg rect[stroke],
+html[data-theme="dark"][data-high-contrast="true"] svg polygon[stroke],
+html[data-effective-theme="dark"][data-high-contrast="true"] svg polygon[stroke] {
+  stroke: #FFD26A !important;
+}

@@ -1,0 +1,20 @@
+{
+  "appId": "in.tekrisarkar.jyotish",
+  "appName": "Tekri Sarkar Jyotish",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "plugins": {
+    "CapacitorHttp": {
+      "enabled": true
+    }
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#FBF7F0",
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  }
+}

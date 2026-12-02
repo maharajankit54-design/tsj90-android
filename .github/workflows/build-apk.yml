@@ -1,0 +1,92 @@
+name: Build TSJ 9.0 Android APK
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-android-apk:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup Java JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Install dependencies & sync Capacitor Android
+        run: |
+          npm install --no-audit --no-fund || npm install --no-audit --no-fund
+          if [ ! -d "android" ]; then
+            npx cap add android
+          fi
+          npx cap sync android
+          python3 - << 'PYEOF'
+          import os
+          manifest = 'android/app/src/main/AndroidManifest.xml'
+          if os.path.exists(manifest):
+            txt = open(manifest, 'r', encoding='utf-8').read()
+            perms = [
+              ('android.permission.INTERNET', '<uses-permission android:name="android.permission.INTERNET" />'),
+              ('android.permission.READ_EXTERNAL_STORAGE', '<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" android:maxSdkVersion="32" />'),
+              ('android.permission.WRITE_EXTERNAL_STORAGE', '<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="29" />'),
+            ]
+            for key, tag in perms:
+              if key not in txt:
+                txt = txt.replace('<application', tag + '\n    <application', 1)
+            if 'requestLegacyExternalStorage' not in txt:
+              txt = txt.replace('<application', '<application android:requestLegacyExternalStorage="true"', 1)
+            open(manifest, 'w', encoding='utf-8').write(txt)
+            print('Patched AndroidManifest.xml cleanly')
+          PYEOF
+
+      - name: Apply Tekri Sarkar Logo as Android Launcher Icon
+        run: |
+          python3 -m pip install --break-system-packages -q pillow || python3 -m pip install -q pillow || true
+          python3 - << 'PYEOF'
+          import os
+          try:
+            from PIL import Image
+          except Exception:
+            print('Pillow unavailable, skipping launcher icon resize')
+            raise SystemExit(0)
+          src = 'resources/icon.png'
+          if os.path.exists(src):
+            im = Image.open(src).convert('RGBA')
+            sizes = {
+              'mipmap-mdpi': 48,
+              'mipmap-hdpi': 72,
+              'mipmap-xhdpi': 96,
+              'mipmap-xxhdpi': 144,
+              'mipmap-xxxhdpi': 192,
+            }
+            for folder, sz in sizes.items():
+              d = os.path.join('android/app/src/main/res', folder)
+              if os.path.isdir(d):
+                resized = im.resize((sz, sz), Image.Resampling.LANCZOS)
+                resized.save(os.path.join(d, 'ic_launcher.png'), 'PNG')
+                resized.save(os.path.join(d, 'ic_launcher_round.png'), 'PNG')
+                resized.save(os.path.join(d, 'ic_launcher_foreground.png'), 'PNG')
+          PYEOF
+
+      - name: Build Debug APK
+        run: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
+
+      - name: Upload TSJ 9.0 APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: TSJ90-Android-Debug-APK
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30

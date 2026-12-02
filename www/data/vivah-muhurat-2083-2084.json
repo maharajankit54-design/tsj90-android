@@ -1,0 +1,6862 @@
+{
+  "dataset_title": "विवाह मुहूर्त एवं त्रिबल गोचर डेटाबेस — विक्रम संवत् 2083 (2026-27) एवं आगामी संवत् 2084 (2027)",
+  "source_panchang": "निर्णय सागर पंचांग कार्यालय, नीमच (म.प्र.) — पृष्ठ 18 से 22",
+  "vikram_samvat_range": "2083-2084",
+  "gregorian_range": "2026-04-20 to 2027-07-12",
+  "total_muhurats": 104,
+  "category_counts": {
+    "sarvadeshiya_2083": 45,
+    "katyayanokta_4_nakshatra_2083": 12,
+    "vishesh_sampradaya_sambhagiya_2083": 20,
+    "sanketik_sarvadeshiya_2084": 27
+  },
+  "total_amany_doshyukt_dates_2083": 76,
+  "app_usage_note": "प्रत्येक मुहूर्त में date_iso, नक्षत्र, रेखा, और चंद्र/सूर्य/गुरु गोचर (rashi_num 1-12 सहित) संरचित है ताकि ऐप वर-वधू की जन्मराशि से चंद्रबल, सूर्यबल और गुरुबल तुरंत गणना कर सके।",
+  "rashi_lookup": [
+    {
+      "num": 1,
+      "hi": "मेष",
+      "en": "Aries"
+    },
+    {
+      "num": 2,
+      "hi": "वृषभ",
+      "en": "Taurus"
+    },
+    {
+      "num": 3,
+      "hi": "मिथुन",
+      "en": "Gemini"
+    },
+    {
+      "num": 4,
+      "hi": "कर्क",
+      "en": "Cancer"
+    },
+    {
+      "num": 5,
+      "hi": "सिंह",
+      "en": "Leo"
+    },
+    {
+      "num": 6,
+      "hi": "कन्या",
+      "en": "Virgo"
+    },
+    {
+      "num": 7,
+      "hi": "तुला",
+      "en": "Libra"
+    },
+    {
+      "num": 8,
+      "hi": "वृश्चिक",
+      "en": "Scorpio"
+    },
+    {
+      "num": 9,
+      "hi": "धनु",
+      "en": "Sagittarius"
+    },
+    {
+      "num": 10,
+      "hi": "मकर",
+      "en": "Capricorn"
+    },
+    {
+      "num": 11,
+      "hi": "कुम्भ",
+      "en": "Aquarius"
+    },
+    {
+      "num": 12,
+      "hi": "मीन",
+      "en": "Pisces"
+    }
+  ],
+  "varjit_kalansh_2083": [
+    {
+      "id": "VK_01",
+      "name_hi": "मीन संक्रांति मल मास",
+      "start_iso": "2026-03-14",
+      "end_iso": "2026-04-14",
+      "detail_hi": "सं. 2082 चैत्र कृष्ण पक्ष 10 शनिवार से सं. 2083 वैशाख कृष्ण पक्ष 12 मंगलवार पर्यंत।"
+    },
+    {
+      "id": "VK_02",
+      "name_hi": "अधिक मास (पुरुषोत्तम मास)",
+      "start_iso": "2026-05-17",
+      "end_iso": "2026-06-15",
+      "detail_hi": "सं. 2083 प्रथम ज्येष्ठ शुक्ल पक्ष 1 रविवार से द्वितीय ज्येष्ठ कृष्ण पक्ष 30 सोमवार पर्यंत।"
+    },
+    {
+      "id": "VK_03",
+      "name_hi": "गुरु अस्त-उदय",
+      "start_iso": "2026-07-16",
+      "end_iso": "2026-08-08",
+      "detail_hi": "आषाढ शुक्ल पक्ष 2 गुरुवार (16.07.2026) से श्रावण कृष्ण पक्ष 10 शनिवार (08.08.2026) को गुरु तारा उदित।"
+    },
+    {
+      "id": "VK_04",
+      "name_hi": "श्री हरि देवशयन कालांश",
+      "start_iso": "2026-07-25",
+      "end_iso": "2026-11-20",
+      "detail_hi": "आषाढ शुक्ल पक्ष 11 शनिवार से कार्तिक शुक्ल पक्ष 10 शुक्रवार पर्यंत देवशयन।"
+    },
+    {
+      "id": "VK_05",
+      "name_hi": "महालया श्राद्ध पक्ष",
+      "start_iso": "2026-09-26",
+      "end_iso": "2026-10-10",
+      "detail_hi": "भाद्रपद शुक्ल पक्ष 15 शनिवार से आश्विन कृष्ण पक्ष 30 शनिवार पर्यंत पितृ पक्ष।"
+    },
+    {
+      "id": "VK_06",
+      "name_hi": "शुक्र अस्त-उदय",
+      "start_iso": "2026-10-14",
+      "end_iso": "2026-10-31",
+      "detail_hi": "आश्विन शुक्ल पक्ष 4 बुधवार (14.10.2026) से अस्त, कार्तिक कृष्ण पक्ष 6 शनिवार (31.10.2026) को शुक्रतारा उदित।"
+    },
+    {
+      "id": "VK_07",
+      "name_hi": "धनु संक्रांति मल मास",
+      "start_iso": "2026-12-16",
+      "end_iso": "2027-01-14",
+      "detail_hi": "मार्गशीर्ष शुक्ल पक्ष 7 बुधवार से पौष शुक्ल पक्ष 6 गुरुवार पर्यंत कुमुहूर्त सूचक मलमास।"
+    },
+    {
+      "id": "VK_08",
+      "name_hi": "होलाष्टक",
+      "start_iso": "2027-03-16",
+      "end_iso": "2027-03-21",
+      "detail_hi": "फाल्गुन शुक्ल पक्ष 8 मंगलवार से फाल्गुन शुक्ल पक्ष 14 रविवार पर्यंत विवाह आदि शुभ मांगलिक कार्य वर्जित।"
+    },
+    {
+      "id": "VK_09",
+      "name_hi": "आगामी मीन संक्रांति मल मास",
+      "start_iso": "2027-03-15",
+      "end_iso": "2027-04-14",
+      "detail_hi": "फाल्गुन शुक्ल पक्ष 7 सोमवार से संवत् 2084 चैत्र शुक्ल पक्ष 8 बुधवार पर्यंत।"
+    }
+  ],
+  "special_rules": {
+    "godhuli_lagna_rule_hi": "गोरज गोधूलिक वेला के विवाह लग्न सर्वदा सूर्यास्त समय से 12 मिनट पूर्व तथा 12 मिनट उपरांत तक मान्य हैं (गुरुवार को सूर्यास्त पर व शनिवार को सूर्यसाक्षी मध्य पाणिग्रहण शुभ)। विवाह विषयक अन्य पूजा कर्म 1 घंटे पूर्व पूर्ण कर लेने चाहिए।",
+    "singhastha_guru_niyam_hi": "संवत् 2083 में 31.10.2026 से 24.01.2027 तक सिंह राशि गत गुरु अतिचार है। गोदावरी से दक्षिण तथा गंगा से उत्तर क्षेत्रों में केवल सिंह गुरु-सिंह नवांश त्यागकर विवाह मान्य; गुजरात, उड़ीसा, बंगाल आदि में संपूर्ण सिंहस्थ गुरु वर्ज्य; राजस्थान-मध्यप्रदेश आदि में अंश/देशभेद परिहार व अत्यावश्यकता में गुरु जप-हवन-दान व गणेश-नवग्रह शांति से परिहार वचन मान्य।",
+    "sanketik_2084_note_hi": "संवत् 2084 के मुहूर्तों में 19.04.2027 से 09.05.2027 तक सूर्य मेष में, 18.05.2027 से 12.06.2027 तक सूर्य वृषभ में, 18.06.2027 से 12.07.2027 तक सूर्य मिथुन में तथा 19.04.2027 से 19.06.2027 तक गुरु कर्क में और 27.06.2027 से 12.07.2027 तक गुरु सिंह राशि में हैं। 6 रेखा वाले मुहूर्त संवत् 2084 के पंचांग में अलग से आएँगे।"
+  },
+  "muhurats": [
+    {
+      "id": "VM_2083_001",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-20",
+      "date_display": "20.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 20,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 3",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 7।35 से 9।31 च. 1 परिहार: लग्न 3 मिथुन दिवा 9।31 से 11।45 मं. 10 पू. लग्न 4 कर्क दिवा 11।45 से 12।44 दिवा 12।44 या. तिथि क्षये चांवल अनुदानतः परिहारे।",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_002",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-20",
+      "date_display": "20.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 20,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 3",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽचौ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क दिवा 12।44 से 14।03 दिवा 12।44 उ. तिथि क्षये चांवल अनुदानतः परिहारे।",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_003",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-21",
+      "date_display": "21.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 21,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 5",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽरा||||ऽचौ।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 7।31 से 9।27 च. 1 परिहार: लग्न 3 मिथुन दिवा 9।27 से 11।41 मं. 10 पू. लग्न 4 कर्क दिवा 11।41 से 12।32 दिवा 12।32 या.",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_004",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-21",
+      "date_display": "21.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 21,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 5",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽरा||||ऽचौऽऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृ/मि.",
+          "rashi_hi": [
+            "वृषभ",
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Taurus",
+            "Gemini"
+          ],
+          "rashi_num": [
+            2,
+            3
+          ],
+          "is_transition": true
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क दिवा 12।32 से 1।18 दिन 12।32 उ. 1।18 या.",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_005",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-21",
+      "date_display": "21.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 21,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 5",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽरा||||||ऽऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क दिवा 1।18 से 1।58 दिवा 1।18 उ.",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_006",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-26",
+      "date_display": "26.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 26,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 10",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|ऽऽके।।ऽअ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 7।10 से 9।07 लग्न 3 मिथुन दिवा 9।07 से 11।20 मं. 10 पू. लग्न 4 कर्क दिवा 11।20 से 1।38 केतु युति परिहारः गणितेन क्रान्तिसाम्याऽभावः",
+      "source_page": 18
+    },
+    {
+      "id": "VM_2083_007",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-05-05",
+      "date_display": "05.05.2026",
+      "year": 2026,
+      "month": 5,
+      "day": 5,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "प्र. ज्येष्ठ कृष्ण 4",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||ऽगु|||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर रात्रि 12।10 से 1।54 गुरु पाद वेधाऽभावः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_008",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-05-06",
+      "date_display": "06.05.2026",
+      "year": 2026,
+      "month": 5,
+      "day": 6,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "प्र. ज्येष्ठ कृष्ण 4",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||ऽगु|||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन दिवा 8।26 से 10।40 चं. 7. पू. गुरु पाद वेधाऽभावः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_009",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-05-07",
+      "date_display": "07.05.2026",
+      "year": 2026,
+      "month": 5,
+      "day": 7,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "प्र. ज्येष्ठ कृष्ण 5",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽचंऽ||ऽ|||ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर रात्रि 12।02 से 1।26. रात्रि 1।26 या. दग्धा परिहारः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_010",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-05-08",
+      "date_display": "08.05.2026",
+      "year": 2026,
+      "month": 5,
+      "day": 8,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "प्र. ज्येष्ठ कृष्ण 6",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽचंऽ||ऽ|||ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 6।22 से 8।19 लग्न 4 कर्क दिवा 10।32 से 12।22 चं. 7 पू. दिवा 12।22 या.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_011",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-19",
+      "date_display": "19.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 19,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 5",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|ऽऽके।।ऽरा||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ रात्रि 3।35 से 5।31 शु. 3 पू. केतु युति परिहारः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_012",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-20",
+      "date_display": "20.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 20,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 6",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|ऽऽके।।ऽरा||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क दिवा 7।45 से 9।26 दिवा 9।26 या. केतु युति परिहारः भान्तमपि",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_013",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-23",
+      "date_display": "23.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 23,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 9",
+      "nakshatra_hi": "हस्त",
+      "nakshatra_en": "Hasta",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽगु||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क प्रातः 7।33 से 9।51",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_014",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-26",
+      "date_display": "26.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 26,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 12",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽसूऽ||ऽऽ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 1।29 से 3।07 चन्द्र 8 परिहारः श. 12 पू. रात्रि 1।28 उ.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_015",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-27",
+      "date_display": "27.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 27,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 13",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽसूऽ||ऽऽ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क प्रातः 7।17 से 9।35",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_016",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-28",
+      "date_display": "28.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 28,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 14",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|||ऽबु।ऽरा।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 1।21 से 2।59 श. 12 पू. बुध पाद वेधाऽभावः गणितेन क्रान्तिसाम्याऽभावः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_017",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-07-06",
+      "date_display": "06.07.2026",
+      "year": 2026,
+      "month": 7,
+      "day": 6,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण 6",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽचं।||ऽअ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 1।42 से 2।27 श. 12 पू. रात्रि 1।42 उ.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_018",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-07-07",
+      "date_display": "07.07.2026",
+      "year": 2026,
+      "month": 7,
+      "day": 7,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण 7",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽचं।||ऽअ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क प्रातः 6।37 से 8।55",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_019",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-21",
+      "date_display": "21.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 21,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 12",
+      "nakshatra_hi": "रेवती",
+      "nakshatra_en": "Revati",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽरा||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 9 धनु दिवा 9।01 से 11।04",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_020",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-21",
+      "date_display": "21.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 21,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 12",
+      "nakshatra_hi": "रेवती",
+      "nakshatra_en": "Revati",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि, लग्न 3 मिथुन रात्रि 7।21 से 9।34 लग्न 4 कर्क रात्रि 9।34 से 11।52",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_021",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-24",
+      "date_display": "24.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 24,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 15",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "ऽरा।।।ऽऽरो।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क रात्रि 11।25 से 11।40",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_022",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-25",
+      "date_display": "25.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 25,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 1",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽरा।।|ऽ||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन रात्रि 7।05 से 8।36 भान्तमपि रात्रि 8।36 या.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_023",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-25",
+      "date_display": "25.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 25,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 1",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन रात्रि 8।36 से 9।18 भान्तमपि रात्रि 8।36 उ. लग्न 4 कर्क रात्रि 9।18 से 11।36",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_024",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-26",
+      "date_display": "26.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 26,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 2",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 9 धनु दिवा 8।41 से 10।45 चं. 7 पू.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_025",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-02",
+      "date_display": "02.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 9",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽमं।||ऽचौ।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 9 धनु दिवा 8।55 से 10।22 दिवा 8।55 उ.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_026",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-02",
+      "date_display": "02.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 2,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 9",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽमं||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन रात्रि 6।38 से 8।51 लग्न 4 कर्क रात्रि 8।51 से 11।09 तिथ्यंतमपि रात्रि 10।53 उ. दग्धा परिहारः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_027",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-03",
+      "date_display": "03.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 3,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 10",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽमं||||||ऽ|ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 9 धनु दिवा 8।14 से 9।24 दिवा 9।24 या. भान्तमपि दग्धा परिहारः",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_028",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-11",
+      "date_display": "11.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 11,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष शुक्ल 2",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 3।05 से 5।22 रा. 4 पू. रात्रि 3।04 उ.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_029",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-12",
+      "date_display": "12.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 12,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष शुक्ल 3",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽरो||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 3।01 से 3।28 रा. 4 पू. रात्रि 3।28 या.",
+      "source_page": 19
+    },
+    {
+      "id": "VM_2083_030",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-01-25",
+      "date_display": "25.01.2027",
+      "year": 2027,
+      "month": 1,
+      "day": 25,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "माघ कृष्ण 3",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽअ|ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 1।03 से 2।26 रा. 4 पू. रात्रि 1।03 उ. लग्न 8 वृश्चिक रात्रि 2।26 से 4।42 मं. 10 पू. तिथि क्षये चांवल अनुदानतः परिहारः",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_031",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-01-31",
+      "date_display": "31.01.2027",
+      "year": 2027,
+      "month": 1,
+      "day": 31,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "माघ कृष्ण 10",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽबु||||ऽरो।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 11।45 से 2।03 रा. 4 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_032",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-02",
+      "date_display": "02.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 2,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "माघ कृष्ण 11",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "||ऽशु||||ऽ|ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 11।01 से 12।39 श. 12 पू. दग्धा परिहारः तिथ्यंतमपि",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_033",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-10",
+      "date_display": "10.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 10,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "माघ शुक्ल 4",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽरो||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 10।30 से 12।07 दिवा 11।09 या. रोगपंचकः, श. 12 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_034",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-15",
+      "date_display": "15.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 15,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "माघ शुक्ल 9",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽरा||||ऽअ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 10।09 से 11।47 श. 12 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_035",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-16",
+      "date_display": "16.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 16,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "माघ शुक्ल 10",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|ऽ|||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृ/मि.",
+          "rashi_hi": [
+            "वृषभ",
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Taurus",
+            "Gemini"
+          ],
+          "rashi_num": [
+            2,
+            3
+          ],
+          "is_transition": true
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 10।05 से 11।43 श. 12 पू. लग्न गोधूलि लग्न 7 तुला रात्रि 10।42 से 12।59 रा. 4 शु. 3 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_036",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-20",
+      "date_display": "20.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 20,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "माघ शुक्ल 14",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "||ऽमं।|ऽ|ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि सायं 6।25 उ. लग्न 7 तुला रात्रि 10।25 से 12।43 शु. 3 रा. 4 पू. मं. युति परिहारः",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_037",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-21",
+      "date_display": "21.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 21,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 1",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 6,
+      "latta_dosh_rekha_raw": "||ऽमं।ऽऽरो।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 9।45 से 11।23 मं. युति परिहारः श. 12 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_038",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-27",
+      "date_display": "27.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 27,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 7",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽबु|||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ 11।40 से 12।56 दिवा 11।40 उ. लग्न गोधूलि लग्न 7 तुला रात्रि 9।58 से 12।16 रा. 4 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_039",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-02-28",
+      "date_display": "28.02.2027",
+      "year": 2027,
+      "month": 2,
+      "day": 28,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 8",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽबु||||ऽचौ।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 9।18 से 10।56 चं. 8 परिहारः श. 12 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_040",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-01",
+      "date_display": "01.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 1,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 9",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "||||||ऽऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि लग्न 7 तुला रात्रि 9।50 से 12।08 रा. 4 पू. रात्रि 11।11 या. एकार्गल बाद रेखा 9",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_041",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-01",
+      "date_display": "01.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 1,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 9",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "||||||ऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 8 वृश्चिक रात्रि 12।08 से 2।25 मं. 10 शु 3 पू",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_042",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-02",
+      "date_display": "02.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 2,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 10",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽरो।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 9।10 से 10।48 श. 12 पू. लग्न गोधूलि भान्तमपि",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_043",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-03",
+      "date_display": "03.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 3,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "फाल्गुन कृष्ण 11",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|ऽऽशु||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 8 वृश्चिक रात्रि 1।06 से 2।17 रा. 4 पू. रात्रि 1।06 या. व्यतीपातः",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_044",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-09",
+      "date_display": "09.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 9,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "फाल्गुन शुक्ल 1",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽचौ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि लग्न 8 वृश्चिक रात्रि 11।37 से 1।53 शु 3 पू. रात्रि 12।13 या. मं. 10 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_045",
+      "category": "sarvadeshiya_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-10",
+      "date_display": "10.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 10,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "फाल्गुन शुक्ल 2",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष दिवा 8।39 से 10।17 श. 12 पू. लग्न 2 वृषभ दिवा 10।17 से 10।53 भान्तमपि",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_046",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-29",
+      "date_display": "29.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 29,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 13",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|||||ऽऽचौऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर रात्रि 12।34 से 2।18",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_047",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-04-30",
+      "date_display": "30.04.2026",
+      "year": 2026,
+      "month": 4,
+      "day": 30,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल 14",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|||||ऽऽचौऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 6।54 से 8।50 लग्न 3 मिथुन दिवा 8।50 से 11।04 मं. 10 पू. लग्न 4 कर्क दिवा 11।04 से 1।21",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_048",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-05-10",
+      "date_display": "10.05.2026",
+      "year": 2026,
+      "month": 5,
+      "day": 10,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "प्र. ज्येष्ठ कृष्ण 8",
+      "nakshatra_hi": "धनिष्ठा",
+      "nakshatra_en": "Dhanishta",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽबु ||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर/कुंभ",
+          "rashi_hi": [
+            "मकर",
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Capricorn",
+            "Aquarius"
+          ],
+          "rashi_num": [
+            10,
+            11
+          ],
+          "is_transition": true
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ प्रातः 6।14 से 8।11 लग्न 4 कर्क दिवा 10।24 से 12।13 दिवा 12।13 या. लग्न 10 मकर रात्रि 11।50 से 12।50 रात्रि 12।50 या. भान्तमपि",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_049",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-23",
+      "date_display": "23.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 23,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 9",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽरोऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 1।42 से 3।19 चं. 7 श. 12 पू.",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_050",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-06-24",
+      "date_display": "24.06.2026",
+      "year": 2026,
+      "month": 6,
+      "day": 24,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "द्वि. ज्येष्ठ शुक्ल 10",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽरोऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क प्रातः 7।29 से 9।47",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_051",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-07-09",
+      "date_display": "09.07.2026",
+      "year": 2026,
+      "month": 7,
+      "day": 9,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण पक्ष 1",
+      "nakshatra_hi": "अश्विनी",
+      "nakshatra_en": "Ashwini",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽबु ||||ऽरा |ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क प्रातः 6।29 से 8।47",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_052",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-22",
+      "date_display": "22.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 22,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 13",
+      "nakshatra_hi": "अश्विनी",
+      "nakshatra_en": "Ashwini",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽसूऽ |||ऽचौ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क रात्रि 11।29 से 11।48 रात्रि 22।29 या. व्यतीपातः",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_053",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-04",
+      "date_display": "04.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 4,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 11",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन रात्रि 6।30 से 8।44",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_054",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2026-12-05",
+      "date_display": "05.12.2026",
+      "year": 2026,
+      "month": 12,
+      "day": 5,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "मार्गशीर्ष कृष्ण 12",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 9 धनु दिवा 8।06 से 10।10",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_055",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2027-01-27",
+      "date_display": "27.01.2027",
+      "year": 2027,
+      "month": 1,
+      "day": 27,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "माघ कृष्ण 6",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽचंगु ||||ऽरा ||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 12।01 से 2।18 रात्रि 11।56 उ. रा. 4 पू. लग्न 8 वृश्चिक रात्रि 2।18 से 3।54",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_056",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-11",
+      "date_display": "11.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 11,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "फाल्गुन शुक्ल 3",
+      "nakshatra_hi": "अश्विनी",
+      "nakshatra_en": "Ashwini",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽरो |ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ दिवा 11।20 से 12।09",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_057",
+      "category": "katyayanokta_4_nakshatra_2083",
+      "samvat": 2083,
+      "date_iso": "2027-03-11",
+      "date_display": "11.03.2027",
+      "year": 2027,
+      "month": 3,
+      "day": 11,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "फाल्गुन शुक्ल 3",
+      "nakshatra_hi": "अश्विनी",
+      "nakshatra_en": "Ashwini",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "|||||ऽरो |ऽ|ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कुम्भ",
+          "rashi_hi": [
+            "कुम्भ"
+          ],
+          "rashi_en": [
+            "Aquarius"
+          ],
+          "rashi_num": [
+            11
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला रात्रि 9।11 से 11।29 रा. 4 पू. दग्धा परिहारः",
+      "source_page": 20
+    },
+    {
+      "id": "VM_2083_058",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-13",
+      "date_display": "13.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 13,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 1",
+      "nakshatra_hi": "मघा",
+      "nakshatra_en": "Magha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "||||||ऽरो||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 10।52 से 11।59 गु. 6 परिहारः श. 12 पू. रात्रि 10।52 उ. लग्न 2 वृषभ रात्रि 11।55 से 1।56",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_059",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-20",
+      "date_display": "20.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 20,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 8",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽअ|ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 10।34 से 10।49 दिवा 10।49 या. अग्नि पंचकः",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_060",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-20",
+      "date_display": "20.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 20,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 8",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||||ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 10।49 से 12।51 दिवा 10।49 या. अग्नि पंचकः गोधूलि शु. 8 परिहारः लग्न 1 मेष रात्रि 9।54 से 11।31 शु. 6 परिहारः श. 12 पू. लग्न 2 वृषभ रात्रि 11।31 से 1।28 लग्न 4 कर्क रात्रि 3।41 से 4।25 शु. 3 पू. रात्रि 4।25 उ. वैधृतिः",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_061",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-22",
+      "date_display": "22.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 22,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 10",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "||ऽबु||||ऽ|ऽ",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "(विवाह लग्न गोधूलि रेखा 8) विवाह लग्न 1 मेष रात्रि 9।46 से 11।23 श. 12 पू. शु. 6 परिहारः दग्धा परिहारः",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_062",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-23",
+      "date_display": "23.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 23,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 11",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "||ऽबु||ऽचौ।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 10।22 से 12।39",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_063",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-24",
+      "date_display": "24.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 24,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 12",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "ऽसू।|||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष रात्रि 9।38 से 11।16 शु. 6 परिहारः श. 12 पू.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_064",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-24",
+      "date_display": "24.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 24,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 12",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "ऽसू।|||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क रात्रि 3।35 से 5।47 चं. 7 शु. 3 पू.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_065",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-25",
+      "date_display": "25.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 25,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 12",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "ऽसू।|||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 10।14 से 12।32",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_066",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-25",
+      "date_display": "25.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 25,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "श्रावण शुक्ल 12",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "ऽसू।|||ऽरो||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि शु. 8 परिहारः लग्न 1 मेष रात्रि 9।34 से 10।59 शु. 6 परिहारः भान्तमपि रात्रि 10।59 या.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_067",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-29",
+      "date_display": "29.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 29,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "भाद्रपद कृष्ण 1",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क रात्रि 3।42 से 5।24 शु. 3 पू. रात्रि 3।42 उ.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_068",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-08-30",
+      "date_display": "30.08.2026",
+      "year": 2026,
+      "month": 8,
+      "day": 30,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "भाद्रपद कृष्ण 2",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि शु. 8 परिहारः",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_069",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-12",
+      "date_display": "12.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 12,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 1",
+      "nakshatra_hi": "हस्त",
+      "nakshatra_en": "Hasta",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||||ऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर दिवा 3।41 से 5।25 गु 7 पू. लग्न 4 कर्क रात्रि 2।11 से 4।28",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_070",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-13",
+      "date_display": "13.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 13,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 2",
+      "nakshatra_hi": "हस्त",
+      "nakshatra_en": "Hasta",
+      "rekha": 8,
+      "latta_dosh_rekha_raw": "|||||ऽरोऽ|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 8।59 से 11।17",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_071",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-13",
+      "date_display": "13.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 13,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 2",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽगु।।।ऽऽरो।|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर दिवा 3।37 से 5।21 गु 7 पू.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_072",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-13",
+      "date_display": "13.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 13,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 2",
+      "nakshatra_hi": "चित्रा",
+      "nakshatra_en": "Chitra",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "ऽगु।।।ऽऽरो।|||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 4 कर्क रात्रि 2।07 से 4।24",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_073",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-14",
+      "date_display": "14.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 14,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 3",
+      "nakshatra_hi": "स्वाति",
+      "nakshatra_en": "Swati",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "||ऽशु||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 10 मकर दिवा 3।33 से 5।17 गु 7 पू.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_074",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-21",
+      "date_display": "21.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 21,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 10",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": 7,
+      "latta_dosh_rekha_raw": "||||ऽऽरा।ऽ||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "ध/म.",
+          "rashi_hi": [
+            "धनु",
+            "मकर"
+          ],
+          "rashi_en": [
+            "Sagittarius",
+            "Capricorn"
+          ],
+          "rashi_num": [
+            9,
+            10
+          ],
+          "is_transition": true
+        },
+        "surya": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 8।27 से 10।45 मं. 10 पू. दिवा 10।12 या. पंचक नहीं रेखा 8 लग्न 8 वृश्चिक दिवा 10।45 से 1।01 रा. 4 पू.",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_075",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-09-23",
+      "date_display": "23.09.2026",
+      "year": 2026,
+      "month": 9,
+      "day": 23,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "भाद्रपद शुक्ल 12",
+      "nakshatra_hi": "श्रवण",
+      "nakshatra_en": "Shravana",
+      "rekha": 9,
+      "latta_dosh_rekha_raw": "|||||ऽ|||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 7 तुला दिवा 8।19 से 9।09 मं. 10 पू. दिवा 9।09 या. भान्तमपि",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_076",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-10",
+      "date_display": "10.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 10,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 1",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि चं. 8 परिहारः लग्न 2 वृषभ रात्रि 6।07 से 8।04 चं. 7 पू. लग्न 3 मिथुन रात्रि 8।04 से 8।39 (रात्रि 8।39 उ. चोर पंचकः चं. 6 परिहारः विवाह लग्न 3 मिथुन रात्रि 8।39 से 10।17 चं. 6 परिहारः रेखा 9)",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2083_077",
+      "category": "vishesh_sampradaya_sambhagiya_2083",
+      "samvat": 2083,
+      "date_iso": "2026-11-12",
+      "date_display": "12.11.2026",
+      "year": 2026,
+      "month": 11,
+      "day": 12,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "कार्तिक शुक्ल 3",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": 10,
+      "latta_dosh_rekha_raw": "||||||||||",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि लग्न 3 मिथुन रात्रि 7।56 से 10।09 चं. 7 परिहारः रात्रि 8।22 उ. रोग पंचकः रेखा 9",
+      "source_page": 21
+    },
+    {
+      "id": "VM_2084_078",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-04-19",
+      "date_display": "19.04.2027",
+      "year": 2027,
+      "month": 4,
+      "day": 19,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "चैत्र शुक्ल पक्ष 13",
+      "nakshatra_hi": "हस्त",
+      "nakshatra_en": "Hasta",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 8 वृश्चिक गु पाद वेधाऽभावः",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_079",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-04-21",
+      "date_display": "21.04.2027",
+      "year": 2027,
+      "month": 4,
+      "day": 21,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "वैशाख कृष्ण पक्ष 1",
+      "nakshatra_hi": "स्वाति",
+      "nakshatra_en": "Swati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 8 वृश्चिक लग्न 11 कुम्भ",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_080",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-04-25",
+      "date_display": "25.04.2027",
+      "year": 2027,
+      "month": 4,
+      "day": 25,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "वैशाख कृष्ण पक्ष 5",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 8 धनु रात्रि 9।49 उ. लग्न 11 कुम्भ",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_081",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-04-26",
+      "date_display": "26.04.2027",
+      "year": 2027,
+      "month": 4,
+      "day": 26,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "वैशाख कृष्ण पक्ष 5",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन दिवा 11।31 या. चं. 7 प.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_082",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-04-28",
+      "date_display": "28.04.2027",
+      "year": 2027,
+      "month": 4,
+      "day": 28,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "वैशाख कृष्ण पक्ष 7",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मकर",
+          "rashi_hi": [
+            "मकर"
+          ],
+          "rashi_en": [
+            "Capricorn"
+          ],
+          "rashi_num": [
+            10
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_083",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-08",
+      "date_display": "08.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 8,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल पक्ष 2",
+      "nakshatra_hi": "रोहिणी",
+      "nakshatra_en": "Rohini",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ चं. 1 परिहारः लग्न 3 मिथुन",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_084",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-09",
+      "date_display": "09.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 9,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल पक्ष 3",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मेष",
+          "rashi_hi": [
+            "मेष"
+          ],
+          "rashi_en": [
+            "Aries"
+          ],
+          "rashi_num": [
+            1
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ दिवा 7।15 उ. लग्न 3 मिथुन दिवा 8।56 या.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_085",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-18",
+      "date_display": "18.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 18,
+      "vaar_hi": "मंगल",
+      "vaar_en": "Tuesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल पक्ष 13",
+      "nakshatra_hi": "स्वाति",
+      "nakshatra_en": "Swati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष चं. 7 श. 12 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_086",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-19",
+      "date_display": "19.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 19,
+      "vaar_hi": "बुध",
+      "vaar_en": "Wednesday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल पक्ष 14",
+      "nakshatra_hi": "स्वाति",
+      "nakshatra_en": "Swati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_087",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-20",
+      "date_display": "20.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 20,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "वैशाख शुक्ल पक्ष 15",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष चं. 8 परिहारः श. 12 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_088",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-21",
+      "date_display": "21.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 21,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ कृष्ण पक्ष 1",
+      "nakshatra_hi": "अनुराधा",
+      "nakshatra_en": "Anuradha",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "वृश्चिक",
+          "rashi_hi": [
+            "वृश्चिक"
+          ],
+          "rashi_en": [
+            "Scorpio"
+          ],
+          "rashi_num": [
+            8
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन चं. 6 परिहारः",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_089",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-22",
+      "date_display": "22.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 22,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ कृष्ण पक्ष 2",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष श. 12 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_090",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-23",
+      "date_display": "23.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 23,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ कृष्ण पक्ष 3",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन चं. 7 पू. दिवा 7।42 उ.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_091",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-24",
+      "date_display": "24.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 24,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ कृष्ण पक्ष 4",
+      "nakshatra_hi": "उत्तराषाढ",
+      "nakshatra_en": "Uttara Ashadha",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "ध./म.",
+          "rashi_hi": [
+            "धनु",
+            "मकर"
+          ],
+          "rashi_en": [
+            "Sagittarius",
+            "Capricorn"
+          ],
+          "rashi_num": [
+            9,
+            10
+          ],
+          "is_transition": true
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 1 मेष श. 12 पू. गणितेन क्रान्ति साम्याऽभावः",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_092",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-05-30",
+      "date_display": "30.05.2027",
+      "year": 2027,
+      "month": 5,
+      "day": 30,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ कृष्ण पक्ष 9",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न गोधूलि आवश्यके बु. 8",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_093",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-05",
+      "date_display": "05.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 5,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ शुक्ल पक्ष 1",
+      "nakshatra_hi": "मृगशिरा",
+      "nakshatra_en": "Mrigashira",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 12 मीन शु. 3 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_094",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-11",
+      "date_display": "11.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 11,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ शुक्ल पक्ष 8",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 12 मीन चं. 7 शु. 3 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_095",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-12",
+      "date_display": "12.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 12,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ शुक्ल पक्ष 9",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "वृषभ",
+          "rashi_hi": [
+            "वृषभ"
+          ],
+          "rashi_en": [
+            "Taurus"
+          ],
+          "rashi_num": [
+            2
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 3 मिथुन",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_096",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-18",
+      "date_display": "18.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 18,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ शुक्ल पक्ष 15",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 12 मीन शु. 3 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_097",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-19",
+      "date_display": "19.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 19,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "ज्येष्ठ शुक्ल पक्ष 15",
+      "nakshatra_hi": "मूल",
+      "nakshatra_en": "Mula",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "धनु",
+          "rashi_hi": [
+            "धनु"
+          ],
+          "rashi_en": [
+            "Sagittarius"
+          ],
+          "rashi_num": [
+            9
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "कर्क",
+          "rashi_hi": [
+            "कर्क"
+          ],
+          "rashi_en": [
+            "Cancer"
+          ],
+          "rashi_num": [
+            4
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 6 कन्या",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_098",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-27",
+      "date_display": "27.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 27,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण पक्ष 8",
+      "nakshatra_hi": "उत्तराभाद्रपद",
+      "nakshatra_en": "Uttara Bhadrapada",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 6 कन्या चं. 7 पू. लग्न गोधूलि दग्धा परिहारः",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_099",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-27",
+      "date_display": "27.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 27,
+      "vaar_hi": "रवि",
+      "vaar_en": "Sunday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण पक्ष 8",
+      "nakshatra_hi": "रेवती",
+      "nakshatra_en": "Revati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ श. 12 प.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_100",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-06-28",
+      "date_display": "28.06.2027",
+      "year": 2027,
+      "month": 6,
+      "day": 28,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "आषाढ कृष्ण पक्ष 9",
+      "nakshatra_hi": "रेवती",
+      "nakshatra_en": "Revati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "मीन",
+          "rashi_hi": [
+            "मीन"
+          ],
+          "rashi_en": [
+            "Pisces"
+          ],
+          "rashi_num": [
+            12
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 6 कन्या चं. 7 पू.",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_101",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-07-08",
+      "date_display": "08.07.2027",
+      "year": 2027,
+      "month": 7,
+      "day": 8,
+      "vaar_hi": "गुरु",
+      "vaar_en": "Thursday",
+      "masa_paksha_tithi_hi": "आषाढ शुक्ल पक्ष 5",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 2 वृषभ मं. युति परिहारः",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_102",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-07-09",
+      "date_display": "09.07.2027",
+      "year": 2027,
+      "month": 7,
+      "day": 9,
+      "vaar_hi": "शुक्र",
+      "vaar_en": "Friday",
+      "masa_paksha_tithi_hi": "आषाढ शुक्ल पक्ष 6",
+      "nakshatra_hi": "उत्तराफाल्गुनी",
+      "nakshatra_en": "Uttara Phalguni",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 5 सिंह",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_103",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-07-10",
+      "date_display": "10.07.2027",
+      "year": 2027,
+      "month": 7,
+      "day": 10,
+      "vaar_hi": "शनि",
+      "vaar_en": "Saturday",
+      "masa_paksha_tithi_hi": "आषाढ शुक्ल पक्ष 7",
+      "nakshatra_hi": "हस्त",
+      "nakshatra_en": "Hasta",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "कन्या",
+          "rashi_hi": [
+            "कन्या"
+          ],
+          "rashi_en": [
+            "Virgo"
+          ],
+          "rashi_num": [
+            6
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 5 सिंह",
+      "source_page": 22
+    },
+    {
+      "id": "VM_2084_104",
+      "category": "sanketik_sarvadeshiya_2084",
+      "samvat": 2084,
+      "date_iso": "2027-07-12",
+      "date_display": "12.07.2027",
+      "year": 2027,
+      "month": 7,
+      "day": 12,
+      "vaar_hi": "सोम",
+      "vaar_en": "Monday",
+      "masa_paksha_tithi_hi": "आषाढ शुक्ल पक्ष 9",
+      "nakshatra_hi": "स्वाति",
+      "nakshatra_en": "Swati",
+      "rekha": null,
+      "latta_dosh_rekha_raw": "",
+      "gochar": {
+        "chandra": {
+          "rashi_raw": "तुला",
+          "rashi_hi": [
+            "तुला"
+          ],
+          "rashi_en": [
+            "Libra"
+          ],
+          "rashi_num": [
+            7
+          ],
+          "is_transition": false
+        },
+        "surya": {
+          "rashi_raw": "मिथुन",
+          "rashi_hi": [
+            "मिथुन"
+          ],
+          "rashi_en": [
+            "Gemini"
+          ],
+          "rashi_num": [
+            3
+          ],
+          "is_transition": false
+        },
+        "guru": {
+          "rashi_raw": "सिंह",
+          "rashi_hi": [
+            "सिंह"
+          ],
+          "rashi_en": [
+            "Leo"
+          ],
+          "rashi_num": [
+            5
+          ],
+          "is_transition": false
+        }
+      },
+      "lagna_time_and_remedy_hi": "विवाह लग्न 5 सिंह गोधूलि लग्न 11 कुम्भ मं. 8 परिहारः गु. 7 पू.",
+      "source_page": 22
+    }
+  ],
+  "amany_doshyukt_muhurats_2083": [
+    {
+      "date_iso": "2026-04-15",
+      "paksha_hi": "वैशाख कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 बुधे उभायां",
+      "reason_hi": "क्षीण चन्द्रः, तदग्रे क्षीण चन्द्रः"
+    },
+    {
+      "date_iso": "2026-04-19",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "2 सूर्ये रोहिण्यां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-04-20",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "3 चन्द्रे मृगशिरायां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-04-25",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "9 शनौ मघायां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-04-27",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "11 चन्द्रे उफायां",
+      "reason_hi": "बुध एवं पाप ग्रह मंगल वेधः"
+    },
+    {
+      "date_iso": "2026-04-28",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "12 भौमे उफायां / हस्ते",
+      "reason_hi": "बुध एवं पाप ग्रह मंगल वेध / पाप ग्रह शनि वेध"
+    },
+    {
+      "date_iso": "2026-04-29",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "13 बुधे हस्ते",
+      "reason_hi": "पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2026-04-30",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "14 गुरौ स्वात्यां",
+      "reason_hi": "पाप ग्रह राहु वेधः, भद्रा"
+    },
+    {
+      "date_iso": "2026-05-01",
+      "paksha_hi": "वैशाख शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "15 शुक्रे स्वात्यां",
+      "reason_hi": "पाप ग्रह राहु वेधः"
+    },
+    {
+      "date_iso": "2026-05-03",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "2 सूर्ये अनुराधायां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2026-05-04",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "3 चन्द्रे अनुराधायां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2026-05-08",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "6 शुक्रे श्रवणे",
+      "reason_hi": "पाप ग्रह केतु वेधः"
+    },
+    {
+      "date_iso": "2026-05-09",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "7 शनौ श्रवणे / धनिष्ठायां",
+      "reason_hi": "पाप ग्रह केतु वेधः / लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-05-12",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "10 भौमे उभायां",
+      "reason_hi": "पाप ग्रह शनि युतिः"
+    },
+    {
+      "date_iso": "2026-05-13",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "11 बुधे उभायां / रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः / मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2026-05-14",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "12 गुरौ रेवती/अश्विन्यां",
+      "reason_hi": "मासान्तः"
+    },
+    {
+      "date_iso": "2026-05-15",
+      "paksha_hi": "प्रथम ज्येष्ठ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 शुक्रे अश्विन्यां",
+      "reason_hi": "संक्रांतिः, क्षीण चन्द्रः (अग्रे पुरुषोत्तम मासः)"
+    },
+    {
+      "date_iso": "2026-06-21",
+      "paksha_hi": "द्वितीय ज्येष्ठ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "7 सूर्ये उफायां",
+      "reason_hi": "पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2026-06-22",
+      "paksha_hi": "द्वितीय ज्येष्ठ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "8 चन्द्रे उफायां / हस्ते",
+      "reason_hi": "पाप ग्रह शनि वेधः / लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-06-24",
+      "paksha_hi": "द्वितीय ज्येष्ठ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "10 बुधे स्वात्यां",
+      "reason_hi": "पाप ग्रह राहु वेधः"
+    },
+    {
+      "date_iso": "2026-06-25",
+      "paksha_hi": "द्वितीय ज्येष्ठ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "11 गुरौ स्वात्यां",
+      "reason_hi": "पाप ग्रह राहु वेधः"
+    },
+    {
+      "date_iso": "2026-06-28",
+      "paksha_hi": "द्वितीय ज्येष्ठ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "14 सूर्ये मूले",
+      "reason_hi": "बुध पादवेधः, भद्रा"
+    },
+    {
+      "date_iso": "2026-07-01",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "1 बुधे उषायां",
+      "reason_hi": "लग्नाऽभावः, वैधृतिः"
+    },
+    {
+      "date_iso": "2026-07-02",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "2 गुरौ उषायां / श्रवणे",
+      "reason_hi": "वैधृतिः, भद्रा, पाप ग्रह केतु वेधः"
+    },
+    {
+      "date_iso": "2026-07-03",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "3 शुक्रे श्रवणे",
+      "reason_hi": "पाप ग्रह केतु वेधः"
+    },
+    {
+      "date_iso": "2026-07-07",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "7 भौमे रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः"
+    },
+    {
+      "date_iso": "2026-07-08",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "8 बुधे रेवत्यां / अश्विन्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः / लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-07-11",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "12 शनौ रोहिण्यां",
+      "reason_hi": "पाप ग्रह भौम युतिः"
+    },
+    {
+      "date_iso": "2026-07-12",
+      "paksha_hi": "आषाढ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 सूर्ये रोहिणी/मृगशिरायां",
+      "reason_hi": "क्षीण चन्द्रः (तदग्रे क्षीण चन्द्रः अग्रे गुरु अस्त एवं देवशयनः)"
+    },
+    {
+      "date_iso": "2026-11-20",
+      "paksha_hi": "कार्तिक शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "10 शुक्रे उभायां / रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि वेधः, भद्रा / लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2026-11-21",
+      "paksha_hi": "कार्तिक शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "12 शनौ अश्विन्यां",
+      "reason_hi": "व्यतीपातः"
+    },
+    {
+      "date_iso": "2026-11-30",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "7 चन्द्रे मघायां",
+      "reason_hi": "भद्रा, वैधृतिः"
+    },
+    {
+      "date_iso": "2026-12-01",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "8 भौमे मघायां",
+      "reason_hi": "वैधृतिः"
+    },
+    {
+      "date_iso": "2026-12-03",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "10 गुरौ हस्ते",
+      "reason_hi": "भद्रा, पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2026-12-04",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "11 शुक्रे हस्ते",
+      "reason_hi": "पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2026-12-05",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "12 शनौ स्वात्यां",
+      "reason_hi": "मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2026-12-06",
+      "paksha_hi": "मार्गशीर्ष कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 सूर्ये स्वात्यां",
+      "reason_hi": "मृत्यु पंचकः, क्षीण चन्द्रः"
+    },
+    {
+      "date_iso": "2026-12-10",
+      "paksha_hi": "मार्गशीर्ष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "1 गुरौ मूले",
+      "reason_hi": "भुजंग पातः"
+    },
+    {
+      "date_iso": "2026-12-12",
+      "paksha_hi": "मार्गशीर्ष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "3 शनौ श्रवणे",
+      "reason_hi": "भद्रा, पाप ग्रह भौम वेधः"
+    },
+    {
+      "date_iso": "2026-12-13",
+      "paksha_hi": "मार्गशीर्ष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "4 सूर्ये श्रवणे",
+      "reason_hi": "भद्रा, पाप ग्रह भौम वेधः"
+    },
+    {
+      "date_iso": "2026-12-14",
+      "paksha_hi": "मार्गशीर्ष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "5 चन्द्रे श्रवणे / धनिष्ठायां",
+      "reason_hi": "पाप ग्रह भौम वेधः / पाप ग्रह राहु युतिः"
+    },
+    {
+      "date_iso": "2026-12-15",
+      "paksha_hi": "मार्गशीर्ष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "6 भौमे धनिष्ठायां",
+      "reason_hi": "मासान्तः, पाप ग्रह राहु युतिः (अग्रे मलमासः)"
+    },
+    {
+      "date_iso": "2027-01-14",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "6 गुरौ उभा/रेवत्यां",
+      "reason_hi": "संक्रांतिः"
+    },
+    {
+      "date_iso": "2027-01-15",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "7 शुक्रे रेवत्यां / अश्विन्यां",
+      "reason_hi": "लग्नाऽभावः, भद्रा / मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2027-01-16",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "8 शनौ अश्विन्यां",
+      "reason_hi": "मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2027-01-18",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "10 चन्द्रे रोहिण्यां",
+      "reason_hi": "भद्रा"
+    },
+    {
+      "date_iso": "2027-01-19",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "11 भौमे मृगशिरायां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2027-01-20",
+      "paksha_hi": "पौष शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "13 बुधे मृगशिरायां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2027-01-23",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "1 शनौ मघायां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2027-01-24",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "2 सूर्ये मघायां",
+      "reason_hi": "लग्नाऽभावः, पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2027-01-26",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "5 भौमे उफायां / हस्ते",
+      "reason_hi": "लग्नाऽभावः / पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2027-01-27",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "6 बुधे हस्ते",
+      "reason_hi": "पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2027-01-28",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "7 गुरौ चित्रायां / स्वात्यां",
+      "reason_hi": "लग्नाऽभावः / भुजंग पातः"
+    },
+    {
+      "date_iso": "2027-01-29",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "8 शुक्रे स्वात्यां",
+      "reason_hi": "भुजंग पातः"
+    },
+    {
+      "date_iso": "2027-01-30",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "9 शनौ अनुराधायां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2027-02-03",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "12 बुधे मूले",
+      "reason_hi": "मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2027-02-04",
+      "paksha_hi": "माघ कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 गुरौ उषायां",
+      "reason_hi": "क्षीण चन्द्रः"
+    },
+    {
+      "date_iso": "2027-02-09",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "3 भौमे उभायां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2027-02-10",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "4 बुधे रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः"
+    },
+    {
+      "date_iso": "2027-02-11",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "5 गुरौ रेवत्यां / अश्विन्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः / मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2027-02-12",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "6 शुक्रे अश्विन्यां",
+      "reason_hi": "मासान्तः"
+    },
+    {
+      "date_iso": "2027-02-14",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "8 सूर्ये रोहिण्यां",
+      "reason_hi": "लग्नाऽभावः"
+    },
+    {
+      "date_iso": "2027-02-15",
+      "paksha_hi": "माघ शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "9 चन्द्रे मृगशिरायां",
+      "reason_hi": "वैधृतिः"
+    },
+    {
+      "date_iso": "2027-02-22",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "2 चन्द्रे उफायां",
+      "reason_hi": "पाप ग्रह शनि वेधः"
+    },
+    {
+      "date_iso": "2027-02-23",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "3 भौमे उफायां / हस्ते",
+      "reason_hi": "पाप ग्रह शनि वेधः, मृत्यु पंचकः, भुजंग पातः"
+    },
+    {
+      "date_iso": "2027-02-24",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "4 बुधे हस्ते",
+      "reason_hi": "भुजंग पातः"
+    },
+    {
+      "date_iso": "2027-02-25",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "5 गुरौ स्वात्यां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2027-02-26",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "6 शुक्रे स्वात्यां",
+      "reason_hi": "पाप ग्रह सूर्य वेधः"
+    },
+    {
+      "date_iso": "2027-03-04",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "11 गुरौ उषा/श्रवणे",
+      "reason_hi": "मृत्यु पंचकः"
+    },
+    {
+      "date_iso": "2027-03-05",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "12 शुक्रे श्रवण धनिष्ठायां",
+      "reason_hi": "पाप ग्रह मंगल वेधः"
+    },
+    {
+      "date_iso": "2027-03-06",
+      "paksha_hi": "फाल्गुन कृष्ण पक्ष",
+      "tithi_nakshatra_hi": "13 शनौ धनिष्ठायां",
+      "reason_hi": "क्षीण चन्द्रः"
+    },
+    {
+      "date_iso": "2027-03-10",
+      "paksha_hi": "फाल्गुन शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "2 बुधे रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः"
+    },
+    {
+      "date_iso": "2027-03-11",
+      "paksha_hi": "फाल्गुन शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "3 गुरौ रेवत्यां",
+      "reason_hi": "पाप ग्रह शनि युतिः"
+    },
+    {
+      "date_iso": "2027-03-12",
+      "paksha_hi": "फाल्गुन शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "4 शुक्रे अश्विन्यां",
+      "reason_hi": "भद्रा"
+    },
+    {
+      "date_iso": "2027-03-14",
+      "paksha_hi": "फाल्गुन शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "6 सूर्ये रोहिण्यां",
+      "reason_hi": "मासान्तः"
+    },
+    {
+      "date_iso": "2027-03-15",
+      "paksha_hi": "फाल्गुन शुक्ल पक्ष",
+      "tithi_nakshatra_hi": "7 चन्द्रे रोहिण्यां",
+      "reason_hi": "संक्रांतिः (अग्रे मीन संक्रांतिः)"
+    }
+  ]
+}
