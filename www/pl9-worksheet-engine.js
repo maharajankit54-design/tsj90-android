@@ -1386,8 +1386,9 @@
     const minimizedPanels = [];
     const hiddenPanels = [];
 
-    for (let i = 0; i < ws.panels.length; i++) {
-      const panel = ws.panels[i];
+    const wsPanels = (ws && Array.isArray(ws.panels)) ? ws.panels : [];
+    for (let i = 0; i < wsPanels.length; i++) {
+      const panel = wsPanels[i];
       const meta = getComponentMeta(panel.type);
       const gridStyle = computePanelGridStyle(panel);
 
@@ -1423,18 +1424,19 @@
       });
     }
 
+    const g = (ws && ws.grid) ? ws.grid : { preset: '3x2', rows: 2, cols: 3, gap: 6 };
     return {
-      slot: ws.slot,
-      title: ws.title,
-      category: ws.category,
+      slot: (ws && ws.slot) || 1,
+      title: (ws && ws.title) || 'Worksheet',
+      category: (ws && ws.category) || 'basic',
       worksheet: ws,
       grid: {
-        preset: ws.grid.preset,
-        rows: ws.grid.rows,
-        cols: ws.grid.cols,
-        gap: ws.grid.gap,
-        cssGridTemplateColumns: 'repeat(' + ws.grid.cols + ', minmax(0, 1fr))',
-        cssGridTemplateRows: 'repeat(' + ws.grid.rows + ', minmax(0, 1fr))'
+        preset: g.preset || '3x2',
+        rows: g.rows || 2,
+        cols: g.cols || 3,
+        gap: g.gap != null ? g.gap : 6,
+        cssGridTemplateColumns: 'repeat(' + (g.cols || 3) + ', minmax(0, 1fr))',
+        cssGridTemplateRows: 'repeat(' + (g.rows || 2) + ', minmax(0, 1fr))'
       },
       renderedPanels: renderedPanels,
       minimizedPanels: minimizedPanels,

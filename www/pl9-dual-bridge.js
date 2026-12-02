@@ -866,10 +866,7 @@
 
     const useParasharaClassic = Boolean(slot === 1 && global.TsjParasharaClassicView?.mountParasharaClassicView && !prefs.useGeneric6PaneGrid);
     if (useParasharaClassic) {
-      gridHtml = `<div style="display:flex;justify-content:flex-end;gap:8px;padding:4px 10px 0;background:transparent">
-        <button type="button" class="button small" data-tsj-classic-layout="parashara" style="font-size:11px;padding:3px 10px">📜 पराशर क्लासिक लेआउट (सक्रिय)</button>
-        <button type="button" class="button small button-quiet" data-tsj-classic-layout="grid6" style="font-size:11px;padding:3px 10px">▦ 6-पैनल एडिटेबल ग्रिड</button>
-      </div><div id="tsjParasharaClassicMount"></div>`;
+      gridHtml = `<div id="tsjParasharaClassicMount"></div>`;
     } else if (slot === 1 && global.TsjParasharaClassicView?.mountParasharaClassicView) {
       gridHtml = `<div style="display:flex;justify-content:flex-end;gap:8px;padding:4px 10px 4px;background:transparent">
         <button type="button" class="button small button-quiet" data-tsj-classic-layout="parashara" style="font-size:11px;padding:3px 10px">📜 पराशर क्लासिक लेआउट पर वापस जाएं</button>

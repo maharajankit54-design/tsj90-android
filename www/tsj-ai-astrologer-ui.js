@@ -96,10 +96,12 @@
       }
     } catch (_e) {}
 
+    var initialProvider = (gem && typeof gem.getActiveProvider === 'function') ? gem.getActiveProvider() : 'gemini';
     var state = {
       charts: Array.isArray(charts) ? charts : [],
       selectedChartId: (ctx && ctx.activeChartRecord && ctx.activeChartRecord.id) || (charts[0] && charts[0].id) || '',
       selectedChartRecord: (ctx && ctx.activeChartRecord) || null,
+      provider: initialProvider,
       tone: 'simple',
       question: QUICK_QUESTIONS[0].q,
       answerText: '',
@@ -110,7 +112,7 @@
 
     async function refreshKeyState() {
       if (gem && typeof gem.resolveApiKey === 'function') {
-        var k = await gem.resolveApiKey();
+        var k = await gem.resolveApiKey(state.provider);
         state.hasKey = Boolean(k);
         state.keyPreview = k ? (k.slice(0, 6) + '••••' + k.slice(-4)) : '';
       }
@@ -148,12 +150,19 @@
           '</section>' +
 
           '<section class="surface-card" style="padding:14px;background:#fffaf2;border:1px solid #d49a3a;border-radius:12px;margin-bottom:12px;">' +
+            '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:10px;">' +
+              '<strong style="color:#7A1E1E;">🤖 AI सेवा:</strong>' +
+              '<div style="display:inline-flex;gap:6px;flex-wrap:wrap;">' +
+                '<button type="button" class="button small' + (state.provider === 'gemini' ? ' button-primary' : '') + '" data-ai-provider="gemini">✨ Google Gemini</button>' +
+                '<button type="button" class="button small' + (state.provider === 'openai' ? ' button-primary' : '') + '" data-ai-provider="openai">💬 ChatGPT (OpenAI)</button>' +
+              '</div>' +
+            '</div>' +
             '<div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:8px;">' +
-              '<strong style="color:#7A1E1E;">🔑 Gemini API Key स्थिति: ' + (state.hasKey ? ('<span style="color:#15803d;">✅ सक्रिय (' + esc(state.keyPreview) + ')</span>') : '<span style="color:#b91c1c;">⚠️ Key नहीं मिली</span>') + '</strong>' +
+              '<strong style="color:#7A1E1E;">🔑 ' + (state.provider === 'openai' ? 'ChatGPT (OpenAI)' : 'Gemini') + ' API Key: ' + (state.hasKey ? ('<span style="color:#15803d;">✅ सक्रिय (' + esc(state.keyPreview) + ')</span>') : '<span style="color:#b91c1c;">⚠️ Key नहीं मिली</span>') + '</strong>' +
               '<button type="button" class="button small" id="aiTestKeyBtn" style="border:1px solid #d49a3a;background:#fff;color:#7A1E1E;">🧪 API टेस्ट करें</button>' +
             '</div>' +
             '<div style="display:flex;gap:8px;flex-wrap:wrap;">' +
-              '<input type="password" id="aiDirectKeyInput" placeholder="यहाँ अपनी Gemini API Key (AIza...) पेस्ट करें" style="flex:1;min-width:200px;padding:9px 10px;border-radius:8px;border:1px solid #d49a3a;background:#fff;" />' +
+              '<input type="password" id="aiDirectKeyInput" placeholder="' + (state.provider === 'openai' ? 'यहाँ अपनी ChatGPT OpenAI Key (sk-...) पेस्ट करें' : 'यहाँ अपनी Gemini API Key (AIza...) पेस्ट करें') + '" style="flex:1;min-width:200px;padding:9px 10px;border-radius:8px;border:1px solid #d49a3a;background:#fff;" />' +
               '<button type="button" class="button small button-primary" id="aiSaveKeyDirectBtn" style="min-height:40px;">💾 Key सेव करें</button>' +
             '</div>' +
             (state.statusMsg ? '<div style="margin-top:8px;font-size:12.5px;color:#7A1E1E;font-weight:700;">' + esc(state.statusMsg) + '</div>' : '') +
@@ -213,21 +222,35 @@
         };
       });
 
+      container.querySelectorAll('[data-ai-provider]').forEach(function (btn) {
+        btn.onclick = async function () {
+          var nextProv = btn.getAttribute('data-ai-provider') === 'openai' ? 'openai' : 'gemini';
+          state.provider = nextProv;
+          if (gem && typeof gem.setActiveProvider === 'function') gem.setActiveProvider(nextProv);
+          state.statusMsg = '';
+          await refreshKeyState();
+          render();
+        };
+      });
+
       var saveKeyBtn = container.querySelector('#aiSaveKeyDirectBtn');
       if (saveKeyBtn) {
         saveKeyBtn.onclick = async function () {
           var inp = container.querySelector('#aiDirectKeyInput');
           var rawKey = inp ? String(inp.value || '').trim() : '';
           if (!rawKey) {
-            state.statusMsg = '⚠️ कृपया पहले अपनी Gemini API Key दर्ज करें।';
+            state.statusMsg = '⚠️ कृपया पहले अपनी API Key दर्ज करें।';
             render();
             return;
           }
+          var provToSave = rawKey.indexOf('sk-') === 0 ? 'openai' : (rawKey.indexOf('AIza') === 0 ? 'gemini' : state.provider);
+          state.provider = provToSave;
+          if (gem && typeof gem.setActiveProvider === 'function') gem.setActiveProvider(provToSave);
           if (api && typeof api.saveAiApiKey === 'function') {
-            await api.saveAiApiKey({ provider: 'gemini', apiKey: rawKey });
+            await api.saveAiApiKey({ provider: provToSave, apiKey: rawKey });
           }
           await refreshKeyState();
-          state.statusMsg = '✅ Gemini API Key सेव हो गई! अब नीचे से उत्तर प्राप्त करें या टेस्ट करें।';
+          state.statusMsg = '✅ ' + (provToSave === 'openai' ? 'ChatGPT (OpenAI)' : 'Gemini') + ' API Key सेव हो गई!';
           render();
         };
       }
@@ -235,10 +258,11 @@
       var testBtn = container.querySelector('#aiTestKeyBtn');
       if (testBtn) {
         testBtn.onclick = async function () {
-          state.statusMsg = '⏳ Gemini API कनेक्शन की जाँच हो रही है...';
+          var provName = state.provider === 'openai' ? 'ChatGPT (OpenAI)' : 'Gemini';
+          state.statusMsg = '⏳ ' + provName + ' API कनेक्शन की जाँच हो रही है...';
           render();
-          var r = (gem && typeof gem.testConnection === 'function') ? await gem.testConnection() : { ok: false, messageHi: 'Gemini मॉड्यूल लोड नहीं है।' };
-          state.statusMsg = r && r.ok ? ('✅ कनेक्शन सफल: ' + r.text) : ((r && r.messageHi) || '❌ कनेक्शन विफल');
+          var r = (gem && typeof gem.testConnection === 'function') ? await gem.testConnection(undefined, state.provider) : { ok: false, messageHi: 'AI मॉड्यूल लोड नहीं है।' };
+          state.statusMsg = r && r.ok ? ('✅ ' + provName + ' कनेक्शन सफल (' + (r.model || '') + '): ' + r.text) : ((r && r.messageHi) || '❌ कनेक्शन विफल');
           render();
         };
       }
@@ -255,9 +279,11 @@
           var ansBox = container.querySelector('#aiAstroAnswerBox');
           if (ansBox) ansBox.textContent = '⏳ Helper-1 वैदिक प्रणाली से कुंडली विश्लेषण तैयार हो रहा है...';
           var prompt = buildHelper1Prompt(state.selectedChartRecord, state.question, state.tone);
-          var r = (gem && typeof gem.callGeminiApi === 'function')
-            ? await gem.callGeminiApi([{ text: prompt }])
-            : { ok: false, messageHi: 'Gemini AI मॉड्यूल उपलब्ध नहीं है।' };
+          var r = (gem && typeof gem.callAiApi === 'function')
+            ? await gem.callAiApi([{ text: prompt }], { provider: state.provider })
+            : ((gem && typeof gem.callGeminiApi === 'function')
+              ? await gem.callGeminiApi([{ text: prompt }])
+              : { ok: false, messageHi: 'AI मॉड्यूल उपलब्ध नहीं है।' });
           state.answerText = r && r.ok ? r.text : ((r && r.messageHi) || 'त्रुटि आई।');
           render();
         };

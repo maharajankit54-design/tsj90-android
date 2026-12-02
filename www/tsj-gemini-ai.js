@@ -22,7 +22,30 @@
   'use strict';
 
   var MODEL_STORAGE_KEY = 'tsj90_gemini_model';
+  var PROVIDER_STORAGE_KEY = 'tsj90_ai_provider';
+  var OPENAI_MODEL_STORAGE_KEY = 'tsj90_openai_model';
   var DEFAULT_MODEL = 'gemini-2.5-flash';
+  var DEFAULT_OPENAI_MODEL = 'gpt-4o-mini';
+
+  function getActiveProvider() {
+    try {
+      if (typeof localStorage !== 'undefined') {
+        var p = localStorage.getItem(PROVIDER_STORAGE_KEY);
+        if (p === 'openai' || p === 'gemini') return p;
+      }
+    } catch (_e) {}
+    return 'gemini';
+  }
+
+  function setActiveProvider(provider) {
+    var p = (provider === 'openai' || provider === 'chatgpt') ? 'openai' : 'gemini';
+    try {
+      if (typeof localStorage !== 'undefined') {
+        localStorage.setItem(PROVIDER_STORAGE_KEY, p);
+      }
+    } catch (_e) {}
+    return p;
+  }
 
   function getSelectedModel() {
     try {
@@ -42,10 +65,29 @@
     } catch (_e) {}
   }
 
-  async function resolveApiKey() {
+  function getSelectedOpenAiModel() {
+    try {
+      if (typeof localStorage !== 'undefined') {
+        var m = localStorage.getItem(OPENAI_MODEL_STORAGE_KEY);
+        if (m) return m;
+      }
+    } catch (_e) {}
+    return DEFAULT_OPENAI_MODEL;
+  }
+
+  function setSelectedOpenAiModel(model) {
+    try {
+      if (typeof localStorage !== 'undefined' && model) {
+        localStorage.setItem(OPENAI_MODEL_STORAGE_KEY, String(model).trim());
+      }
+    } catch (_e) {}
+  }
+
+  async function resolveApiKey(provider) {
+    var prov = (provider === 'openai' || provider === 'chatgpt') ? 'openai' : (provider === 'gemini' ? 'gemini' : getActiveProvider());
     try {
       if (global.astroAPI && typeof global.astroAPI.getAiApiKey === 'function') {
-        var res = await global.astroAPI.getAiApiKey('gemini');
+        var res = await global.astroAPI.getAiApiKey(prov);
         if (res && res.apiKey) return String(res.apiKey).trim();
         if (typeof res === 'string' && res.trim()) return res.trim();
       }
@@ -55,14 +97,14 @@
         var raw = localStorage.getItem('tsj9_android_ai_keys') || localStorage.getItem('tsj90_ai_keys') || localStorage.getItem('sjk_ai_keys');
         if (raw) {
           var parsed = JSON.parse(raw);
-          if (parsed && parsed.gemini) return String(parsed.gemini).trim();
+          if (parsed && parsed[prov]) return String(parsed[prov]).trim();
         }
       }
     } catch (_e2) {}
     return '';
   }
 
-  function checkOnlineAndKey(apiKey) {
+  function checkOnlineAndKey(apiKey, provider) {
     if (typeof navigator !== 'undefined' && navigator.onLine === false) {
       return {
         ok: false,
@@ -71,10 +113,11 @@
       };
     }
     if (!apiKey) {
+      var pname = provider === 'openai' ? 'ChatGPT (OpenAI)' : 'Gemini';
       return {
         ok: false,
         reason: 'missing_key',
-        messageHi: '⚙️ कृपया सेटिंग्स (Settings) में जाकर अपनी Gemini API Key सेव करें।'
+        messageHi: '⚙️ कृपया ऊपर अपनी ' + pname + ' API Key पेस्ट करके सेव करें।'
       };
     }
     return { ok: true };
@@ -115,26 +158,31 @@
 
   var _discoveredModelsCache = null;
 
-  async function httpJsonRequest(method, url, bodyObj) {
+  function sleepMs(ms) {
+    return new Promise(function (resolve) { setTimeout(resolve, ms); });
+  }
+
+  async function httpJsonRequest(method, url, bodyObj, extraHeaders) {
+    var headers = Object.assign({ 'Content-Type': 'application/json' }, extraHeaders || {});
     var capHttp = global.Capacitor && global.Capacitor.Plugins && global.Capacitor.Plugins.CapacitorHttp;
     if (capHttp && typeof capHttp.request === 'function') {
-      var reqOpts = { method: method, url: url, headers: { 'Content-Type': 'application/json' } };
+      var reqOpts = { method: method, url: url, headers: headers };
       if (bodyObj !== undefined) reqOpts.data = bodyObj;
       var cRes = await capHttp.request(reqOpts);
       var parsed = (cRes && typeof cRes.data === 'string') ? JSON.parse(cRes.data) : ((cRes && cRes.data) || {});
       return { status: Number(cRes && cRes.status) || 200, data: parsed };
     }
     if (capHttp && method === 'POST' && typeof capHttp.post === 'function') {
-      var pRes = await capHttp.post({ url: url, headers: { 'Content-Type': 'application/json' }, data: bodyObj });
+      var pRes = await capHttp.post({ url: url, headers: headers, data: bodyObj });
       var pParsed = (pRes && typeof pRes.data === 'string') ? JSON.parse(pRes.data) : ((pRes && pRes.data) || {});
       return { status: Number(pRes && pRes.status) || 200, data: pParsed };
     }
     if (capHttp && method === 'GET' && typeof capHttp.get === 'function') {
-      var gRes = await capHttp.get({ url: url, headers: { 'Content-Type': 'application/json' } });
+      var gRes = await capHttp.get({ url: url, headers: headers });
       var gParsed = (gRes && typeof gRes.data === 'string') ? JSON.parse(gRes.data) : ((gRes && gRes.data) || {});
       return { status: Number(gRes && gRes.status) || 200, data: gParsed };
     }
-    var fOpts = { method: method, headers: { 'Content-Type': 'application/json' } };
+    var fOpts = { method: method, headers: headers };
     if (bodyObj !== undefined) fOpts.body = JSON.stringify(bodyObj);
     var res = await fetch(url, fOpts);
     var data = await res.json().catch(function () { return {}; });
@@ -156,8 +204,7 @@
               /gemini/i.test(m.name) && !/embedding|imagen|veo|tts/i.test(m.name);
           })
           .map(function (m) { return String(m.name).replace(/^models\//, ''); });
-        // Rank flash models first for speed & free-tier compatibility
-        var preferred = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-2.0-flash-lite', 'gemini-2.5-pro', 'gemini-flash-latest'];
+        var preferred = ['gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-2.0-flash-lite', 'gemini-1.5-flash-latest', 'gemini-2.5-pro'];
         names.sort(function (a, b) {
           var ia = preferred.indexOf(a); if (ia === -1) ia = 999;
           var ib = preferred.indexOf(b); if (ib === -1) ib = 999;
@@ -172,10 +219,88 @@
     return [];
   }
 
-  async function callGeminiApi(parts, opts) {
+  function convertPartsToOpenAiContent(parts) {
+    if (!Array.isArray(parts)) return String(parts || '');
+    var hasImage = parts.some(function (pt) { return pt && pt.inlineData && pt.inlineData.data; });
+    if (!hasImage) {
+      return parts.map(function (pt) { return (pt && pt.text) ? pt.text : ''; }).filter(Boolean).join('\n\n');
+    }
+    var out = [];
+    for (var i = 0; i < parts.length; i++) {
+      var pt = parts[i];
+      if (!pt) continue;
+      if (pt.text) out.push({ type: 'text', text: pt.text });
+      if (pt.inlineData && pt.inlineData.data) {
+        var mime = pt.inlineData.mimeType || 'image/jpeg';
+        out.push({ type: 'image_url', image_url: { url: 'data:' + mime + ';base64,' + pt.inlineData.data } });
+      }
+    }
+    return out;
+  }
+
+  async function callOpenAiApi(parts, opts) {
     var options = opts || {};
-    var apiKey = String(options.apiKey || await resolveApiKey() || '').replace(/\s+/g, '');
-    var gate = checkOnlineAndKey(apiKey);
+    var apiKey = String(options.apiKey || await resolveApiKey('openai') || '').replace(/\s+/g, '');
+    var gate = checkOnlineAndKey(apiKey, 'openai');
+    if (!gate.ok) return gate;
+
+    var hasCapHttp = Boolean(global.Capacitor && global.Capacitor.Plugins && global.Capacitor.Plugins.CapacitorHttp);
+    if (!hasCapHttp && typeof fetch !== 'function') {
+      return { ok: false, reason: 'no_fetch', messageHi: 'नेटवर्क fetch उपलब्ध नहीं है।' };
+    }
+
+    var primaryModel = options.model || getSelectedOpenAiModel();
+    var modelsToTry = [primaryModel, 'gpt-4o-mini', 'gpt-4o', 'gpt-4.1-mini'].filter(function (m, idx, arr) {
+      return Boolean(m) && arr.indexOf(m) === idx;
+    });
+
+    var content = convertPartsToOpenAiContent(parts);
+    var lastErr = '';
+    for (var i = 0; i < modelsToTry.length; i++) {
+      var model = modelsToTry[i];
+      var body = {
+        model: model,
+        messages: [{ role: 'user', content: content }],
+        temperature: typeof options.temperature === 'number' ? options.temperature : 0.4,
+        max_tokens: options.maxOutputTokens || 1400
+      };
+      try {
+        var r = await httpJsonRequest('POST', 'https://api.openai.com/v1/chat/completions', body, {
+          'Authorization': 'Bearer ' + apiKey
+        });
+        if (r.status < 200 || r.status >= 300) {
+          var errMsg = (r.data && r.data.error && r.data.error.message) ? r.data.error.message : ('HTTP ' + r.status);
+          lastErr = errMsg;
+          if (r.status === 404 || r.status === 429 || r.status === 500 || r.status === 502 || r.status === 503 || r.status === 504) {
+            await sleepMs(350);
+            continue;
+          }
+          return { ok: false, fatal: true, reason: 'api_error', messageHi: 'ChatGPT (OpenAI) API त्रुटि (' + model + '): ' + errMsg, rawError: errMsg };
+        }
+        var text = (r.data && r.data.choices && r.data.choices[0] && r.data.choices[0].message && r.data.choices[0].message.content)
+          ? String(r.data.choices[0].message.content).trim()
+          : '';
+        if (text) {
+          setSelectedOpenAiModel(model);
+          return { ok: true, text: text, model: model, provider: 'openai' };
+        }
+        lastErr = 'Empty OpenAI response';
+      } catch (err) {
+        lastErr = (err && err.message) ? err.message : String(err);
+        return { ok: false, fatal: true, reason: 'network_error', messageHi: 'नेटवर्क त्रुटि: ' + lastErr + ' (कृपया इंटरनेट जांचें)' };
+      }
+    }
+    return {
+      ok: false,
+      reason: 'api_error',
+      messageHi: 'ChatGPT (OpenAI) API त्रुटि: ' + (lastErr || 'उत्तर प्राप्त नहीं हुआ। कृपया API Key व कोटा जांचें।')
+    };
+  }
+
+  async function callGeminiProvider(parts, opts) {
+    var options = opts || {};
+    var apiKey = String(options.apiKey || await resolveApiKey('gemini') || '').replace(/\s+/g, '');
+    var gate = checkOnlineAndKey(apiKey, 'gemini');
     if (!gate.ok) return gate;
 
     var hasCapHttp = Boolean(global.Capacitor && global.Capacitor.Plugins && global.Capacitor.Plugins.CapacitorHttp);
@@ -184,7 +309,7 @@
     }
 
     var primaryModel = options.model || getSelectedModel();
-    var initialModels = [primaryModel, 'gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-2.0-flash-lite'].filter(function (m, idx, arr) {
+    var initialModels = [primaryModel, 'gemini-2.5-flash', 'gemini-2.5-flash-lite', 'gemini-2.0-flash', 'gemini-2.0-flash-lite', 'gemini-1.5-flash-latest'].filter(function (m, idx, arr) {
       return Boolean(m) && arr.indexOf(m) === idx;
     });
 
@@ -208,6 +333,7 @@
             var errMsg = (r.data && r.data.error && r.data.error.message) ? r.data.error.message : ('HTTP ' + r.status);
             lastErr = errMsg;
             if (r.status === 404 || r.status === 429 || r.status === 500 || r.status === 502 || r.status === 503 || r.status === 504 || /not found|not supported|quota|high demand|overloaded|unavailable|try again/i.test(errMsg)) {
+              await sleepMs(350);
               continue;
             }
             return { ok: false, fatal: true, reason: 'api_error', messageHi: 'Gemini API त्रुटि (' + model + '): ' + errMsg, rawError: errMsg };
@@ -219,7 +345,7 @@
           }
           if (text) {
             setSelectedModel(model);
-            return { ok: true, text: text, model: model };
+            return { ok: true, text: text, model: model, provider: 'gemini' };
           }
           lastErr = 'Empty candidate text';
         } catch (err) {
@@ -249,9 +375,37 @@
     };
   }
 
-  async function testConnection(explicitKey) {
-    var res = await callGeminiApi([{ text: 'केवल "नमस्ते, टेकरी सरकार ज्योतिष AI तैयार है।" लिखें।' }], {
+  async function callAiApi(parts, opts) {
+    var options = opts || {};
+    var explicitKey = String(options.apiKey || '').trim();
+    var provider = options.provider || '';
+    if (!provider && explicitKey) {
+      provider = explicitKey.indexOf('sk-') === 0 ? 'openai' : 'gemini';
+    }
+    if (!provider) {
+      provider = getActiveProvider();
+      var kActive = await resolveApiKey(provider);
+      if (!kActive) {
+        var alt = provider === 'openai' ? 'gemini' : 'openai';
+        var kAlt = await resolveApiKey(alt);
+        if (kAlt) provider = alt;
+      }
+    }
+    if (provider === 'openai' || provider === 'chatgpt') {
+      return callOpenAiApi(parts, options);
+    }
+    return callGeminiProvider(parts, options);
+  }
+
+  async function callGeminiApi(parts, opts) {
+    return callAiApi(parts, opts);
+  }
+
+  async function testConnection(explicitKey, provider) {
+    var prov = provider || (explicitKey && String(explicitKey).trim().indexOf('sk-') === 0 ? 'openai' : getActiveProvider());
+    var res = await callAiApi([{ text: 'केवल "नमस्ते, टेकरी सरकार ज्योतिष AI तैयार है।" लिखें।' }], {
       apiKey: explicitKey,
+      provider: prov,
       maxOutputTokens: 60
     });
     return res;
@@ -412,7 +566,11 @@
     resolveApiKey: resolveApiKey,
     checkOnlineAndKey: checkOnlineAndKey,
     buildCompactChartSummary: buildCompactChartSummary,
+    callAiApi: callAiApi,
+    callOpenAiApi: callOpenAiApi,
     callGeminiApi: callGeminiApi,
+    getActiveProvider: getActiveProvider,
+    setActiveProvider: setActiveProvider,
     testConnection: testConnection,
     askKundliQuestion: askKundliQuestion,
     generate3ToneFaladesh: generate3ToneFaladesh,

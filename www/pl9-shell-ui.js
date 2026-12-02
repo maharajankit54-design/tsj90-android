@@ -219,16 +219,11 @@
 
   var CLASSIC_TOOLBAR = [
     { id: 'worksheet_selector', label: 'Worksheet Selector', labelHi: 'वर्कशीट (F5)', icon: '⊞', shortcut: 'F5',     action: 'windows:selector_f5',  tooltip: 'Open F5 Worksheet Selector' },
-    { id: 'tsj_options',        label: 'Options',            labelHi: '⚙️ विकल्प',     icon: '⚙', shortcut: 'Alt+O',  action: 'tsj:toggle_options',   tooltip: 'समय संशोधन, चार्ट विकल्प व गोचर' },
-    { id: 'prashna',            label: 'Prashna',            labelHi: 'प्रश्न',        icon: '?', shortcut: 'F6',     action: 'charts:prashna',       tooltip: 'Open Prashna (Horary) Chart' },
-    { id: 'transits',           label: 'Transits',           labelHi: 'गोचर',          icon: '☉', shortcut: 'F8',     action: 'tools:transits',       tooltip: 'Gochar & Transit Wheels' },
-    { id: 'kp',                 label: 'KP',                 labelHi: 'केपी',          icon: '✦',  shortcut: 'F7',    action: 'charts:kp_prashna',    tooltip: 'KP Horary & Sub-Lord Analysis' },
-    { id: 'notes',              label: 'Notes',              labelHi: 'टिप्पणी',       icon: '▤', shortcut: '',       action: 'edit:notes',           tooltip: 'Open Consultation Notes' },
-    { id: 'favorites',          label: 'Favorites',          labelHi: 'पसंदीदा',       icon: '★', shortcut: 'Alt+F',  action: 'windows:favorites',    tooltip: 'Favorite Worksheets' },
+    { id: 'tsj_options',        label: 'Options',            labelHi: 'विकल्प',        icon: '⚙', shortcut: 'Alt+O',  action: 'tsj:toggle_options',   tooltip: 'समय संशोधन, चार्ट विकल्प व गोचर' },
     { id: 'refresh',            label: 'Refresh',            labelHi: 'ताज़ा करें',    icon: '↻', shortcut: 'Ctrl+R', action: 'worksheet:refresh',    tooltip: 'Recalculate & Refresh Active Worksheet' },
     { id: 'swap_chart',         label: 'Swap Chart',         labelHi: 'कुंडली बदलें', icon: '⇄', shortcut: '',       action: 'charts:swap',          tooltip: 'Swap Primary / Secondary Chart' },
-    { id: 'print',              label: 'Print',              labelHi: 'प्रिंट',        icon: '⎙', shortcut: 'Ctrl+P', action: 'print:worksheet',      tooltip: 'Print Worksheet or Export PDF' },
-    { id: 'exit_pl_mode',       label: 'Exit TSJ 9.0 Mode',       labelHi: 'बाहर निकलें',  icon: '⏻', shortcut: 'Alt+X',  action: 'file:exit_pl_mode',    tooltip: 'Return to Shreeji Mode' }
+    { id: 'print',              label: 'Print',              labelHi: 'प्रिंट / PDF',  icon: '⎙', shortcut: 'Ctrl+P', action: 'print:worksheet',      tooltip: 'Print Worksheet or Export PDF' },
+    { id: 'exit_pl_mode',       label: 'Exit TSJ 9.0',       labelHi: 'Shreeji लौटें', icon: '⏻', shortcut: 'Alt+X',  action: 'file:exit_pl_mode',    tooltip: 'Return to Shreeji Mode' }
   ];
 
   /* Default catalogs used when Pl9WorksheetEngine is not yet attached */
@@ -462,14 +457,7 @@
         '</button>'
       );
     }
-    var curLangBtn = (global && global.TsjI18n && global.TsjI18n.getLang) ? global.TsjI18n.getLang() : 'en';
-    var langBadge = curLangBtn === 'hi' ? 'EN / हिंदी' : 'हिंदी / EN';
-    parts.push(
-      '<button type="button" class="pl9-tb-btn tsj-lang-toggle-btn" data-tsj-lang-toggle="true" data-pl9-action="options:toggle_language" title="Switch Hindi / English UI" aria-label="Switch Hindi / English UI">' +
-        '<span class="pl9-tb-icon" aria-hidden="true">🌐</span>' +
-        '<span class="pl9-tb-label">' + esc(langBadge) + '</span>' +
-      '</button>'
-    );
+
     parts.push('</div>');
     return parts.join('');
   }

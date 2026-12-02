@@ -4673,6 +4673,18 @@ function syncDualWorkspaceMode(forcedMode) {
   }
   if (!pageRoot || !pl9Host) return;
   if (mode === 'pl9') {
+    if (!state.activeChartRecord && window.astroAPI?.listCharts) {
+      window.astroAPI.listCharts().then(async (list) => {
+        if (Array.isArray(list) && list.length && !state.activeChartRecord) {
+          const full = await window.astroAPI.getChart({ chartId: list[0].id });
+          if (full && full.chart) {
+            state.activeChartId = full.id;
+            state.activeChartRecord = full;
+            try { window.Pl9DualBridge?.mount?.(pl9Host, buildPl9BridgeContext()); } catch (_) {}
+          }
+        }
+      }).catch(() => {});
+    }
     pageRoot.style.display = 'none';
     pl9Host.style.display = 'block';
     let rec = state.activeChartRecord || (state.charts || []).find(c => c.id === state.activeChartId) || (state.charts || [])[0] || null;
