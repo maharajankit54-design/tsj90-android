@@ -1530,7 +1530,14 @@
             notify('Desktop restore API unavailable in this environment.', true);
             return;
           }
-          if (typeof confirm === 'function' && !confirm(isHindi(draft.language) ? 'क्या आप चयनित बैकअप डेटाबेस रिस्टोर करना चाहते हैं?' : 'Restore selected backup database?')) {
+          var okRestore = true;
+          var msgRestore = isHindi(draft.language) ? 'क्या आप चयनित बैकअप डेटाबेस रिस्टोर करना चाहते हैं?' : 'Restore selected backup database?';
+          if (typeof window !== 'undefined' && typeof window.tsjConfirmDialog === 'function') {
+            okRestore = await window.tsjConfirmDialog(msgRestore, isHindi(draft.language) ? 'बैकअप रिस्टोर' : 'Restore Backup');
+          } else if (typeof confirm === 'function') {
+            okRestore = confirm(msgRestore);
+          }
+          if (!okRestore) {
             return;
           }
           try {
@@ -1652,7 +1659,21 @@
             var jsonStr = JSON.stringify(payload, null, 2);
             var dateTag = new Date().toISOString().slice(0, 10);
             var fileName = 'tsj9-clients-backup-' + dateTag + '.json';
-            if (typeof Blob === 'function' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function' && typeof document !== 'undefined') {
+            var handledNative = false;
+            try {
+              var capObj = typeof window !== 'undefined' ? window.Capacitor : null;
+              var capFs = capObj && capObj.Plugins && capObj.Plugins.Filesystem;
+              var capSh = capObj && capObj.Plugins && capObj.Plugins.Share;
+              if (capFs && capSh && typeof capFs.writeFile === 'function' && typeof capSh.share === 'function') {
+                handledNative = true;
+                Promise.resolve().then(async function () {
+                  await capFs.writeFile({ path: fileName, data: jsonStr, directory: 'CACHE', encoding: 'utf8' });
+                  var u = await capFs.getUri({ path: fileName, directory: 'CACHE' });
+                  if (u && u.uri) await capSh.share({ title: fileName, files: [u.uri], dialogTitle: fileName });
+                }).catch(function () {});
+              }
+            } catch (_) {}
+            if (!handledNative && typeof Blob === 'function' && typeof URL !== 'undefined' && typeof URL.createObjectURL === 'function' && typeof document !== 'undefined') {
               var blob = new Blob([jsonStr], { type: 'application/json;charset=utf-8' });
               var blobUrl = URL.createObjectURL(blob);
               var link = document.createElement('a');

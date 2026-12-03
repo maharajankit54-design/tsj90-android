@@ -1,3 +1,35 @@
+
+window.tsjConfirmDialog = function tsjConfirmDialog(message, title) {
+  return new Promise((resolve) => {
+    if (typeof document === 'undefined' || !document.body) {
+      resolve(typeof window !== 'undefined' && typeof window.confirm === 'function' ? window.confirm(message) : true);
+      return;
+    }
+    const overlay = document.createElement('div');
+    overlay.style.cssText = 'position:fixed;inset:0;z-index:999999;background:rgba(28,18,12,0.56);display:flex;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(2px);';
+    const card = document.createElement('div');
+    card.style.cssText = 'width:100%;max-width:360px;background:#FFFBF4;border:1.5px solid #D4AF37;border-radius:16px;padding:18px;box-shadow:0 18px 40px rgba(0,0,0,0.28);color:#2B1E14;font-family:inherit;';
+    card.innerHTML = `
+      <div style="font-size:15px;font-weight:800;color:#7A1E1E;margin-bottom:8px;">ॐ ${String(title || 'पुष्टि करें').replace(/[<>&]/g, '')}</div>
+      <div style="font-size:13.5px;line-height:1.5;color:#4A3728;margin-bottom:16px;">${String(message || '').replace(/[<>&]/g, s => ({'<':'&lt;','>':'&gt;','&':'&amp;'}[s]))}</div>
+      <div style="display:flex;gap:10px;justify-content:flex-end;">
+        <button type="button" data-tsj-dlg="cancel" style="padding:9px 14px;border-radius:10px;border:1px solid #D8C7AF;background:#F6EFE2;color:#4A3728;font-weight:700;cursor:pointer;">रद्द करें</button>
+        <button type="button" data-tsj-dlg="ok" style="padding:9px 16px;border-radius:10px;border:none;background:linear-gradient(135deg,#7A1E1E,#B8541A);color:#fff;font-weight:700;cursor:pointer;">हाँ, आगे बढ़ें</button>
+      </div>
+    `;
+    overlay.appendChild(card);
+    document.body.appendChild(overlay);
+    const done = (val) => {
+      try { overlay.remove(); } catch (_) {}
+      resolve(val);
+    };
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay || e.target.closest('[data-tsj-dlg="cancel"]')) done(false);
+      else if (e.target.closest('[data-tsj-dlg="ok"]')) done(true);
+    });
+  });
+};
+
 'use strict';
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -902,6 +934,54 @@ async function renderDashboard(page) {
       </section>`
     : '';
 
+  let livePanchangHomeHtml = '';
+  try {
+    const pmEng = window.TsjPanchangMuhurtaEngine;
+    if (pmEng && typeof pmEng.calculateDailyPanchang === 'function') {
+      const now = new Date();
+      const pad2 = (n) => String(n).padStart(2, '0');
+      const todayIso = `${now.getFullYear()}-${pad2(now.getMonth() + 1)}-${pad2(now.getDate())}`;
+      const pNow = pmEng.calculateDailyPanchang({ dateStr: todayIso, cityName: 'गुना', lat: 24.6465, lon: 77.3113, tzOffset: 5.5 });
+      if (pNow && pNow.tithi && pNow.nakshatra) {
+        const curMin = now.getHours() * 60 + now.getMinutes();
+        const allSlots = []
+          .concat((pNow.choghadiya && Array.isArray(pNow.choghadiya.day)) ? pNow.choghadiya.day : [])
+          .concat((pNow.choghadiya && Array.isArray(pNow.choghadiya.night)) ? pNow.choghadiya.night : []);
+        let activeCho = null;
+        for (let i = 0; i < allSlots.length; i++) {
+          const sl = allSlots[i];
+          const s = Number(sl.startMin), e = Number(sl.endMin);
+          if (Number.isFinite(s) && Number.isFinite(e)) {
+            if (e >= s && curMin >= s && curMin < e) { activeCho = sl; break; }
+            if (e < s && (curMin >= s || curMin < e)) { activeCho = sl; break; }
+          }
+        }
+        let remMinText = '';
+        if (activeCho) {
+          const e = Number(activeCho.endMin);
+          const rem = e >= curMin ? (e - curMin) : (1440 - curMin + e);
+          const hrs = Math.floor(rem / 60), mins = rem % 60;
+          remMinText = hrs > 0 ? `${hrs} घंटे ${mins} मिनट शेष` : `${mins} मिनट शेष`;
+        }
+        const choTone = activeCho && (activeCho.quality === 'शुभ' || activeCho.quality === 'उत्तम' || activeCho.isShubh) ? 'background:#EAF7E1;color:#2F6E1E;border:1px solid #66AC47;' : 'background:#FFF1DF;color:#9A3412;border:1px solid #E59849;';
+        livePanchangHomeHtml = `
+          <section style="margin-bottom:12px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#FFFDF7,#FAF2E1);border:1px solid #DFC79F;box-shadow:0 4px 12px rgba(122,30,30,0.06);">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px;">
+              <strong style="font-size:13.5px;color:#7A1E1E;">☸ आज का लाइव पंचांग · ${esc(pNow.vara?.nameHi || '')}</strong>
+              <button type="button" class="button small" data-go="panchang" style="padding:4px 10px;font-size:11.5px;">पंचांग व 24 मुहूर्त →</button>
+            </div>
+            <div style="font-size:12.5px;color:#3E2C1E;line-height:1.5;margin-bottom:8px;">
+              <strong>तिथि:</strong> ${esc(pNow.tithi.fullNameHi || '—')} · <strong>नक्षत्र:</strong> ${esc(pNow.nakshatra.nameHi || '—')} · <strong>योग:</strong> ${esc(pNow.yoga?.nameHi || '—')}
+            </div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;">
+              ${activeCho ? `<span style="font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;${choTone}">⏱ अभी: ${esc(activeCho.nameHi || activeCho.name || '')} चौघड़िया (${esc(activeCho.window || '')}${remMinText ? ' · ' + remMinText : ''})</span>` : ''}
+              ${pNow.inauspicious?.rahukaal?.window ? `<span style="font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:#FEE2E2;color:#991B1B;border:1px solid #FCA5A5;">⚠ राहुकाल: ${esc(pNow.inauspicious.rahukaal.window)}</span>` : ''}
+            </div>
+          </section>`;
+      }
+    }
+  } catch (_) {}
+
   const activeRec = state.activeChartRecord;
   const activeMiniHtml = activeRec && activeRec.chart
     ? `<section class="tsj-active-chart-mini">
@@ -935,13 +1015,13 @@ async function renderDashboard(page) {
     { page: 'new-kundli', icon: '✦', title: 'नवीन कुण्डली', sub: '10 सेकंड में जन्म कुंडली' },
     { page: 'clients', icon: '📂', title: 'कुण्डली खोलें', sub: 'सेव जातक व स्मार्ट पेस्ट' },
     { page: 'panchang', icon: '☸', title: 'दैनिक पञ्चाङ्ग', sub: 'तिथि, नक्षत्र, राहुकाल, चौघड़िया' },
-    { page: 'muhurat-finder', icon: '🗓️', title: 'मुहूर्त फाइंडर', sub: 'विवाह, वाहन, गृह प्रवेश (891 शहर)' },
+    { page: 'muhurat-finder', icon: '🗓️', title: '24 शास्त्रीय मुहूर्त', sub: 'विवाह, गृह प्रवेश, व्यापार, संस्कार' },
     { page: 'matching', icon: '♡', title: 'कुण्डली मिलान', sub: 'अष्टकूट गुण व मंगल दोष' },
     { page: 'prashna', icon: '❓', title: 'प्रश्न कुण्डली', sub: 'तत्काल 1–108 प्रश्न फल' },
     { page: 'upay', icon: '🪷', title: 'उपायों का उपाय (21-दिन)', sub: 'सरल वैदिक व 21-दिन ट्रैकर' },
     { page: 'vastu', icon: '🧭', title: 'वास्तु शास्त्र', sub: '16 दिशा व कम्पास ऑडिट' },
     { page: 'lalkitab', icon: '📕', title: 'लाल किताब व वर्षफल', sub: 'ग्रह दोष व वार्षिक टोटके' },
-    { page: 'numerology', icon: '🔢', title: 'अंक ज्योतिष (Lo-Shu)', sub: 'मूलांक, भाग्यांक व ग्रिड' },
+    { page: 'numerology', icon: '🔢', title: 'अंक ज्योतिष व दशा', sub: 'MD/AD/PD, वैदिक, लो-शू व नाम' },
     { page: 'whatsapp-card', icon: '📲', title: 'WhatsApp व स्टेटस कार्ड', sub: '1-टैप फलादेश व 9:16 पंचांग' },
     { page: 'backup', icon: '💾', title: 'बैकअप व ब्रांडिंग', sub: 'JSON बैकअप व मेरी ब्रांडिंग' }
   ];
@@ -987,7 +1067,8 @@ async function renderDashboard(page) {
       <input id="dashQuickSearchInput" type="search" placeholder="जातक का नाम, शहर या विषय खोजें…" value="${esc(state.search || '')}">
       <button type="submit" class="button small button-primary">खोजें</button>
     </form>
-    ${activeMiniHtml}
+    ${livePanchangHomeHtml}
+      ${activeMiniHtml}
     ${backupBannerHtml}
     ${drikGridHtml}
     <section class="stats-grid">
@@ -1580,7 +1661,7 @@ async function renderNewKundli(page) {
         let rec = allCharts.find(x => String(x.id) === String(cid));
         if (window.TsjClientEditModal?.openDeleteConfirmModal && rec) {
           window.TsjClientEditModal.openDeleteConfirmModal(rec, { api: window.astroAPI, onDeleted: () => renderNewKundli(page) });
-        } else if (rec && window.confirm(`क्या आप "${rec.display_name || 'इस कुंडली'}" को हटाना चाहते हैं?`)) {
+        } else if (rec && await window.tsjConfirmDialog(`क्या आप "${rec.display_name || 'इस कुंडली'}" को हटाना चाहते हैं?`, 'कुंडली हटाएँ')) {
           try {
             await window.astroAPI.deleteChart({ chartId: rec.id, clientId: rec.client_id });
             toast('कुंडली हटा दी गई।');
@@ -1965,8 +2046,24 @@ async function renderWorkspace(page) {
     }
     if (renderToken !== asyncTokens.workspaceRender || state.activeChartId !== rec.id) return;
 
-    const triggerBlobDownload = (content, filename, mime) => {
+    const triggerBlobDownload = async (content, filename, mime) => {
       try {
+        const textVal = typeof content === 'string' ? content : String(content || '');
+        if (window.TSJAndroidBridge && typeof window.TSJAndroidBridge.saveTextFile === 'function') {
+          const ok = await window.TSJAndroidBridge.saveTextFile(filename, textVal, mime || 'text/plain;charset=utf-8');
+          if (ok) return;
+        }
+        const cap = window.Capacitor;
+        const fs = cap && cap.Plugins && cap.Plugins.Filesystem;
+        const sh = cap && cap.Plugins && cap.Plugins.Share;
+        if (fs && sh && typeof fs.writeFile === 'function' && typeof sh.share === 'function') {
+          await fs.writeFile({ path: filename, data: textVal, directory: 'CACHE', encoding: 'utf8' });
+          const uriRes = await fs.getUri({ path: filename, directory: 'CACHE' });
+          if (uriRes && uriRes.uri) {
+            await sh.share({ title: filename, files: [uriRes.uri], dialogTitle: filename });
+            return;
+          }
+        }
         const blob = new Blob([content], { type: mime });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');
@@ -3454,7 +3551,7 @@ async function renderConsultations(page) {
   });
   $$('[data-delete-consult]').forEach(btn => {
     btn.addEventListener('click', async () => {
-      if (!confirm('क्या यह परामर्श रिकॉर्ड हटाना है?')) return;
+      if (!(await window.tsjConfirmDialog('क्या यह परामर्श रिकॉर्ड हटाना है?', 'परामर्श हटाएँ'))) return;
       try {
         await window.astroAPI.deleteConsultation(btn.dataset.deleteConsult);
         toast('रिकॉर्ड हटाया गया।');
@@ -4032,7 +4129,7 @@ async function renderSettings(page) {
     } catch (err) { showError(err); }
   });
   $('#exportBackup').addEventListener('click', async () => { try { const r = await window.astroAPI.exportBackup(); if (r && !r.canceled) { try { localStorage.setItem('tsj_last_backup_at', new Date().toISOString()); } catch (_) {} toast(t('backupDone')); } } catch (err) { showError(err); } });
-  $('#restoreBackup').addEventListener('click', async () => { if (!confirm(t('restoreConfirm'))) return; try { const r = await window.astroAPI.restoreBackup(); if (r.restored) { toast(t('restoreDone')); await renderSettings(page); } } catch (err) { showError(err); } });
+  $('#restoreBackup').addEventListener('click', async () => { if (!(await window.tsjConfirmDialog(t('restoreConfirm'), 'बैकअप रीस्टोर'))) return; try { const r = await window.astroAPI.restoreBackup(); if (r.restored) { toast(t('restoreDone')); await renderSettings(page); } } catch (err) { showError(err); } });
   $('#verifyDbIntegrityBtn')?.addEventListener('click', async () => { try { const r = await window.astroAPI.verifyDbIntegrity(); toast(r?.ok ? 'डेटाबेस Integrity Check: 100% सुरक्षित (OK)' : 'चेतावनी: ' + JSON.stringify(r), !r?.ok); } catch (err) { showError(err); } });
   $('#saveAppPinBtn')?.addEventListener('click', async () => { const p = $('#setAppPinInput')?.value?.trim(); if (!p || p.length < 4) { toast('कम से कम 4 अंकों का PIN दर्ज करें।', true); return; } const r = await window.astroAPI.setAppPin(p); if (r?.error) showError(r.error); else { $('#setAppPinInput').value = ''; toast('ऐप PIN सफलतापूर्वक सेव हो गया।'); } });
   $('#clearAppPinBtn')?.addEventListener('click', async () => { await window.astroAPI.clearAppPin(); toast('ऐप PIN हटा दिया गया।'); });
@@ -4159,7 +4256,7 @@ $('#pageContainer').addEventListener('click', async e => {
   }
   const delChartBtn = e.target.closest('[data-delete-chart]');
   if (delChartBtn) {
-    if (!confirm('क्या यह कुंडली रिकॉर्ड हटाना है?')) return;
+    if (!(await window.tsjConfirmDialog('क्या यह कुंडली रिकॉर्ड हटाना है?', 'कुंडली हटाएँ'))) return;
     try {
       const cid = delChartBtn.dataset.deleteChart;
       const r = await window.astroAPI.deleteChart({ chartId: cid });
@@ -4183,7 +4280,7 @@ $('#pageContainer').addEventListener('click', async e => {
   if (edit) { const client = state.clients.find(c => c.id === edit.dataset.editClient); if (client) openClientDialog(client); return; }
   const archive = e.target.closest('[data-archive-client]');
   if (archive) {
-    if (!confirm(t('confirmArchive'))) return;
+    if (!(await window.tsjConfirmDialog(t('confirmArchive'), 'आर्काइव पुष्टि'))) return;
     try { await window.astroAPI.archiveClient(archive.dataset.archiveClient); toast(t('archived')); await renderClients($('#pageContainer')); } catch (err) { showError(err); }
   }
 });
@@ -4940,8 +5037,12 @@ async function renderVerifiedFaladesh3Page(page) {
         await window.astroAPI.generateReportPdf({ html: cleanHtml, defaultFileName: fn });
       }
     });
-    document.getElementById('cleanFaladeshWaBtn')?.addEventListener('click', () => {
+    document.getElementById('cleanFaladeshWaBtn')?.addEventListener('click', async () => {
       const msg = '🕉️ *टेकरी सरकार ज्योतिष — संपूर्ण फलादेश*\nजातक: ' + (rec.display_name || '') + '\nलग्न: ' + lagnaHi + ' | राशि: ' + rashiHi + ' | नक्षत्र: ' + nakHi + '\nवर्तमान दशा: ' + (curMd ? (curMd.lordHi || curMd.lordCode || '') : '');
+      const capShare = window.Capacitor?.Plugins?.Share;
+      if (capShare && typeof capShare.share === 'function') {
+        try { await capShare.share({ title: 'संपूर्ण फलादेश', text: msg, dialogTitle: 'WhatsApp या अन्य ऐप पर शेयर करें' }); return; } catch (_) {}
+      }
       if (typeof window.open === 'function') window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank');
     });
     return;

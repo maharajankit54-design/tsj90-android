@@ -1241,3 +1241,37 @@ canvas {
     display: none !important;
   }
 }
+
+/* === Uniform Professional Mobile Polish (TSJ 9.0) === */
+@media (max-width: 768px) {
+  .tsj-drik-grid {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+  .tsj-drik-card {
+    border-radius: 12px !important;
+    padding: 11px 10px !important;
+    min-height: 68px !important;
+    box-shadow: 0 2px 8px rgba(122, 30, 30, 0.05) !important;
+  }
+  .surface-card,
+  .studio-panel,
+  .tsj-pm-card,
+  .tsj-num-card {
+    border-radius: 12px !important;
+    max-width: 100% !important;
+  }
+  .button,
+  .tsj-pm-btn {
+    min-height: 36px;
+    border-radius: 10px !important;
+  }
+  .table-wrap,
+  .sjk-ws-table-wrap,
+  .tsj-pl-dasha-list {
+    max-width: 100% !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+}

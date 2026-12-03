@@ -447,27 +447,56 @@
     }
 
     if (panelId === 'dasha') {
-      const { mds, curMdIdx, md, ad, pd, birthUtc } = resolveDashaSafe(chart, nowMs);
+      const { md, ad, pd } = resolveDashaSafe(chart, nowMs);
       const tNotes = global.SjkPkmWorkflow?.getTimelineNotes?.(rec.id) || [];
-      const activeMdIdx = Number.isInteger(wsState.expandedMdIdx) ? wsState.expandedMdIdx : curMdIdx;
-      const activeAdKey = wsState.expandedAdKey || (md && ad ? `${curMdIdx}:${ad.lordCode}` : '');
       const curLbl = [md?.lordHi, ad?.lordHi, pd?.lordHi].filter(Boolean).join(' → ');
-      const dashaHtml = mds.length ? `<div class="sjk-ws-dasha-box">${mds.map((m, idx) => {
-        const isCurMd = idx === curMdIdx;
-        const isOpenMd = idx === activeMdIdx;
-        let adsHtml = '';
-        if (isOpenMd && Array.isArray(m.antardashas)) {
-          adsHtml = `<div class="sjk-ws-ad-list">${m.antardashas.map(a => {
-            const adKey = `${idx}:${a.lordCode}`;
-            const isCurAd = isCurMd && ad && a.lordCode === ad.lordCode;
-            const isOpenAd = adKey === activeAdKey;
-            const pds = isOpenAd ? calcPdSafe(a.lordCode, a.rawStartUtc || a.startUtc, a.endUtc, birthUtc) : [];
-            const pdsHtml = pds.length ? `<div class="sjk-ws-pd-list">${pds.map(p => `<div class="sjk-ws-pd-row ${isCurAd && pd && p.lordCode === pd.lordCode ? 'is-current' : ''}"><span>${esc(p.lordHi || p.lordCode)}</span><span>${esc(fmtDateShort(p.startUtc))} – ${esc(fmtDateShort(p.endUtc))}</span></div>`).join('')}</div>` : '';
-            return `<div class="sjk-ws-ad-wrap"><button type="button" class="sjk-ws-ad-row ${isCurAd ? 'is-current' : ''}" data-sjk-ad="${esc(adKey)}"><span>${isOpenAd ? '▾' : '▸'} ${esc(m.lordShortHi || m.lordCode)}/${esc(a.lordHi || a.lordCode)}</span><span>${esc(fmtDateShort(a.startUtc))} – ${esc(fmtDateShort(a.endUtc))}</span></button>${pdsHtml}</div>`;
-          }).join('')}</div>`;
+      const pcv = global.TsjParasharaClassicView;
+      let dashaHtml = '';
+      if (pcv && typeof pcv.normalizeChart === 'function' && typeof pcv.getDashaViewRows === 'function') {
+        if (!wsState.plDasha) {
+          wsState.plDasha = { dashaSystem: 'vimshottari', dashaLevel: 'MD', dashaMdIdx: 0, dashaAdIdx: 0, dashaPdIdx: 0, dashaSdIdx: 0, dashaFilterByMd: false, dashaOffset: 0, selectedDashaRowIdx: 0 };
         }
-        return `<div class="sjk-ws-md-wrap"><button type="button" class="sjk-ws-md-row ${isCurMd ? 'is-current' : ''}" data-sjk-md="${idx}"><span><strong>${isOpenMd ? '▾' : '▸'} ${esc(m.lordHi || m.lordCode)}</strong>${isCurMd ? ' <em class="sjk-ws-badge">सक्रिय</em>' : ''}</span><span>${esc(fmtDateShort(m.startUtc))} – ${esc(fmtDateShort(m.endUtc))}</span></button>${adsHtml}</div>`;
-      }).join('')}</div>` : '<div class="sjk-ws-empty">दशा डेटा उपलब्ध नहीं।</div>';
+        const norm = pcv.normalizeChart(chart);
+        const ds = wsState.plDasha;
+        const dashaView = pcv.getDashaViewRows(norm, ds);
+        const dashaSysOptionsHtml = [
+          { id: 'vimshottari', label: 'विंशोत्तरी (5-स्तरीय)' },
+          { id: 'yogini',      label: 'योगिनी' },
+          { id: 'chara',       label: 'चर दशा' }
+        ].map(d => `<option value="${d.id}"${ds.dashaSystem === d.id ? ' selected' : ''}>${esc(d.label)}</option>`).join('');
+        const dashaRowsHtml = (dashaView.visibleRows || []).map(row => {
+          let cls = 'tsj-pl-dasha-row';
+          if (row.idx === ds.selectedDashaRowIdx) cls += ' is-selected';
+          if (row.isCurrent) cls += ' is-current';
+          return `<tr class="${cls}" data-sjk-pl-dasha="row" data-row-idx="${row.idx}" data-md-idx="${row.mdIdx !== undefined ? row.mdIdx : row.idx}" data-ad-idx="${row.adIdx !== undefined ? row.adIdx : 0}" data-pd-idx="${row.pdIdx !== undefined ? row.pdIdx : 0}" data-sd-idx="${row.sdIdx !== undefined ? row.sdIdx : 0}">` +
+            `<td class="tsj-pl-dasha-code">${row.codeHtml}</td>` +
+            `<td class="tsj-pl-dasha-day">${esc(pcv.getWeekdayHi(row.date))}</td>` +
+            `<td class="tsj-pl-dasha-date">${esc(pcv.formatDateDDMMYYYY(row.date))}</td>` +
+          `</tr>`;
+        }).join('');
+        const canZoomIn = ds.dashaSystem === 'vimshottari' ? (dashaView.level !== 'PrD') : (dashaView.level === 'MD');
+        dashaHtml = `
+          <div class="tsj-pl-pane" style="border:1px solid var(--tsj-pl-border-soft,#C4B89E);border-radius:8px;overflow:hidden;margin-bottom:8px;background:var(--tsj-pl-parchment,#FAF5E8);">
+            <div class="tsj-pl-dasha-subbar" style="display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;padding:6px 8px;background:var(--tsj-pl-parchment-alt,#F4ECDA);border-bottom:1px solid var(--tsj-pl-border-soft,#C4B89E);">
+              <span class="tsj-pl-dasha-crumb" style="font-weight:700;font-size:12px;">${esc(dashaView.breadcrumb)}</span>
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <div class="tsj-pl-blue-pills">
+                  <button type="button" class="tsj-pl-pill-btn" data-sjk-pl-dasha="zoom-out" title="ऊपर के स्तर पर जाएँ"${dashaView.level === 'MD' ? ' disabled' : ''}>−</button>
+                  <button type="button" class="tsj-pl-pill-btn" data-sjk-pl-dasha="zoom-in" title="अंदर के स्तर पर जाएँ"${!canZoomIn ? ' disabled' : ''}>+</button>
+                  <button type="button" class="tsj-pl-pill-btn" data-sjk-pl-dasha="up" title="पिछली दशाएँ"${dashaView.offset <= 0 ? ' disabled' : ''}>▲</button>
+                  <button type="button" class="tsj-pl-pill-btn" data-sjk-pl-dasha="down" title="अगली दशाएँ"${dashaView.offset >= dashaView.maxOffset ? ' disabled' : ''}>▼</button>
+                </div>
+                <select class="tsj-pl-select" data-sjk-pl-dasha-sys aria-label="दशा प्रणाली">${dashaSysOptionsHtml}</select>
+              </div>
+            </div>
+            <div class="tsj-pl-dasha-list" style="max-height:290px;overflow-y:auto;">
+              <table class="tsj-pl-dasha-table" style="width:100%;"><tbody>${dashaRowsHtml}</tbody></table>
+            </div>
+            <div style="font-size:11px;color:#5C5044;padding:4px 8px;border-top:1px dashed #d4bfa0;">💡 किसी दशा पंक्ति पर 2 बार टैप करें या <strong>+</strong> दबाएँ (MD → AD → PD → SD → PrD)</div>
+          </div>`;
+      } else {
+        dashaHtml = '<div class="sjk-ws-empty">दशा डेटा उपलब्ध नहीं।</div>';
+      }
 
       return `<div class="sjk-ws-subbar"><strong>सक्रिय:</strong> <span class="sjk-ws-pill ok">${esc(curLbl || '—')}</span></div>${dashaHtml}
         <div class="sjk-ws-timeline-box">
@@ -484,6 +513,19 @@
     if (panelId === 'bala') {
       const sb = chart?.shadbala?.planets || chart?.shadbala || null;
       const bhavas = global.SjkAstroAnalysis?.analyze12Bhavas?.(chart) || [];
+      const pcv = global.TsjParasharaClassicView;
+      let svgHtml = '';
+      if (pcv && typeof pcv.normalizeChart === 'function' && typeof pcv.getShadbalaRatios === 'function' && typeof pcv.renderShadbalaChartSvg === 'function') {
+        const norm = pcv.normalizeChart(chart);
+        const ratios = pcv.getShadbalaRatios(norm);
+        svgHtml = `<div class="tsj-pl-pane" style="border:1px solid var(--tsj-pl-border-soft,#C4B89E);border-radius:8px;overflow:hidden;margin-bottom:8px;padding:6px;background:var(--tsj-pl-parchment,#FAF5E8);">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:4px;font-size:12px;font-weight:700;color:#2F6E1E;">
+            <span>📊 षड्बल तुलना ग्राफ़ (TSJ 9.0 दृश्य)</span>
+            <span style="font-size:11px;color:#5C5044;">हरा ≥ 1.00 रूपा · लाल &lt; 1.00</span>
+          </div>
+          ${pcv.renderShadbalaChartSvg(ratios)}
+        </div>`;
+      }
       const sbRows = sb ? PLANET_CODES_7.map(code => {
         const it = sb[code]; if (!it) return '';
         const rupas = Number.isFinite(Number(it.totalRupas)) ? Number(it.totalRupas).toFixed(2) : (Number.isFinite(Number(it.rupas)) ? Number(it.rupas).toFixed(2) : '—');
@@ -492,7 +534,7 @@
         return `<tr><td><strong>${esc(PLANET_META[code].nameHi)}</strong></td><td>${esc(rupas)}</td><td><span class="sjk-ws-pill ${strong ? 'ok' : 'warn'}">${esc(pct)}</span></td><td>${it.rank ? '#' + it.rank : '—'}</td></tr>`;
       }).filter(Boolean).join('') : '';
       const savChips = bhavas.map(b => `<span class="sjk-ws-sav-chip ${(b.savBindus || 0) >= 28 ? 'ok' : ''}" data-sjk-inspect-house="${b.house}">H${b.house}: <strong>${b.savBindus != null ? b.savBindus : '—'}</strong></span>`).join('');
-      return `<div class="sjk-ws-table-wrap"><table class="sjk-ws-table"><thead><tr><th>ग्रह (षड्बल)</th><th>रूपा</th><th>बल %</th><th>रैंक</th></tr></thead><tbody>${sbRows || '<tr><td colspan="4">षड्बल अनुपलब्ध</td></tr>'}</tbody></table></div>
+      return `${svgHtml}<div class="sjk-ws-table-wrap"><table class="sjk-ws-table"><thead><tr><th>ग्रह (षड्बल)</th><th>रूपा</th><th>बल %</th><th>रैंक</th></tr></thead><tbody>${sbRows || '<tr><td colspan="4">षड्बल अनुपलब्ध</td></tr>'}</tbody></table></div>
         <div class="sjk-ws-sav-wrap"><div class="sjk-ws-subhead">सर्वाष्टकवर्ग (SAV बिंदु):</div><div class="sjk-ws-sav-grid">${savChips}</div></div>`;
     }
 
@@ -924,6 +966,17 @@
     });
 
     container.addEventListener('change', (e) => {
+      const curChg = container._sjkOpts || {};
+      const sysSel = e.target.closest('[data-sjk-pl-dasha-sys]');
+      if (sysSel && curChg.wsState?.plDasha) {
+        curChg.wsState.plDasha.dashaSystem = sysSel.value || 'vimshottari';
+        curChg.wsState.plDasha.dashaLevel = 'MD';
+        curChg.wsState.plDasha.dashaFilterByMd = false;
+        curChg.wsState.plDasha.dashaOffset = 0;
+        curChg.wsState.plDasha.selectedDashaRowIdx = 0;
+        curChg.onRerender?.();
+        return;
+      }
       const cur = container._sjkOpts || {};
       if (e.target.matches('[data-sjk-varga-select]')) { cur.onVargaChange?.(e.target.value || 'D9'); return; }
       if (e.target.matches('[data-sjk-bs-bhava]')) { cur.onBhavaChange?.(Number(e.target.value || 7)); return; }
@@ -972,6 +1025,48 @@
       if (tpl) { cur.onRunResearch?.(tpl.getAttribute('data-sjk-question-tpl')); return; }
       const openLesson = e.target.closest('[data-sjk-open-lesson]');
       if (openLesson) { layoutMgr.revealAndFocus('guruji-book'); cur.onOpenLesson?.(openLesson.getAttribute('data-sjk-open-lesson')); return; }
+      const plDashaEl = e.target.closest('[data-sjk-pl-dasha]');
+      if (plDashaEl) {
+        const dAct = plDashaEl.getAttribute('data-sjk-pl-dasha');
+        const ds = cur.wsState?.plDasha;
+        if (ds) {
+          if (dAct === 'row') {
+            const rowIdx = Number(plDashaEl.getAttribute('data-row-idx')) || 0;
+            const mdIdx = Number(plDashaEl.getAttribute('data-md-idx')) || 0;
+            const adIdx = Number(plDashaEl.getAttribute('data-ad-idx')) || 0;
+            const pdIdx = Number(plDashaEl.getAttribute('data-pd-idx')) || 0;
+            const sdIdx = Number(plDashaEl.getAttribute('data-sd-idx')) || 0;
+            if (ds.selectedDashaRowIdx === rowIdx) {
+              if (ds.dashaLevel === 'MD') { ds.dashaLevel = 'AD'; ds.dashaMdIdx = mdIdx; ds.dashaFilterByMd = true; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+              else if (ds.dashaLevel === 'AD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'PD'; ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+              else if (ds.dashaLevel === 'PD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'SD'; ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; ds.dashaPdIdx = pdIdx; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+              else if (ds.dashaLevel === 'SD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'PrD'; ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; ds.dashaPdIdx = pdIdx; ds.dashaSdIdx = sdIdx; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            } else {
+              ds.selectedDashaRowIdx = rowIdx;
+              if (ds.dashaLevel === 'MD') ds.dashaMdIdx = mdIdx;
+              else if (ds.dashaLevel === 'AD') { ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; }
+              else if (ds.dashaLevel === 'PD') { ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; ds.dashaPdIdx = pdIdx; }
+              else if (ds.dashaLevel === 'SD') { ds.dashaMdIdx = mdIdx; ds.dashaAdIdx = adIdx; ds.dashaPdIdx = pdIdx; ds.dashaSdIdx = sdIdx; }
+            }
+          } else if (dAct === 'zoom-in') {
+            if (ds.dashaLevel === 'MD') { ds.dashaLevel = 'AD'; ds.dashaFilterByMd = true; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'AD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'PD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'PD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'SD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'SD' && ds.dashaSystem === 'vimshottari') { ds.dashaLevel = 'PrD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+          } else if (dAct === 'zoom-out') {
+            if (ds.dashaLevel === 'PrD') { ds.dashaLevel = 'SD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'SD') { ds.dashaLevel = 'PD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'PD') { ds.dashaLevel = 'AD'; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+            else if (ds.dashaLevel === 'AD') { ds.dashaLevel = 'MD'; ds.dashaFilterByMd = false; ds.dashaOffset = 0; ds.selectedDashaRowIdx = 0; }
+          } else if (dAct === 'up') {
+            ds.dashaOffset = Math.max(0, (ds.dashaOffset || 0) - 5);
+          } else if (dAct === 'down') {
+            ds.dashaOffset = (ds.dashaOffset || 0) + 5;
+          }
+          cur.onRerender?.();
+        }
+        return;
+      }
       const mdBtn = e.target.closest('[data-sjk-md]');
       if (mdBtn) { cur.onToggleMd?.(Number(mdBtn.getAttribute('data-sjk-md'))); return; }
       const adBtn = e.target.closest('[data-sjk-ad]');

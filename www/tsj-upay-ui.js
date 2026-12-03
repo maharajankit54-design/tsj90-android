@@ -1472,7 +1472,7 @@
             await plugins.Share.share({
               title: title,
               text: fileName,
-              url: writeRes && writeRes.uri ? writeRes.uri : undefined,
+              files: writeRes && writeRes.uri ? [writeRes.uri] : undefined,
               dialogTitle: 'PNG उपाय कार्ड सेव या शेयर करें'
             });
           } catch (_shareErr) {}
@@ -1765,33 +1765,51 @@
       } else if (action === 'close-screenshot') {
         state.screenshotMode = false;
         render();
-      } else if (action === 'edit-remedy') {
-        var rKey = target.getAttribute('data-remedy-key');
-        if (!rKey) return;
+      } else if (action === 'edit-remedy' || action === 'add-custom-remedy') {
+        var isEdit = action === 'edit-remedy';
+        var rKey = isEdit ? target.getAttribute('data-remedy-key') : null;
+        var pKey = !isEdit ? target.getAttribute('data-pillar') : null;
+        if (isEdit && !rKey) return;
+        if (!isEdit && !pKey) return;
         state.customEdits = state.customEdits || {};
-        var curEl = container.querySelector('[data-upay-remedy-text="' + rKey + '"]');
-        var curTxt = state.customEdits[rKey] !== undefined ? state.customEdits[rKey] : (curEl ? curEl.textContent : '');
-        var updated = typeof window !== 'undefined' && typeof window.prompt === 'function'
-          ? window.prompt('उपाय संपादित करें (अपनी भाषा में लिखें):', curTxt)
-          : curTxt;
-        if (updated !== null && String(updated).trim()) {
-          state.customEdits[rKey] = String(updated).trim();
-          state.toast = '✅ उपाय अपडेट हो गया।';
-          render();
-        }
-      } else if (action === 'add-custom-remedy') {
-        var pKey = target.getAttribute('data-pillar');
-        if (!pKey) return;
-        var newTxt = typeof window !== 'undefined' && typeof window.prompt === 'function'
-          ? window.prompt('नया कस्टम उपाय लिखें:', '')
-          : '';
-        if (newTxt && String(newTxt).trim()) {
-          state.customAdded = state.customAdded || {};
-          var ak = activeCat.id + ':' + pKey;
-          state.customAdded[ak] = state.customAdded[ak] || [];
-          state.customAdded[ak].push(String(newTxt).trim());
-          state.toast = '✅ नया उपाय जोड़ा गया।';
-          render();
+        var curEl = isEdit ? container.querySelector('[data-upay-remedy-text="' + rKey + '"]') : null;
+        var curTxt = isEdit ? (state.customEdits[rKey] !== undefined ? state.customEdits[rKey] : (curEl ? curEl.textContent : '')) : '';
+        if (typeof document !== 'undefined' && document.body) {
+          var exModal = document.getElementById('tsjUpayTextPromptModal');
+          if (exModal) try { exModal.remove(); } catch (_e) {}
+          var ov = document.createElement('div');
+          ov.id = 'tsjUpayTextPromptModal';
+          ov.style.cssText = 'position:fixed;inset:0;z-index:99998;background:rgba(20,12,6,0.65);display:flex;align-items:center;justify-content:center;padding:14px;';
+          ov.innerHTML = '<div style="background:#fffaf2;border:1.5px solid #d49a3a;border-radius:14px;max-width:460px;width:100%;padding:16px;box-shadow:0 14px 36px rgba(0,0,0,0.35);">' +
+            '<div style="font-weight:700;color:#7A1E1E;font-size:15px;margin-bottom:8px;">' + (isEdit ? '✏️ उपाय संपादित करें' : '➕ नया कस्टम उपाय जोड़ें') + '</div>' +
+            '<textarea id="tsjUpayModalInput" rows="3" style="width:100%;box-sizing:border-box;padding:10px;border-radius:8px;border:1px solid #d49a3a;font-family:inherit;font-size:14px;margin-bottom:10px;">' + escHtml(curTxt) + '</textarea>' +
+            '<div style="display:flex;justify-content:flex-end;gap:8px;">' +
+              '<button type="button" id="tsjUpayModalCancel" class="button small">रद्द करें</button>' +
+              '<button type="button" id="tsjUpayModalSave" class="button small button-primary">💾 सेव करें</button>' +
+            '</div>' +
+          '</div>';
+          document.body.appendChild(ov);
+          var inpEl = ov.querySelector('#tsjUpayModalInput');
+          var cancelEl = ov.querySelector('#tsjUpayModalCancel');
+          var saveEl = ov.querySelector('#tsjUpayModalSave');
+          if (inpEl) try { inpEl.focus(); } catch (_f) {}
+          if (cancelEl) cancelEl.onclick = function () { ov.remove(); };
+          if (saveEl) saveEl.onclick = function () {
+            var val = inpEl ? String(inpEl.value || '').trim() : '';
+            ov.remove();
+            if (!val) return;
+            if (isEdit) {
+              state.customEdits[rKey] = val;
+              state.toast = '✅ उपाय अपडेट हो गया।';
+            } else {
+              state.customAdded = state.customAdded || {};
+              var ak = activeCat.id + ':' + pKey;
+              state.customAdded[ak] = state.customAdded[ak] || [];
+              state.customAdded[ak].push(val);
+              state.toast = '✅ नया उपाय जोड़ा गया।';
+            }
+            render();
+          };
         }
       } else if (action === 'ai-tailor-upay') {
         if (root && root.TsjGeminiAi && typeof root.TsjGeminiAi.openAiAssistantModal === 'function') {

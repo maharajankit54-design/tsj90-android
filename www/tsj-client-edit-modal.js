@@ -1532,6 +1532,22 @@
   }
 
   function triggerBlobDownload(content, filename, mimeType) {
+    try {
+      const cap = typeof window !== 'undefined' ? window.Capacitor : null;
+      const fs = cap && cap.Plugins && cap.Plugins.Filesystem;
+      const sh = cap && cap.Plugins && cap.Plugins.Share;
+      if (fs && sh && typeof fs.writeFile === 'function' && typeof sh.share === 'function') {
+        const textVal = typeof content === 'string' ? content : String(content || '');
+        Promise.resolve().then(async () => {
+          await fs.writeFile({ path: filename, data: textVal, directory: 'CACHE', encoding: 'utf8' });
+          const uriRes = await fs.getUri({ path: filename, directory: 'CACHE' });
+          if (uriRes && uriRes.uri) {
+            await sh.share({ title: filename, files: [uriRes.uri], dialogTitle: filename });
+          }
+        }).catch(() => {});
+        return true;
+      }
+    } catch (_) {}
     if (typeof document === 'undefined' || typeof Blob === 'undefined' || typeof URL === 'undefined' || typeof URL.createObjectURL !== 'function') {
       return false;
     }

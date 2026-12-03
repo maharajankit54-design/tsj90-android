@@ -1144,16 +1144,36 @@
               '</div>';
             }).join('');
             listEl.querySelectorAll('[data-open-custom-pdf]').forEach(function (b) {
-              b.onclick = function () {
+              b.onclick = async function () {
                 var id = b.getAttribute('data-open-custom-pdf');
                 var found = pdfs.find(function (x) { return x.id === id; });
                 if (!found || !found.dataUrl) return;
+                var fileName = String(found.title || 'granth.pdf').replace(/[^\w\u0900-\u097F.-]+/g, '_');
+                if (!/\.pdf$/i.test(fileName)) fileName += '.pdf';
+                var cap = (typeof window !== 'undefined' && window.Capacitor && window.Capacitor.Plugins) ? window.Capacitor.Plugins : null;
+                if (cap && cap.Filesystem && typeof cap.Filesystem.writeFile === 'function') {
+                  try {
+                    var b64 = String(found.dataUrl).replace(/^data:[^;]+;base64,/, '').trim();
+                    var dirDocs = (cap.Filesystem.Directory && cap.Filesystem.Directory.Documents) || 'DOCUMENTS';
+                    var dirCache = (cap.Filesystem.Directory && cap.Filesystem.Directory.Cache) || 'CACHE';
+                    var wr = null;
+                    try {
+                      wr = await cap.Filesystem.writeFile({ path: 'TSJ90_PDF/' + fileName, data: b64, directory: dirDocs, recursive: true });
+                    } catch (_dErr) {
+                      wr = await cap.Filesystem.writeFile({ path: fileName, data: b64, directory: dirCache, recursive: true });
+                    }
+                    if (cap.Share && typeof cap.Share.share === 'function' && wr && wr.uri) {
+                      await cap.Share.share({ title: found.title || 'ग्रंथ PDF', files: [wr.uri], dialogTitle: 'ग्रंथ PDF खोलें' });
+                      return;
+                    }
+                  } catch (_capErr) {}
+                }
                 try {
                   var win = window.open(found.dataUrl, '_blank');
                   if (!win) {
                     var a = document.createElement('a');
                     a.href = found.dataUrl;
-                    a.download = found.title || 'granth.pdf';
+                    a.download = fileName;
                     a.click();
                   }
                 } catch (_e) {}

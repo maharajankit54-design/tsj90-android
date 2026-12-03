@@ -320,7 +320,7 @@
             await plugins.Share.share({
               title: 'TSJ 9.0 पूर्ण बैकअप',
               text: fileName,
-              url: writeRes && writeRes.uri ? writeRes.uri : undefined,
+              files: writeRes && writeRes.uri ? [writeRes.uri] : undefined,
               dialogTitle: 'बैकअप फ़ाइल सेव या शेयर करें'
             });
           } catch (_sErr) {}

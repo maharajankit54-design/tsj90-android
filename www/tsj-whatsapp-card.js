@@ -968,7 +968,7 @@
             await plugins.Share.share({
               title: title || fileName,
               text: title || fileName,
-              url: writeRes && writeRes.uri ? writeRes.uri : undefined,
+              files: writeRes && writeRes.uri ? [writeRes.uri] : undefined,
               dialogTitle: 'PNG कार्ड सेव या शेयर करें'
             });
           } catch (_sErr) {}

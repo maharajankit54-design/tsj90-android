@@ -982,6 +982,7 @@ th{background:#F5EFE6;color:#7A1E1E}
             <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
               <span class="pill-soon">${esc(modeBadge)}</span>
               <button type="button" class="button button-primary small" id="saveMilanPdfBtn">📄 मिलान PDF सेव करें</button>
+              <button type="button" class="button small" id="shareMilanWaBtn">📲 WhatsApp शेयर</button>
             </div>
           </div>
           <div style="padding:18px;text-align:center">
@@ -1191,6 +1192,29 @@ th{background:#F5EFE6;color:#7A1E1E}
         return;
       }
 
+      const waBtn = ev.target && ev.target.closest ? ev.target.closest('#shareMilanWaBtn') : null;
+      if (waBtn && _lastMatchResult) {
+        const m = _lastMatchResult;
+        const b = m.boy || {}, g = m.girl || {};
+        const tot = Number(m.totalPoints ?? m.total ?? 0), mx = Number(m.maxPoints ?? 36);
+        const pctVal = Math.round((tot / (mx || 36)) * 100);
+        const shareText = [
+          'ॐ *श्री टेकरी सरकार ज्योतिष — अष्टकूट कुंडली मिलान*',
+          `वर: ${b.name || 'वर'} (${b.rashiHi || '—'}, ${b.nakshatraHi || '—'})`,
+          `वधू: ${g.name || 'वधू'} (${g.rashiHi || '—'}, ${g.nakshatraHi || '—'})`,
+          `कुल गुण: *${tot} / ${mx}* (${pctVal}%) — ${m.verdictHi || ''}`,
+          `नाड़ी: ${m.nadiDosha ? 'दोष उपस्थित' : 'दोष नहीं'} | भकूट: ${m.bhakootDosha ? 'दोष उपस्थित' : 'शुभ'}`
+        ].join('\n');
+        const capSh = (typeof window !== 'undefined' && window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Share) ? window.Capacitor.Plugins.Share : null;
+        if (capSh && typeof capSh.share === 'function') {
+          capSh.share({ title: 'कुंडली मिलान रिपोर्ट', text: shareText, dialogTitle: 'मिलान शेयर करें' }).catch(() => {});
+        } else if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+          navigator.share({ title: 'कुंडली मिलान रिपोर्ट', text: shareText }).catch(() => {});
+        } else if (typeof window !== 'undefined' && typeof window.open === 'function') {
+          window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
+        }
+        return;
+      }
       const pdfBtn = ev.target && ev.target.closest ? ev.target.closest('#saveMilanPdfBtn') : null;
       if (pdfBtn && _lastMatchResult) {
         const html = buildMilanPdfHtml(_lastMatchResult);

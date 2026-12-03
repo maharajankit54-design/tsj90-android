@@ -50,20 +50,28 @@
     { id: 'panchang',   icon: '📅', hi: 'दैनिक पंचांग',          en: 'Daily Panchang' },
     { id: 'monthly',    icon: '🗓', hi: 'मासिक पंचांग',          en: 'Monthly Calendar' },
     { id: 'choghadiya', icon: '⏱', hi: 'चौघड़िया एवं होरा',     en: 'Choghadiya & Hora' },
-    { id: 'muhurta',        icon: '✨',  hi: 'शुभ मुहूर्त',           en: '12 Muhurta Finder' },
+    { id: 'muhurta',        icon: '✨',  hi: 'शुभ मुहूर्त (24)',      en: '24 Shastra Muhurtas' },
     { id: 'muhurta_finder', icon: '🗓️', hi: 'मुहूर्त फाइंडर',        en: 'Muhurta Finder (891 Cities)' },
     { id: 'vivah',          icon: '💍', hi: 'विवाह मुहूर्त 2083–2084', en: 'Vivah 2083–2084' }
   ]);
 
   var FINDER_ACTIVITIES = Object.freeze([
-    { id: 'विवाह',             cat: 'vivah',         icon: '💍', label: 'विवाह' },
-    { id: 'गृह-प्रवेश',        cat: 'griha_pravesh', icon: '🏠', label: 'गृह-प्रवेश' },
-    { id: 'वाहन खरीद',         cat: 'vahan',         icon: '🚗', label: 'वाहन खरीद' },
-    { id: 'नया व्यापार/दुकान', cat: 'business',      icon: '🏪', label: 'नया व्यापार/दुकान' },
-    { id: 'भूमि पूजन',         cat: 'property',      icon: '🧱', label: 'भूमि पूजन' },
-    { id: 'नामकरण',            cat: 'namkaran',      icon: '👶', label: 'नामकरण' },
-    { id: 'मुंडन',             cat: 'mundan',        icon: '✂️', label: 'मुंडन' },
-    { id: 'यात्रा',            cat: 'yatra',         icon: '🧭', label: 'यात्रा' }
+    { id: 'विवाह',             cat: 'vivah',             icon: '💍', label: 'विवाह' },
+    { id: 'सगाई',              cat: 'sagai_roka',        icon: '💐', label: 'सगाई / रोका' },
+    { id: 'गृह-प्रवेश',        cat: 'griha_pravesh',     icon: '🏠', label: 'गृह-प्रवेश' },
+    { id: 'भूमि पूजन',         cat: 'property',          icon: '🧱', label: 'भूमि पूजन' },
+    { id: 'गृह निर्माण',       cat: 'griha_arambh',      icon: '🏗️', label: 'गृह निर्माण/स्लैब' },
+    { id: 'संपत्ति क्रय',      cat: 'sampatti_kray',     icon: '📜', label: 'संपत्ति रजिस्ट्री' },
+    { id: 'वाहन खरीद',         cat: 'vahan',             icon: '🚗', label: 'वाहन खरीद' },
+    { id: 'नया व्यापार/दुकान', cat: 'business',          icon: '🏪', label: 'नया व्यापार/दुकान' },
+    { id: 'कारखाना',          cat: 'udghatan_factory',  icon: '🏭', label: 'कारखाना/मशीनरी' },
+    { id: 'नामकरण',            cat: 'namkaran',          icon: '👶', label: 'नामकरण' },
+    { id: 'मुंडन',             cat: 'mundan',            icon: '✂️', label: 'मुंडन' },
+    { id: 'उपनयन',            cat: 'upanayan',          icon: '🧵', label: 'उपनयन/जनेऊ' },
+    { id: 'यात्रा',            cat: 'yatra',             icon: '🧭', label: 'यात्रा' },
+    { id: 'देव प्रतिष्ठा',     cat: 'deva_pratishtha',   icon: '🛕', label: 'देव प्रतिष्ठा' },
+    { id: 'मंत्र दीक्षा',      cat: 'mantra_diksha',     icon: '📿', label: 'मंत्र दीक्षा' },
+    { id: 'सर्वार्थ सिद्धि',   cat: 'sarvartha_amrit',   icon: '🌟', label: 'सर्वार्थ सिद्धि' }
   ]);
 
   var DEFAULT_CITIES = Object.freeze([
@@ -101,19 +109,39 @@
     { id: 'sydney',     name: 'Sydney, Australia',   nameEn: 'Sydney, Australia',   nameHi: 'सिडनी (ऑस्ट्रेलिया)',     hi: 'सिडनी (ऑस्ट्रेलिया)',     lat: -33.8688, lon: 151.2093, tzOffset: 10.0, tz: 'Australia/Sydney' }
   ]);
 
+  var MUHURTA_GROUPS = Object.freeze([
+    { id: 'all',          hi: 'सभी (24)' },
+    { id: 'sanskar',      hi: 'संस्कार (8)' },
+    { id: 'griha_bhumi',  hi: 'गृह व भूमि (4)' },
+    { id: 'vyapar_yatra', hi: 'व्यापार व वाहन (6)' },
+    { id: 'adhyatm',      hi: 'यात्रा व आध्यात्म (6)' }
+  ]);
+
   var MUHURTA_CATEGORIES = Object.freeze([
-    { id: 'vivah',            icon: '💍', hi: 'विवाह',                en: 'Vivah / Marriage',        descHi: 'त्रिबल शुद्धि व शुभ लग्न' },
-    { id: 'vahan',            icon: '🚗', hi: 'वाहन / गाड़ी',          en: 'Vehicle Purchase',        descHi: 'चर व क्षिप्र नक्षत्र' },
-    { id: 'griha_pravesh',    icon: '🏠', hi: 'गृह प्रवेश',           en: 'Griha Pravesh',           descHi: 'स्थिर व मृदु नक्षत्र' },
-    { id: 'property',         icon: '🧱', hi: 'प्रॉपर्टी / भूमि',      en: 'Property / Land',         descHi: 'भूमि पूजन व रजिस्ट्री' },
-    { id: 'business',         icon: '🏢', hi: 'व्यापार / ऑफिस',        en: 'Business / Office',       descHi: 'दुकान, ऑफिस व स्टार्टअप' },
-    { id: 'job_career',       icon: '💼', hi: 'नौकरी',                 en: 'Job Joining',             descHi: 'पदभार ग्रहण व करियर' },
-    { id: 'namkaran',         icon: '👶', hi: 'नामकरण',               en: 'Namakaran',               descHi: 'शिशु नामकरण संस्कार' },
-    { id: 'annaprashan',      icon: '🥣', hi: 'अन्नप्राशन',            en: 'Annaprashan',             descHi: 'प्रथम अन्न ग्रहण संस्कार' },
-    { id: 'mundan',           icon: '✂',  hi: 'मुंडन',                en: 'Mundan',                  descHi: 'चूड़ाकर्म संस्कार' },
-    { id: 'vidyarambh',       icon: '📚', hi: 'विद्यारंभ',             en: 'Vidyarambh',              descHi: 'शिक्षा व कोर्स आरंभ' },
-    { id: 'yatra',            icon: '🧭', hi: 'यात्रा',                en: 'Yatra / Travel',          descHi: 'दिशाशूल रहित प्रस्थान' },
-    { id: 'gold_electronics', icon: '🪙', hi: 'सोना-निवेश',            en: 'Gold / Investment',       descHi: 'स्वर्ण, शेयर व इलेक्ट्रॉनिक्स' }
+    { id: 'vivah',             group: 'sanskar',      icon: '💍', hi: 'विवाह',               en: 'Vivah / Marriage',        descHi: 'निर्णय सागर व त्रिबल शुद्धि' },
+    { id: 'sagai_roka',        group: 'sanskar',      icon: '💐', hi: 'सगाई / रोका',         en: 'Engagement / Vagdan',     descHi: 'वाग्दान व टीका संस्कार' },
+    { id: 'namkaran',          group: 'sanskar',      icon: '👶', hi: 'नामकरण',             en: 'Namakaran',               descHi: 'शिशु नामकरण संस्कार' },
+    { id: 'annaprashan',       group: 'sanskar',      icon: '🥣', hi: 'अन्नप्राशन',          en: 'Annaprashan',             descHi: 'प्रथम अन्न ग्रहण संस्कार' },
+    { id: 'mundan',            group: 'sanskar',      icon: '✂️', hi: 'मुंडन / चूड़ाकर्म',    en: 'Mundan Ceremony',         descHi: 'क्षिप्र-चर नक्षत्र शुद्ध' },
+    { id: 'karnavedha',        group: 'sanskar',      icon: '✨', hi: 'कर्णवेध',             en: 'Karnavedha',              descHi: 'मृदु नक्षत्र व सौम्य वार' },
+    { id: 'upanayan',          group: 'sanskar',      icon: '🧵', hi: 'उपनयन / जनेऊ',        en: 'Upanayan / Janeu',        descHi: 'शुक्ल पक्ष व खरमास वर्जित' },
+    { id: 'vidyarambh',        group: 'sanskar',      icon: '📚', hi: 'विद्यारंभ',           en: 'Vidyarambh',              descHi: 'शिक्षा, प्रवेश व कोर्स' },
+    { id: 'griha_pravesh',     group: 'griha_bhumi',  icon: '🏠', hi: 'गृह प्रवेश',          en: 'Griha Pravesh',           descHi: 'स्थिर नक्षत्र, पंचक वर्जित' },
+    { id: 'property',          group: 'griha_bhumi',  icon: '🧱', hi: 'भूमि पूजन / नींव',     en: 'Bhoomi Pujan',            descHi: 'नींव खनन व भू-पूजन' },
+    { id: 'griha_arambh',      group: 'griha_bhumi',  icon: '🏗️', hi: 'गृह निर्माण / स्लैब',  en: 'Construction / Slab',     descHi: 'मकान निर्माण व छत ढलाई' },
+    { id: 'sampatti_kray',     group: 'griha_bhumi',  icon: '📜', hi: 'संपत्ति रजिस्ट्री',    en: 'Property Registry',       descHi: 'मकान, फ्लैट व प्लॉट क्रय' },
+    { id: 'business',          group: 'vyapar_yatra', icon: '🏢', hi: 'व्यापार / दुकान',      en: 'Business / Shop',         descHi: 'शोरूम, ऑफिस व स्टार्टअप' },
+    { id: 'udghatan_factory',  group: 'vyapar_yatra', icon: '🏭', hi: 'कारखाना / मशीनरी',    en: 'Factory / Clinic',        descHi: 'फैक्ट्री, मिल व क्लिनिक' },
+    { id: 'vahan',             group: 'vyapar_yatra', icon: '🚗', hi: 'वाहन क्रय',           en: 'Vehicle Purchase',        descHi: 'कार, बाइक व कॉमर्शियल' },
+    { id: 'job_career',        group: 'vyapar_yatra', icon: '💼', hi: 'नौकरी जॉइनिंग',       en: 'Job Joining',             descHi: 'पदभार ग्रहण व प्रमोशन' },
+    { id: 'gold_electronics',  group: 'vyapar_yatra', icon: '🪙', hi: 'स्वर्ण / निवेश / गैजेट', en: 'Gold / Investment',      descHi: 'सोना, शेयर व लैपटॉप' },
+    { id: 'karz_mukti',        group: 'vyapar_yatra', icon: '💸', hi: 'ऋण मोचन किश्त',       en: 'Debt Repayment',          descHi: 'कर्ज चुकाने की शुरुआत' },
+    { id: 'yatra',             group: 'adhyatm',      icon: '🧭', hi: 'शुभ यात्रा',          en: 'Auspicious Travel',       descHi: 'दिशाशूल विवरण सहित' },
+    { id: 'deva_pratishtha',   group: 'adhyatm',      icon: '🛕', hi: 'देव प्रतिष्ठा',        en: 'Deity Consecration',      descHi: 'मंदिर व मूर्ति स्थापना' },
+    { id: 'mantra_diksha',     group: 'adhyatm',      icon: '📿', hi: 'मंत्र दीक्षा / कथा',   en: 'Mantra Diksha',           descHi: 'गुरु दीक्षा व अनुष्ठान' },
+    { id: 'krishi_bija',       group: 'adhyatm',      icon: '🌾', hi: 'कृषि / बीज / बोरिंग',  en: 'Farming / Borewell',      descHi: 'बीज वपन व जल खनन' },
+    { id: 'aushadhi_sevan',    group: 'adhyatm',      icon: '🩺', hi: 'शल्य क्रिया / चिकित्सा', en: 'Surgery / Treatment',     descHi: 'ऑपरेशन व औषधि आरंभ' },
+    { id: 'sarvartha_amrit',   group: 'adhyatm',      icon: '🌟', hi: 'सर्वार्थ / अमृत सिद्धि', en: 'Siddhi Mahayoga',         descHi: 'सर्वार्थ, अमृत, गुरु-पुष्य' }
   ]);
 
   var SCAN_RANGES = Object.freeze([30, 60, 90]);
@@ -1586,6 +1614,9 @@
   /* ------------------------------------------------------------------------
    * 9. Tab 4: शुभ मुहूर्त (12 Categories + 30/60/90 Day Scanner + Ranked Cards)
    * ------------------------------------------------------------------------ */
+  var RASHI_NAMES_HI = ['— जन्म राशि (कोई नहीं) —', 'मेष', 'वृषभ', 'मिथुन', 'कर्क', 'सिंह', 'कन्या', 'तुला', 'वृश्चिक', 'धनु', 'मकर', 'कुंभ', 'मीन'];
+  var NAK_NAMES_HI = ['— जन्म नक्षत्र (कोई नहीं) —', 'अश्विनी', 'भरणी', 'कृत्तिका', 'रोहिणी', 'मृगशिरा', 'आर्द्रा', 'पुनर्वसु', 'पुष्य', 'आश्लेषा', 'मघा', 'पूर्वाफाल्गुनी', 'उत्तराफाल्गुनी', 'हस्त', 'चित्रा', 'स्वाति', 'विशाखा', 'अनुराधा', 'ज्येष्ठा', 'मूल', 'पूर्वाषाढ़ा', 'उत्तराषाढ़ा', 'श्रवण', 'धनिष्ठा', 'शतभिषा', 'पूर्वाभाद्रपद', 'उत्तराभाद्रपद', 'रेवती'];
+
   function renderMuhurtaTab(st) {
     var activeCat = MUHURTA_CATEGORIES[0];
     for (var i = 0; i < MUHURTA_CATEGORIES.length; i++) {
@@ -1594,8 +1625,14 @@
         break;
       }
     }
+    var activeGrp = st.catGroup || 'all';
+    var grpPillsHtml = MUHURTA_GROUPS.map(function (g) {
+      var isAct = g.id === activeGrp;
+      return '<button type="button" class="' + (isAct ? 'is-active' : '') + '" data-pm-cat-group="' + esc(g.id) + '">' + esc(g.hi) + '</button>';
+    }).join('');
 
-    var catGridHtml = MUHURTA_CATEGORIES.map(function (cat) {
+    var visibleCats = activeGrp === 'all' ? MUHURTA_CATEGORIES : MUHURTA_CATEGORIES.filter(function (c) { return c.group === activeGrp || c.id === st.category; });
+    var catGridHtml = visibleCats.map(function (cat) {
       var sel = cat.id === st.category;
       return (
         '<button type="button" class="tsj-pm-cat-card' + (sel ? ' is-selected' : '') + '" data-pm-category="' + esc(cat.id) + '">' +
@@ -1604,6 +1641,19 @@
         '</button>'
       );
     }).join('');
+
+    var rashiOpts = RASHI_NAMES_HI.map(function (rn, idx) {
+      return '<option value="' + idx + '"' + (Number(st.manualMoonSignNum || 0) === idx ? ' selected' : '') + '>' + (idx > 0 ? idx + '. ' : '') + esc(rn) + '</option>';
+    }).join('');
+    var nakOpts = NAK_NAMES_HI.map(function (nn, idx) {
+      return '<option value="' + idx + '"' + (Number(st.manualMoonNakNum || 0) === idx ? ' selected' : '') + '>' + (idx > 0 ? idx + '. ' : '') + esc(nn) + '</option>';
+    }).join('');
+    var personalBarHtml =
+      '<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:8px 10px;border-radius:10px;background:rgba(212,175,55,0.08);border:1px solid rgba(122,30,30,0.16);margin-bottom:10px">' +
+        '<span style="font-size:12px;font-weight:700;color:var(--kumkum,#7A1E1E)">🌙 व्यक्तिगत चंद्रबल / ताराबल:</span>' +
+        '<select data-pm-control="manual-rashi" style="padding:5px 8px;border-radius:8px;border:1px solid #d4bfa0;font-size:12px;background:#fff">' + rashiOpts + '</select>' +
+        '<select data-pm-control="manual-nak" style="padding:5px 8px;border-radius:8px;border:1px solid #d4bfa0;font-size:12px;background:#fff">' + nakOpts + '</select>' +
+      '</div>';
 
     var scanBtnsHtml = SCAN_RANGES.map(function (d) {
       return '<button type="button" class="' + (st.days === d ? 'is-active' : '') + '" data-pm-days="' + esc(d) + '">' + esc(d) + ' दिन</button>';
@@ -1670,14 +1720,14 @@
     return (
       '<section class="tsj-pm-card">' +
         '<div class="tsj-pm-card-hdr">' +
-          '<h3>✨ 12 आधुनिक व पारंपरिक शुभ मुहूर्त</h3>' +
+          '<h3>✨ 24 शास्त्रीय व आधुनिक शुभ मुहूर्त</h3>' +
           '<div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap">' +
             '<div class="tsj-pm-seg" role="group" aria-label="स्कैन अवधि">' + scanBtnsHtml + '</div>' +
             '<button type="button" class="tsj-pm-btn tsj-pm-btn-primary" data-pm-action="scan-muhurta">🔍 मुहूर्त खोजें</button>' +
           '</div>' +
         '</div>' +
         '<div class="tsj-pm-card-body">' +
-          '<div class="tsj-pm-cat-grid" data-pm-section="muhurta-categories">' + catGridHtml + '</div>' +
+          '<div class="tsj-pm-seg" style="margin-bottom:10px;flex-wrap:wrap" data-pm-section="muhurta-groups">' + grpPillsHtml + '</div>' + personalBarHtml + '<div class="tsj-pm-cat-grid" data-pm-section="muhurta-categories">' + catGridHtml + '</div>' +
           resultsHtml +
         '</div>' +
       '</section>'
@@ -2052,8 +2102,8 @@
         year: state.calendarYear,
         month: state.calendarMonth,
         clientId: state.clientId || null,
-        clientMoonSignNum: moonInfo.clientMoonSignNum,
-        clientMoonNakNum: moonInfo.clientMoonNakNum,
+        clientMoonSignNum: Number(state.manualMoonSignNum) || moonInfo.clientMoonSignNum,
+        clientMoonNakNum: Number(state.manualMoonNakNum) || moonInfo.clientMoonNakNum,
         client: client || null,
         useClientBala: Boolean(state.useClientBala && state.clientId)
       }, overrides || {});
@@ -2317,6 +2367,14 @@
         return;
       }
 
+      // 2b. Muhurta group filter
+      var grpEl = closestAttr(target, 'data-pm-cat-group');
+      if (grpEl) {
+        state.catGroup = grpEl.getAttribute('data-pm-cat-group') || 'all';
+        rerender();
+        return;
+      }
+
       // 3. Muhurta category selection
       var catEl = closestAttr(target, 'data-pm-category');
       if (catEl) {
@@ -2416,7 +2474,10 @@
             lines.push('   शुभ समय: ' + (it.window || it.bestWindow || '') + ' | अंक: ' + (it.scoreBadge || it.score));
           });
           var shareText = lines.join('\n');
-          if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
+          var capSh = (typeof window !== 'undefined' && window.Capacitor && window.Capacitor.Plugins && window.Capacitor.Plugins.Share) ? window.Capacitor.Plugins.Share : null;
+          if (capSh && typeof capSh.share === 'function') {
+            capSh.share({ title: state.finderActivity + ' शुभ मुहूर्त', text: shareText, dialogTitle: 'मुहूर्त शेयर करें' }).catch(function () {});
+          } else if (typeof navigator !== 'undefined' && typeof navigator.share === 'function') {
             navigator.share({ title: state.finderActivity + ' शुभ मुहूर्त', text: shareText }).catch(function () {});
           } else if (typeof window !== 'undefined' && typeof window.open === 'function') {
             window.open('https://wa.me/?text=' + encodeURIComponent(shareText), '_blank');
@@ -2557,6 +2618,16 @@
       var ctrl = target.getAttribute('data-pm-control');
       if (!ctrl) return;
 
+      if (ctrl === 'manual-rashi') {
+        state.manualMoonSignNum = parseInt(target.value, 10) || 0;
+        refreshMuhurtas();
+        return;
+      }
+      if (ctrl === 'manual-nak') {
+        state.manualMoonNakNum = parseInt(target.value, 10) || 0;
+        refreshMuhurtas();
+        return;
+      }
       if (ctrl === 'date') {
         if (target.value) {
           state.date = String(target.value);

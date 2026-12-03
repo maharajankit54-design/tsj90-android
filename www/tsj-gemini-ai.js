@@ -162,31 +162,49 @@
     return new Promise(function (resolve) { setTimeout(resolve, ms); });
   }
 
+  function safeParseJsonData(raw) {
+    if (raw == null) return {};
+    if (typeof raw === 'object') return raw;
+    if (typeof raw === 'string') {
+      try { return JSON.parse(raw); } catch (_e) { return { rawText: raw }; }
+    }
+    return {};
+  }
+
   async function httpJsonRequest(method, url, bodyObj, extraHeaders) {
     var headers = Object.assign({ 'Content-Type': 'application/json' }, extraHeaders || {});
     var capHttp = global.Capacitor && global.Capacitor.Plugins && global.Capacitor.Plugins.CapacitorHttp;
     if (capHttp && typeof capHttp.request === 'function') {
-      var reqOpts = { method: method, url: url, headers: headers };
-      if (bodyObj !== undefined) reqOpts.data = bodyObj;
-      var cRes = await capHttp.request(reqOpts);
-      var parsed = (cRes && typeof cRes.data === 'string') ? JSON.parse(cRes.data) : ((cRes && cRes.data) || {});
-      return { status: Number(cRes && cRes.status) || 200, data: parsed };
+      try {
+        var reqOpts = { method: method, url: url, headers: headers };
+        if (bodyObj !== undefined) reqOpts.data = bodyObj;
+        var cRes = await capHttp.request(reqOpts);
+        return { status: Number(cRes && cRes.status) || 200, data: safeParseJsonData(cRes && cRes.data) };
+      } catch (_capErr) {
+        if (typeof fetch !== 'function') throw _capErr;
+      }
     }
     if (capHttp && method === 'POST' && typeof capHttp.post === 'function') {
-      var pRes = await capHttp.post({ url: url, headers: headers, data: bodyObj });
-      var pParsed = (pRes && typeof pRes.data === 'string') ? JSON.parse(pRes.data) : ((pRes && pRes.data) || {});
-      return { status: Number(pRes && pRes.status) || 200, data: pParsed };
+      try {
+        var pRes = await capHttp.post({ url: url, headers: headers, data: bodyObj });
+        return { status: Number(pRes && pRes.status) || 200, data: safeParseJsonData(pRes && pRes.data) };
+      } catch (_capPostErr) {
+        if (typeof fetch !== 'function') throw _capPostErr;
+      }
     }
     if (capHttp && method === 'GET' && typeof capHttp.get === 'function') {
-      var gRes = await capHttp.get({ url: url, headers: headers });
-      var gParsed = (gRes && typeof gRes.data === 'string') ? JSON.parse(gRes.data) : ((gRes && gRes.data) || {});
-      return { status: Number(gRes && gRes.status) || 200, data: gParsed };
+      try {
+        var gRes = await capHttp.get({ url: url, headers: headers });
+        return { status: Number(gRes && gRes.status) || 200, data: safeParseJsonData(gRes && gRes.data) };
+      } catch (_capGetErr) {
+        if (typeof fetch !== 'function') throw _capGetErr;
+      }
     }
     var fOpts = { method: method, headers: headers };
     if (bodyObj !== undefined) fOpts.body = JSON.stringify(bodyObj);
     var res = await fetch(url, fOpts);
-    var data = await res.json().catch(function () { return {}; });
-    return { status: res.status, data: data };
+    var txt = await res.text().catch(function () { return ''; });
+    return { status: res.status, data: safeParseJsonData(txt) };
   }
 
   async function discoverAvailableModels(apiKey) {
@@ -250,17 +268,32 @@
     }
 
     var primaryModel = options.model || getSelectedOpenAiModel();
-    var modelsToTry = [primaryModel, 'gpt-4o-mini', 'gpt-4o', 'gpt-4.1-mini'].filter(function (m, idx, arr) {
+    var modelsToTry = [primaryModel, 'gpt-4o-mini', 'gpt-4.1-mini', 'gpt-4o', 'gpt-4.1-nano', 'gpt-3.5-turbo'].filter(function (m, idx, arr) {
       return Boolean(m) && arr.indexOf(m) === idx;
     });
 
-    var content = convertPartsToOpenAiContent(parts);
+    var openAiMessages = [];
+    if (options.systemPrompt) {
+      openAiMessages.push({ role: 'system', content: String(options.systemPrompt) });
+    }
+    if (Array.isArray(options.messages) && options.messages.length) {
+      for (var mIdx = 0; mIdx < options.messages.length; mIdx++) {
+        var msg = options.messages[mIdx];
+        if (!msg || !msg.text) continue;
+        openAiMessages.push({
+          role: msg.role === 'assistant' || msg.role === 'model' ? 'assistant' : 'user',
+          content: String(msg.text)
+        });
+      }
+    } else {
+      openAiMessages.push({ role: 'user', content: convertPartsToOpenAiContent(parts) });
+    }
     var lastErr = '';
     for (var i = 0; i < modelsToTry.length; i++) {
       var model = modelsToTry[i];
       var body = {
         model: model,
-        messages: [{ role: 'user', content: content }],
+        messages: openAiMessages,
         temperature: typeof options.temperature === 'number' ? options.temperature : 0.4,
         max_tokens: options.maxOutputTokens || 1400
       };
@@ -313,13 +346,29 @@
       return Boolean(m) && arr.indexOf(m) === idx;
     });
 
+    var gemContents = [];
+    if (Array.isArray(options.messages) && options.messages.length) {
+      for (var gi = 0; gi < options.messages.length; gi++) {
+        var gm = options.messages[gi];
+        if (!gm || !gm.text) continue;
+        gemContents.push({
+          role: (gm.role === 'assistant' || gm.role === 'model') ? 'model' : 'user',
+          parts: [{ text: String(gm.text) }]
+        });
+      }
+    } else {
+      gemContents = [{ role: 'user', parts: parts }];
+    }
     var body = {
-      contents: [{ role: 'user', parts: parts }],
+      contents: gemContents,
       generationConfig: {
         temperature: typeof options.temperature === 'number' ? options.temperature : 0.4,
         maxOutputTokens: options.maxOutputTokens || 1400
       }
     };
+    if (options.systemPrompt) {
+      body.systemInstruction = { parts: [{ text: String(options.systemPrompt) }] };
+    }
 
     async function tryModelList(modelsToTry) {
       var lastErr = '';
@@ -399,6 +448,14 @@
 
   async function callGeminiApi(parts, opts) {
     return callAiApi(parts, opts);
+  }
+
+  async function callAiChat(systemPrompt, messages, opts) {
+    var options = Object.assign({}, opts || {}, {
+      systemPrompt: systemPrompt || '',
+      messages: Array.isArray(messages) ? messages : []
+    });
+    return callAiApi([], options);
   }
 
   async function testConnection(explicitKey, provider) {
@@ -567,6 +624,7 @@
     checkOnlineAndKey: checkOnlineAndKey,
     buildCompactChartSummary: buildCompactChartSummary,
     callAiApi: callAiApi,
+    callAiChat: callAiChat,
     callOpenAiApi: callOpenAiApi,
     callGeminiApi: callGeminiApi,
     getActiveProvider: getActiveProvider,

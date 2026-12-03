@@ -3475,6 +3475,13 @@
     rotateChartData: rotateChartData,
     computePlanetAspects: computePlanetAspects,
     computeRashiDrishtiSigns: computeRashiDrishtiSigns,
-    readGlobalChartDisplaySettings: readGlobalChartDisplaySettings
+    readGlobalChartDisplaySettings: readGlobalChartDisplaySettings,
+    normalizeChart: normalizeChart,
+    getShadbalaRatios: getShadbalaRatios,
+    renderShadbalaChartSvg: renderShadbalaChartSvg,
+    getDashaViewRows: getDashaViewRows,
+    formatDateDDMMYYYY: formatDateDDMMYYYY,
+    getWeekdayHi: getWeekdayHi,
+    PLANET_ORDER_7: PLANET_ORDER_7
   };
 }));

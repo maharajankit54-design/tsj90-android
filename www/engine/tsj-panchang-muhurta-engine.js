@@ -1695,63 +1695,112 @@
       id: 'vivah',
       nameHi: 'विवाह मुहूर्त',
       nameEn: 'Marriage (Vivah)',
-      group: 'traditional',
-      descriptionHi: 'निर्णय सागर पंचांग (संवत् 2083-84) एवं मुहूर्त चिंतामणि के अनुसार विवाह हेतु शुभ तिथियां।',
-      goodVaras: [1, 3, 4, 5], // Mon, Wed, Thu, Fri
+      group: 'sanskar',
+      descriptionHi: 'निर्णय सागर पंचांग (संवत् 2083-84) एवं मुहूर्त चिंतामणि के अनुसार विवाह हेतु शुभ तिथियां (खरमास/भद्रा/पंचक वर्जित)।',
+      goodVaras: [1, 3, 4, 5],
       goodNakshatras: [4, 5, 10, 12, 13, 15, 17, 19, 21, 26, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
       preferShukla: false,
       avoidBhadra: true,
       avoidPanchak: true,
+      avoidKharmas: true,
       sourceRef: 'मुहूर्त चिंतामणि / निर्णय सागर पंचांग'
     },
-    vahan: {
-      id: 'vahan',
-      nameHi: 'वाहन क्रय मुहूर्त',
-      nameEn: 'Vehicle Purchase (Car / Bike / Commercial)',
-      group: 'modern',
-      descriptionHi: 'कार, बाइक, ट्रैक्टर एवं कॉमर्शियल वाहन क्रय व डिलीवरी हेतु चर एवं क्षिप्र नक्षत्र युक्त शुभ मुहूर्त।',
-      goodVaras: [1, 3, 4, 5], // Mon, Wed, Thu, Fri (Sun also acceptable for commercial)
-      goodNakshatras: [1, 4, 5, 7, 8, 13, 14, 15, 22, 23, 24, 27],
-      goodTithis: [1, 2, 3, 5, 6, 8, 10, 11, 12, 13, 15],
-      preferShukla: false,
+    sagai_roka: {
+      id: 'sagai_roka',
+      nameHi: 'सगाई / रोका / वाग्दान',
+      nameEn: 'Engagement / Ring Ceremony (Vagdan)',
+      group: 'sanskar',
+      descriptionHi: 'सगाई, रोका व टीका हेतु सौम्य वार, मृदु-क्षिप्र नक्षत्र एवं भद्रा-रिक्ता वर्जित मुहूर्त।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [4, 5, 7, 8, 12, 13, 15, 17, 21, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
+      preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: false,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: true,
+      sourceRef: 'धर्मसिंधु / मुहूर्त चिंतामणि'
     },
     griha_pravesh: {
       id: 'griha_pravesh',
       nameHi: 'गृह प्रवेश मुहूर्त',
       nameEn: 'Housewarming (Griha Pravesh)',
-      group: 'traditional',
-      descriptionHi: 'नूतन गृह प्रवेश हेतु स्थिर व मृदु नक्षत्र, शुक्ल पक्ष प्राथमिकता व भद्रा-पंचक वर्जन।',
-      goodVaras: [1, 3, 4, 5, 6], // Mon, Wed, Thu, Fri, Sat (fixed)
+      group: 'griha_bhumi',
+      descriptionHi: 'नूतन गृह प्रवेश हेतु स्थिर व मृदु नक्षत्र, शुक्ल पक्ष प्राथमिकता व भद्रा-पंचक-खरमास वर्जन।',
+      goodVaras: [1, 3, 4, 5, 6],
       goodNakshatras: [4, 5, 12, 14, 17, 21, 26, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: true,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: true,
+      sourceRef: 'मुहूर्त चिंतामणि (वास्तु प्रकरण)'
     },
     property: {
       id: 'property',
-      nameHi: 'भूमि पूजन / संपत्ति क्रय',
-      nameEn: 'Property / Plot / Bhumi Pujan',
-      group: 'modern',
-      descriptionHi: 'भूमि पूजन, प्लॉट रजिस्ट्री, फ्लैट या मकान क्रय हेतु स्थिर नक्षत्र एवं शुभ वार।',
+      nameHi: 'भूमि पूजन / नींव पूजन',
+      nameEn: 'Bhoomi Pujan / Foundation Laying',
+      group: 'griha_bhumi',
+      descriptionHi: 'भूमि पूजन व नींव रखने हेतु स्थिर नक्षत्र, शुभ वार एवं भद्रा-पंचक वर्जित मुहूर्त।',
       goodVaras: [1, 3, 4, 5, 6],
       goodNakshatras: [4, 5, 8, 12, 13, 14, 17, 21, 22, 26, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 12, 13, 15],
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: true,
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि / विश्वकर्मा प्रकाश'
+    },
+    griha_arambh: {
+      id: 'griha_arambh',
+      nameHi: 'गृह निर्माण आरंभ / स्लैब',
+      nameEn: 'House Construction Start / Roof Slab',
+      group: 'griha_bhumi',
+      descriptionHi: 'मकान निर्माण आरंभ, पिलर या छत ढलाई (स्लैब) हेतु स्थिर संज्ञक नक्षत्र व पंचक-खरमास वर्जित मुहूर्त।',
+      goodVaras: [1, 3, 4, 5, 6],
+      goodNakshatras: [4, 5, 8, 12, 13, 14, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: true,
+      avoidKharmas: true,
+      sourceRef: 'मुहूर्त मार्तण्ड / समरांगण सूत्रधार'
+    },
+    sampatti_kray: {
+      id: 'sampatti_kray',
+      nameHi: 'संपत्ति क्रय / रजिस्ट्री (फ्लैट/प्लॉट)',
+      nameEn: 'Property Purchase / Registry',
+      group: 'griha_bhumi',
+      descriptionHi: 'मकान, फ्लैट, दुकान या जमीन की रजिस्ट्री व बयाना हेतु स्थिर-सौम्य नक्षत्र एवं गुरुवार/शुक्रवार प्रमुखता।',
+      goodVaras: [1, 3, 4, 5, 6],
+      goodNakshatras: [4, 5, 8, 12, 13, 15, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 6, 7, 10, 11, 12, 13, 15],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि'
+    },
+    vahan: {
+      id: 'vahan',
+      nameHi: 'वाहन क्रय मुहूर्त',
+      nameEn: 'Vehicle Purchase (Car / Bike / Commercial)',
+      group: 'vyapar_yatra',
+      descriptionHi: 'कार, बाइक, ट्रैक्टर एवं कॉमर्शियल वाहन क्रय व डिलीवरी हेतु चर एवं क्षिप्र नक्षत्र युक्त शुभ मुहूर्त।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [1, 4, 5, 7, 8, 13, 14, 15, 22, 23, 24, 27],
+      goodTithis: [1, 2, 3, 5, 6, 8, 10, 11, 12, 13, 15],
+      preferShukla: false,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
       sourceRef: 'मुहूर्त चिंतामणि'
     },
     business: {
       id: 'business',
-      nameHi: 'व्यापार / दुकान / स्टार्टअप आरंभ',
+      nameHi: 'व्यापार / दुकान / ऑफिस आरंभ',
       nameEn: 'Business / Shop / Office / Startup Launch',
-      group: 'modern',
+      group: 'vyapar_yatra',
       descriptionHi: 'नई दुकान, ऑफिस, कंपनी रजिस्ट्रेशन, शोरूम व स्टार्टअप शुभारंभ हेतु व्यापार-वर्धक मुहूर्त।',
       goodVaras: [0, 1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 14, 15, 17, 21, 22, 26, 27],
@@ -1759,13 +1808,29 @@
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि (व्यवहाराध्याय)'
+    },
+    udghatan_factory: {
+      id: 'udghatan_factory',
+      nameHi: 'कारखाना / मशीनरी / क्लिनिक स्थापना',
+      nameEn: 'Factory / Machinery / Clinic Opening',
+      group: 'vyapar_yatra',
+      descriptionHi: 'फैक्ट्री, मिल, भारी मशीनरी, अस्पताल या क्लिनिक उद्घाटन हेतु बलवान नक्षत्र व स्थिर वार मुहूर्त।',
+      goodVaras: [0, 1, 3, 4, 5, 6],
+      goodNakshatras: [1, 4, 8, 12, 13, 14, 15, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 6, 7, 10, 11, 12, 13],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: true,
+      avoidKharmas: false,
       sourceRef: 'मुहूर्त चिंतामणि'
     },
     job_career: {
       id: 'job_career',
       nameHi: 'नई नौकरी जॉइनिंग / पदभार ग्रहण',
       nameEn: 'New Job Joining / Taking Charge',
-      group: 'modern',
+      group: 'vyapar_yatra',
       descriptionHi: 'नई नौकरी जॉइन करने, प्रमोशन पदभार ग्रहण व महत्वपूर्ण इंटरव्यू/अनुबंध हेतु शुभ मुहूर्त।',
       goodVaras: [0, 1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 15, 17, 21, 22, 26, 27],
@@ -1773,13 +1838,14 @@
       preferShukla: false,
       avoidBhadra: true,
       avoidPanchak: false,
+      avoidKharmas: false,
       sourceRef: 'मुहूर्त चिंतामणि'
     },
     namkaran: {
       id: 'namkaran',
       nameHi: 'नामकरण संस्कार',
       nameEn: 'Naming Ceremony (Namkaran)',
-      group: 'traditional',
+      group: 'sanskar',
       descriptionHi: 'शिशु के नामकरण संस्कार हेतु सौम्य, स्थिर व क्षिप्र नक्षत्र युक्त पावन मुहूर्त।',
       goodVaras: [1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 15, 17, 21, 22, 23, 24, 26, 27],
@@ -1787,13 +1853,14 @@
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: false,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि (संस्कार प्रकरण)'
     },
     annaprashan: {
       id: 'annaprashan',
       nameHi: 'अन्नप्राशन संस्कार',
       nameEn: 'First Solid Food (Annaprashan)',
-      group: 'traditional',
+      group: 'sanskar',
       descriptionHi: 'शिशु के प्रथम अन्नप्राशन संस्कार हेतु स्वास्थ्य व आयुष्य वर्धक शुभ मुहूर्त।',
       goodVaras: [1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 14, 15, 17, 21, 22, 23, 26, 27],
@@ -1801,27 +1868,59 @@
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: false,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि (संस्कार प्रकरण)'
     },
     mundan: {
       id: 'mundan',
-      nameHi: 'मुंडन संस्कार',
+      nameHi: 'मुंडन / चूड़ाकर्म संस्कार',
       nameEn: 'Head Shaving Ceremony (Mundan / Chudakarma)',
-      group: 'traditional',
-      descriptionHi: 'मुंडन (चूड़ाकर्म) संस्कार हेतु क्षिप्र व चर नक्षत्र एवं शुभ वार (रिक्ता व पंचक वर्जित)।',
+      group: 'sanskar',
+      descriptionHi: 'मुंडन (चूड़ाकर्म) संस्कार हेतु क्षिप्र व चर नक्षत्र एवं शुभ वार (रिक्ता, पंचक व खरमास वर्जित)।',
       goodVaras: [1, 3, 4, 5],
       goodNakshatras: [1, 5, 7, 8, 13, 14, 15, 22, 23, 24, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 13],
       preferShukla: true,
       avoidBhadra: true,
       avoidPanchak: true,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: true,
+      sourceRef: 'मुहूर्त चिंतामणि (संस्कार प्रकरण)'
+    },
+    karnavedha: {
+      id: 'karnavedha',
+      nameHi: 'कर्णवेध संस्कार',
+      nameEn: 'Ear Piercing Ceremony (Karnavedha)',
+      group: 'sanskar',
+      descriptionHi: 'शिशु के कर्णवेध संस्कार हेतु मृदु व क्षिप्र नक्षत्र एवं बुध/गुरु/शुक्र वार शुभ मुहूर्त।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [1, 5, 7, 8, 13, 14, 15, 17, 22, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त मार्तण्ड'
+    },
+    upanayan: {
+      id: 'upanayan',
+      nameHi: 'उपनयन / यज्ञोपवीत (जनेऊ)',
+      nameEn: 'Sacred Thread (Upanayan / Janeu)',
+      group: 'sanskar',
+      descriptionHi: 'यज्ञोपवीत संस्कार हेतु शुक्ल पक्ष, गुरु/बुध/शुक्र वार एवं खरमास-पंचक रहित पावन मुहूर्त।',
+      goodVaras: [0, 1, 3, 4, 5],
+      goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 15, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: true,
+      avoidKharmas: true,
+      sourceRef: 'निर्णयसिंधु / धर्मसिंधु'
     },
     vidyarambh: {
       id: 'vidyarambh',
       nameHi: 'विद्यारंभ / शिक्षा व कोर्स आरंभ',
       nameEn: 'Education / Vidyarambh / Course Start',
-      group: 'traditional',
+      group: 'sanskar',
       descriptionHi: 'विद्यारंभ, विद्यालय/कॉलेज प्रवेश, प्रतियोगी परीक्षा तैयारी व नया कौशल कोर्स आरंभ हेतु मुहूर्त।',
       goodVaras: [0, 1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 14, 15, 17, 21, 22, 26, 27],
@@ -1829,35 +1928,129 @@
       preferShukla: false,
       avoidBhadra: true,
       avoidPanchak: false,
+      avoidKharmas: false,
       sourceRef: 'मुहूर्त चिंतामणि'
     },
     yatra: {
       id: 'yatra',
-      nameHi: 'शुभ यात्रा / विदेश यात्रा प्रस्थान',
+      nameHi: 'शुभ यात्रा / विदेश प्रस्थान',
       nameEn: 'Auspicious Travel / Foreign Journey',
-      group: 'modern',
-      descriptionHi: 'लंबी यात्रा, तीर्थ यात्रा व विदेश प्रस्थान हेतु चर व क्षिप्र नक्षत्र एवं दिशाशूल रहित शुभ समय।',
+      group: 'vyapar_yatra',
+      descriptionHi: 'लंबी यात्रा, तीर्थ यात्रा व विदेश प्रस्थान हेतु चर व क्षिप्र नक्षत्र एवं दिशाशूल विवरण सहित शुभ समय।',
       goodVaras: [0, 1, 3, 4, 5],
       goodNakshatras: [1, 5, 7, 8, 13, 15, 17, 22, 23, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
       preferShukla: false,
       avoidBhadra: true,
       avoidPanchak: true,
-      sourceRef: 'मुहूर्त चिंतामणि'
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त चिंतामणि (यात्रा प्रकरण)'
     },
     gold_electronics: {
       id: 'gold_electronics',
-      nameHi: 'स्वर्ण-आभूषण / शेयर-निवेश / मोबाइल-लैपटॉप क्रय',
+      nameHi: 'स्वर्ण-आभूषण / शेयर-निवेश / मोबाइल-लैपटॉप',
       nameEn: 'Gold, Jewellery, Investment & Electronics Purchase',
-      group: 'modern',
-      descriptionHi: 'सोना-चांदी, आभूषण, म्यूचुअल फंड/शेयर निवेश, मोबाइल, लैपटॉप व औद्योगिक मशीनरी क्रय हेतु समृद्धिदायक मुहूर्त।',
+      group: 'vyapar_yatra',
+      descriptionHi: 'सोना-चांदी, आभूषण, म्यूचुअल फंड/शेयर निवेश, मोबाइल व लैपटॉप क्रय हेतु समृद्धिदायक मुहूर्त।',
       goodVaras: [0, 1, 3, 4, 5],
       goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 14, 15, 17, 21, 22, 26, 27],
       goodTithis: [2, 3, 5, 7, 10, 11, 12, 13, 15],
       preferShukla: false,
       avoidBhadra: true,
       avoidPanchak: false,
+      avoidKharmas: false,
       sourceRef: 'मुहूर्त चिंतामणि'
+    },
+    karz_mukti: {
+      id: 'karz_mukti',
+      nameHi: 'ऋण मोचन / कर्ज चुकाने की शुरुआत',
+      nameEn: 'Debt Repayment Start (Rin Mochan)',
+      group: 'vyapar_yatra',
+      descriptionHi: 'कर्ज की पहली किश्त चुकाने या ऋण मुक्ति संकल्प हेतु (मंगलवार को नया कर्ज वर्जित, बुध/सोम/चर नक्षत्र उत्तम)।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [1, 7, 8, 13, 15, 22, 23, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12],
+      preferShukla: false,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'मुहूर्त मार्तण्ड / ऋण मोचन नियम'
+    },
+    deva_pratishtha: {
+      id: 'deva_pratishtha',
+      nameHi: 'देव प्रतिष्ठा / मंदिर-मूर्ति स्थापना',
+      nameEn: 'Deity Consecration / Home Temple Setup',
+      group: 'adhyatm',
+      descriptionHi: 'घर के मंदिर या देवालय में मूर्ति स्थापना व प्राण-प्रतिष्ठा हेतु उत्तरायण/शुक्ल पक्ष एवं स्थिर नक्षत्र मुहूर्त।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [4, 7, 8, 12, 13, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13, 15],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: true,
+      avoidKharmas: true,
+      sourceRef: 'निर्णयसिंधु / प्रतिष्ठा मयूख'
+    },
+    mantra_diksha: {
+      id: 'mantra_diksha',
+      nameHi: 'मंत्र दीक्षा / गुरु दीक्षा / अनुष्ठान',
+      nameEn: 'Mantra Diksha / Sadhana Anushthan Start',
+      group: 'adhyatm',
+      descriptionHi: 'गुरु मंत्र दीक्षा, जप-अनुष्ठान, श्रीमद्भागवत कथा व महामृत्युंजय संकल्प हेतु सात्विक शुभ मुहूर्त।',
+      goodVaras: [0, 1, 3, 4, 5],
+      goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 15, 17, 21, 22, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13, 15],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'नारद पुराण / मंत्र महोदधि'
+    },
+    krishi_bija: {
+      id: 'krishi_bija',
+      nameHi: 'कृषि कर्म / बीज वपन / बोरिंग-नलकूप',
+      nameEn: 'Farming / Sowing / Borewell Drilling',
+      group: 'adhyatm',
+      descriptionHi: 'बीज बोने, हल चलाने, बगीचा लगाने व जल-बोरिंग/ट्यूबवेल खनन हेतु जलीय व स्थिर नक्षत्र मुहूर्त।',
+      goodVaras: [1, 3, 4, 5],
+      goodNakshatras: [4, 5, 8, 13, 14, 15, 17, 20, 22, 24, 26, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
+      preferShukla: true,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'कृषि पाराशर / मुहूर्त चिंतामणि'
+    },
+    aushadhi_sevan: {
+      id: 'aushadhi_sevan',
+      nameHi: 'शल्य क्रिया / जटिल चिकित्सा आरंभ',
+      nameEn: 'Surgery / Major Medical Treatment Start',
+      group: 'adhyatm',
+      descriptionHi: 'नियोजित शल्य क्रिया (ऑपरेशन) या दीर्घकालीन औषधि आरंभ हेतु अश्विनी/मृगशिरा/पुष्य व रिक्ता-रहित शुभ समय।',
+      goodVaras: [0, 1, 3, 4, 5],
+      goodNakshatras: [1, 4, 5, 7, 8, 13, 14, 15, 17, 22, 27],
+      goodTithis: [2, 3, 5, 7, 10, 11, 12, 13],
+      preferShukla: false,
+      avoidBhadra: true,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      sourceRef: 'सुश्रुत संहिता / मुहूर्त चिंतामणि'
+    },
+    sarvartha_amrit: {
+      id: 'sarvartha_amrit',
+      nameHi: 'सर्वार्थ सिद्धि / अमृत सिद्धि / गुरु-रवि पुष्य',
+      nameEn: 'Sarvartha Siddhi / Amrit Siddhi / Pushya Yogas',
+      group: 'adhyatm',
+      descriptionHi: 'सभी कार्यों में सिद्धि देने वाले सर्वार्थ सिद्धि, अमृत सिद्धि, गुरु पुष्य, रवि पुष्य व त्रिपुष्कर महायोग।',
+      goodVaras: [0, 1, 2, 3, 4, 5, 6],
+      goodNakshatras: [1, 4, 5, 7, 8, 12, 13, 15, 17, 21, 22, 26, 27],
+      goodTithis: [1, 2, 3, 5, 6, 7, 10, 11, 12, 13, 15],
+      preferShukla: false,
+      avoidBhadra: false,
+      avoidPanchak: false,
+      avoidKharmas: false,
+      requireSpecialYoga: true,
+      sourceRef: 'मुहूर्त चिंतामणि (मिश्र प्रकरण)'
     }
   };
 
@@ -2030,9 +2223,18 @@
         continue;
       }
 
-      // --- CLASSICAL MUHURTA CHINTAMANI EVALUATION (ALL 12 CATEGORIES + VIVAH FALLBACK) ---
+      // --- CLASSICAL MUHURTA CHINTAMANI EVALUATION (ALL 24 CATEGORIES + VIVAH FALLBACK) ---
       // Hard Exclusions: Amavasya, Rikta Tithis (4, 9, 14)
       if (p.tithi.isAmavasya || p.tithi.isRikta) continue;
+
+      // Hard Exclusion: Kharmas (Sun in Dhanu=9 or Meena=12) for Vivah/Griha/Upanayan/Deva Pratishtha
+      const isKharmas = p.sunSign && (p.sunSign.num === 9 || p.sunSign.num === 12);
+      if (categoryMeta.avoidKharmas && isKharmas) continue;
+
+      // Special Siddhi Yoga filter (sarvartha_amrit requires at least 1 special yoga)
+      if (categoryMeta.requireSpecialYoga && (!p.auspicious.specialYogas || p.auspicious.specialYogas.length === 0)) {
+        continue;
+      }
 
       // Hard Exclusion: High-severity Prithvi-loka Bhadra when forbidden
       if (categoryMeta.avoidBhadra && p.inauspicious.bhadra.active && p.inauspicious.bhadra.severity === 'high') {
@@ -2120,6 +2322,12 @@
       score = Math.max(50, Math.min(100, Math.round(score)));
       const grade = score >= 82 ? 'उत्तम' : (score >= 70 ? 'शुभ' : 'मध्यम');
 
+      if (category === 'yatra' && p.inauspicious.dishaShool) {
+        reasons.push('दिशाशूल: ' + (p.inauspicious.dishaShool.directionHi || '') + ' (' + (p.inauspicious.dishaShool.remedyHi || 'दही/पान खाकर प्रस्थान') + ')');
+      }
+      if (p.inauspicious.panchak && p.inauspicious.panchak.active) {
+        reasons.push('पंचक: ' + (p.inauspicious.panchak.typeHi || 'सक्रिय'));
+      }
       candidates.push({
         dateStr: curDate,
         varaHi: p.vara.nameHi,
@@ -2128,6 +2336,7 @@
         tithiEn: p.tithi.fullNameEn,
         nakshatraHi: p.nakshatra.nameHi,
         nakshatraEn: p.nakshatra.nameEn,
+        dishaShoolHi: p.inauspicious.dishaShool ? p.inauspicious.dishaShool.directionHi : '',
         yogaHi: p.yoga.nameHi,
         moonSignHi: p.moonSign.nameHi,
         score,
@@ -2223,41 +2432,30 @@
   // 10c. ACTIVITY-BASED AUSPICIOUS MUHURAT FINDER (30 / 60 / 90 DAYS OFFLINE)
   // =========================================================================
   const ACTIVITY_CATEGORY_ALIAS = {
-    'विवाह': 'vivah',
-    'vivah': 'vivah',
-    'marriage': 'vivah',
-    'गृह-प्रवेश': 'griha_pravesh',
-    'गृह प्रवेश': 'griha_pravesh',
-    'griha_pravesh': 'griha_pravesh',
-    'griha pravesh': 'griha_pravesh',
-    'वाहन खरीद': 'vahan',
-    'वाहन / गाड़ी': 'vahan',
-    'vahan': 'vahan',
-    'vehicle': 'vahan',
-    'नया व्यापार/दुकान': 'business',
-    'व्यापार / ऑफिस': 'business',
-    'व्यापार': 'business',
-    'business': 'business',
-    'भूमि पूजन': 'property',
-    'प्रॉपर्टी / भूमि': 'property',
-    'property': 'property',
-    'bhumi': 'property',
-    'नामकरण': 'namkaran',
-    'namkaran': 'namkaran',
-    'namakaran': 'namkaran',
-    'मुंडन': 'mundan',
-    'mundan': 'mundan',
-    'यात्रा': 'yatra',
-    'yatra': 'yatra',
-    'travel': 'yatra',
-    'नौकरी': 'job_career',
-    'job_career': 'job_career',
-    'अन्नप्राशन': 'annaprashan',
-    'annaprashan': 'annaprashan',
-    'विद्यारंभ': 'vidyarambh',
-    'vidyarambh': 'vidyarambh',
-    'सोना-निवेश': 'gold_electronics',
-    'gold_electronics': 'gold_electronics'
+    'विवाह': 'vivah', 'vivah': 'vivah', 'marriage': 'vivah',
+    'सगाई': 'sagai_roka', 'रोका': 'sagai_roka', 'sagai_roka': 'sagai_roka',
+    'गृह-प्रवेश': 'griha_pravesh', 'गृह प्रवेश': 'griha_pravesh', 'griha_pravesh': 'griha_pravesh', 'griha pravesh': 'griha_pravesh',
+    'गृह निर्माण': 'griha_arambh', 'स्लैब': 'griha_arambh', 'griha_arambh': 'griha_arambh',
+    'संपत्ति क्रय': 'sampatti_kray', 'रजिस्ट्री': 'sampatti_kray', 'sampatti_kray': 'sampatti_kray',
+    'वाहन खरीद': 'vahan', 'वाहन / गाड़ी': 'vahan', 'vahan': 'vahan', 'vehicle': 'vahan',
+    'नया व्यापार/दुकान': 'business', 'व्यापार / ऑफिस': 'business', 'व्यापार': 'business', 'business': 'business',
+    'कारखाना': 'udghatan_factory', 'मशीनरी': 'udghatan_factory', 'udghatan_factory': 'udghatan_factory',
+    'भूमि पूजन': 'property', 'प्रॉपर्टी / भूमि': 'property', 'property': 'property', 'bhumi': 'property',
+    'नामकरण': 'namkaran', 'namkaran': 'namkaran', 'namakaran': 'namkaran',
+    'मुंडन': 'mundan', 'mundan': 'mundan',
+    'कर्णवेध': 'karnavedha', 'karnavedha': 'karnavedha',
+    'उपनयन': 'upanayan', 'जनेऊ': 'upanayan', 'upanayan': 'upanayan',
+    'यात्रा': 'yatra', 'yatra': 'yatra', 'travel': 'yatra',
+    'नौकरी': 'job_career', 'job_career': 'job_career',
+    'अन्नप्राशन': 'annaprashan', 'annaprashan': 'annaprashan',
+    'विद्यारंभ': 'vidyarambh', 'vidyarambh': 'vidyarambh',
+    'सोना-निवेश': 'gold_electronics', 'gold_electronics': 'gold_electronics',
+    'ऋण मोचन': 'karz_mukti', 'karz_mukti': 'karz_mukti',
+    'देव प्रतिष्ठा': 'deva_pratishtha', 'deva_pratishtha': 'deva_pratishtha',
+    'मंत्र दीक्षा': 'mantra_diksha', 'mantra_diksha': 'mantra_diksha',
+    'कृषि कर्म': 'krishi_bija', 'krishi_bija': 'krishi_bija',
+    'शल्य क्रिया': 'aushadhi_sevan', 'चिकित्सा': 'aushadhi_sevan', 'aushadhi_sevan': 'aushadhi_sevan',
+    'सर्वार्थ सिद्धि': 'sarvartha_amrit', 'अमृत सिद्धि': 'sarvartha_amrit', 'sarvartha_amrit': 'sarvartha_amrit'
   };
 
   function resolveActivityCategory(activity) {
@@ -2267,13 +2465,25 @@
     if (ACTIVITY_CATEGORY_ALIAS[key]) return ACTIVITY_CATEGORY_ALIAS[key];
     if (MUHURTA_CATEGORIES[key]) return key;
     if (key.indexOf('विवाह') !== -1 || key.indexOf('vivah') !== -1) return 'vivah';
-    if (key.indexOf('गृह') !== -1 || key.indexOf('griha') !== -1) return 'griha_pravesh';
+    if (key.indexOf('सगाई') !== -1 || key.indexOf('रोका') !== -1) return 'sagai_roka';
+    if (key.indexOf('गृह प्रवेश') !== -1 || key.indexOf('गृह-प्रवेश') !== -1 || key.indexOf('griha_pravesh') !== -1) return 'griha_pravesh';
+    if (key.indexOf('निर्माण') !== -1 || key.indexOf('स्लैब') !== -1) return 'griha_arambh';
+    if (key.indexOf('रजिस्ट्री') !== -1 || key.indexOf('संपत्ति') !== -1) return 'sampatti_kray';
     if (key.indexOf('वाहन') !== -1 || key.indexOf('vahan') !== -1) return 'vahan';
+    if (key.indexOf('कारखाना') !== -1 || key.indexOf('मशीन') !== -1) return 'udghatan_factory';
     if (key.indexOf('व्यापार') !== -1 || key.indexOf('दुकान') !== -1 || key.indexOf('business') !== -1) return 'business';
     if (key.indexOf('भूमि') !== -1 || key.indexOf('property') !== -1) return 'property';
     if (key.indexOf('नामकरण') !== -1 || key.indexOf('namkaran') !== -1) return 'namkaran';
     if (key.indexOf('मुंडन') !== -1 || key.indexOf('mundan') !== -1) return 'mundan';
+    if (key.indexOf('कर्णवेध') !== -1) return 'karnavedha';
+    if (key.indexOf('उपनयन') !== -1 || key.indexOf('जनेऊ') !== -1) return 'upanayan';
     if (key.indexOf('यात्रा') !== -1 || key.indexOf('yatra') !== -1) return 'yatra';
+    if (key.indexOf('ऋण') !== -1 || key.indexOf('कर्ज') !== -1) return 'karz_mukti';
+    if (key.indexOf('प्रतिष्ठा') !== -1 || key.indexOf('मूर्ति') !== -1) return 'deva_pratishtha';
+    if (key.indexOf('मंत्र') !== -1 || key.indexOf('दीक्षा') !== -1) return 'mantra_diksha';
+    if (key.indexOf('कृषि') !== -1 || key.indexOf('बोरिंग') !== -1) return 'krishi_bija';
+    if (key.indexOf('शल्य') !== -1 || key.indexOf('चिकित्सा') !== -1) return 'aushadhi_sevan';
+    if (key.indexOf('सर्वार्थ') !== -1 || key.indexOf('अमृत') !== -1 || key.indexOf('पुष्य') !== -1) return 'sarvartha_amrit';
     return 'business';
   }
 

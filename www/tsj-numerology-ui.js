@@ -507,6 +507,35 @@
     return x;
   }
 
+  var VEDIC_GRID_LAYOUT = [
+    [3, 1, 9],
+    [6, 7, 5],
+    [2, 8, 4]
+  ];
+
+  var DASHA_PREDICTIONS = {
+    1: 'नई शुरुआत, नेतृत्व, सरकारी/प्रशासनिक लाभ, आत्मविश्वास व पदोन्नति के प्रबल योग।',
+    2: 'मन की संवेदनशीलता, कला/यात्रा, साझेदारी, माता का सुख व भावनात्मक निर्णय।',
+    3: 'ज्ञान, शिक्षा, संतान सुख, आध्यात्मिक उन्नति, सलाहकारी व वित्तीय विस्तार।',
+    4: 'तकनीकी कार्य, विदेश/ऑनलाइन अवसर, अचानक बदलाव व कठोर परिश्रम का समय।',
+    5: 'व्यापार, संवाद, नेटवर्किंग, यात्रा, लेखन व बौद्धिक सफलता का शुभ काल।',
+    6: 'परिवार, विवाह, वाहन/भवन सुख, कला-सौंदर्य व भौतिक समृद्धि का समय।',
+    7: 'शोध, एकांत चिंतन, आध्यात्मिक जागृति, गूढ़ विद्या व आंतरिक परिवर्तन।',
+    8: 'कर्मफल, न्याय, दीर्घकालिक संपत्ति, स्थिर उन्नति व धैर्य की परीक्षा।',
+    9: 'साहस, भूमि/प्रॉपर्टी, ऊर्जा, प्रतियोगिता में विजय व लक्ष्य प्राप्ति।'
+  };
+
+  function fmtDmy(d) {
+    var dd = String(d.getDate()).padStart(2, '0');
+    var mm = String(d.getMonth() + 1).padStart(2, '0');
+    var yyyy = d.getFullYear();
+    return dd + '-' + mm + '-' + yyyy;
+  }
+
+  function addDaysUtc(baseDate, days) {
+    return new Date(baseDate.getTime() + days * 86400000);
+  }
+
   function calcNumerologyDasha(dob, birthTime, targetDateIso) {
     var m = String(dob || '1993-08-15').match(/^(\d{4})-(\d{2})-(\d{2})$/);
     var by = m ? parseInt(m[1], 10) : 1993;
@@ -518,15 +547,94 @@
     var tDate = targetDateIso ? new Date(targetDateIso) : new Date();
     if (Number.isNaN(tDate.getTime())) tDate = new Date();
     var ty = tDate.getFullYear(), tm = tDate.getMonth() + 1, td = tDate.getDate();
+    var nowMs = tDate.getTime();
 
-    var age = Math.max(0, ty - by);
-    var cyclePos = age % 45;
-    var mdNum = moolank;
-    var acc = 0;
-    for (var step = 0; step < 9; step++) {
-      var cur = ((moolank - 1 + step) % 9) + 1;
-      if (cyclePos < acc + cur) { mdNum = cur; break; }
-      acc += cur;
+    // Build 18 Mahadashas (2 full 45-year cycles = 90 years from birth)
+    var birthAnchor = new Date(by, bm - 1, bd, 0, 0, 0, 0);
+    var cursor = new Date(birthAnchor.getTime());
+    var mahadashaList = [];
+    var activeMd = null;
+    var activeAd = null;
+    var activePd = null;
+
+    for (var cyc = 0; cyc < 2; cyc++) {
+      for (var step = 0; step < 9; step++) {
+        var mdNum = ((moolank - 1 + step) % 9) + 1;
+        var mdYears = mdNum; // Vedic Ank Dasha: 1=1yr, 2=2yr, ... 9=9yr (45 yr cycle)
+        var mdStart = new Date(cursor.getTime());
+        var mdEnd = new Date(mdStart.getFullYear() + mdYears, mdStart.getMonth(), mdStart.getDate(), 0, 0, 0, 0);
+        var isMdActive = (nowMs >= mdStart.getTime() && nowMs < mdEnd.getTime());
+        var totalMdMs = Math.max(86400000, mdEnd.getTime() - mdStart.getTime());
+
+        // 9 Antardashas proportional to (adNum / 45) inside Mahadasha
+        var antardashas = [];
+        var adCursorMs = mdStart.getTime();
+        for (var aStep = 0; aStep < 9; aStep++) {
+          var adNum = ((mdNum - 1 + aStep) % 9) + 1;
+          var adMs = (totalMdMs * adNum) / 45;
+          var adStart = new Date(adCursorMs);
+          var adEnd = (aStep === 8) ? new Date(mdEnd.getTime()) : new Date(adCursorMs + adMs);
+          var isAdActive = isMdActive && (nowMs >= adStart.getTime() && nowMs < adEnd.getTime());
+          var adObj = {
+            num: adNum,
+            planet: (PLANET_NUM_META[adNum] && PLANET_NUM_META[adNum].planet) || '',
+            startDate: fmtDmy(adStart),
+            endDate: fmtDmy(adEnd),
+            startMs: adStart.getTime(),
+            endMs: adEnd.getTime(),
+            isActive: isAdActive,
+            prediction: DASHA_PREDICTIONS[adNum] || ''
+          };
+          antardashas.push(adObj);
+          if (isAdActive) {
+            activeAd = adObj;
+            // Pratyantardasha inside active Antardasha
+            var pdCursorMs = adStart.getTime();
+            var adTotalMs = Math.max(86400000, adEnd.getTime() - adStart.getTime());
+            for (var pStep = 0; pStep < 9; pStep++) {
+              var pdNum = ((adNum - 1 + pStep) % 9) + 1;
+              var pdMs = (adTotalMs * pdNum) / 45;
+              var pdEndMs = (pStep === 8) ? adEnd.getTime() : (pdCursorMs + pdMs);
+              if (nowMs >= pdCursorMs && nowMs < pdEndMs) {
+                activePd = {
+                  num: pdNum,
+                  planet: (PLANET_NUM_META[pdNum] && PLANET_NUM_META[pdNum].planet) || '',
+                  startDate: fmtDmy(new Date(pdCursorMs)),
+                  endDate: fmtDmy(new Date(pdEndMs))
+                };
+              }
+              pdCursorMs = pdEndMs;
+            }
+          }
+          adCursorMs = adEnd.getTime();
+        }
+
+        var mdObj = {
+          index: mahadashaList.length,
+          num: mdNum,
+          planet: (PLANET_NUM_META[mdNum] && PLANET_NUM_META[mdNum].planet) || '',
+          years: mdYears,
+          startDate: fmtDmy(mdStart),
+          endDate: fmtDmy(mdEnd),
+          isActive: isMdActive,
+          prediction: DASHA_PREDICTIONS[mdNum] || '',
+          antardashas: antardashas
+        };
+        mahadashaList.push(mdObj);
+        if (isMdActive) activeMd = mdObj;
+        cursor = mdEnd;
+      }
+    }
+
+    if (!activeMd && mahadashaList.length) {
+      activeMd = mahadashaList[0];
+      activeAd = activeMd.antardashas[0];
+    }
+    if (!activeAd && activeMd && activeMd.antardashas.length) {
+      activeAd = activeMd.antardashas[0];
+    }
+    if (!activePd && activeAd) {
+      activePd = { num: activeAd.num, planet: activeAd.planet, startDate: activeAd.startDate, endDate: activeAd.endDate };
     }
 
     var personalYear = reduce1to9(bd + bm + reduce1to9(ty)) || 1;
@@ -538,13 +646,17 @@
     return {
       moolank: moolank,
       bhagyank: bhagyank,
-      mahadashaNum: mdNum,
-      mahadashaPlanet: (PLANET_NUM_META[mdNum] && PLANET_NUM_META[mdNum].planet) || '',
+      mahadashaNum: activeMd ? activeMd.num : moolank,
+      mahadashaPlanet: activeMd ? activeMd.planet : ((PLANET_NUM_META[moolank] && PLANET_NUM_META[moolank].planet) || ''),
+      activeMd: activeMd,
+      activeAd: activeAd,
+      activePd: activePd,
+      mahadashaList: mahadashaList,
       personalYear: personalYear,
       personalMonth: personalMonth,
       personalDay: personalDay,
       timeAnk: timeAnk,
-      formulaHi: 'सूत्र: मूलांक = जन्म दिन (' + bd + ') का योग = ' + moolank + ' | भाग्यांक = पूरी जन्मतिथि का योग = ' + bhagyank + ' | वर्षांक (' + ty + ') = ' + personalYear
+      formulaHi: 'सूत्र: मूलांक = जन्म दिन (' + bd + ') = ' + moolank + ' | भाग्यांक = पूर्ण जन्मतिथि = ' + bhagyank + ' | वर्षांक (' + ty + ') = ' + personalYear
     };
   }
 
@@ -576,6 +688,7 @@
     ensureStyles();
 
     var currentCtx = ctx || {};
+    var api = currentCtx.api || (root && root.astroAPI);
     var rec = currentCtx.activeChartRecord || currentCtx.rec || currentCtx.chart || {};
     var meta = rec.meta || {};
     var initGender = String(rec.gender || meta.gender || 'male').toLowerCase();
@@ -585,162 +698,278 @@
     var state = {
       name: String(rec.display_name || rec.name || rec.client_name || meta.name || '').trim(),
       dob: String(rec.birth_date || rec.birthDate || rec.dob || meta.birthDate || '1995-08-15').slice(0, 10),
+      birthTime: String(rec.birth_time || rec.birthTime || meta.birthTime || '06:30'),
       gender: initGender,
       mobile: String(rec.phone || rec.mobile || rec.contact || '').trim(),
-      includeDerived: false,
+      includeDerived: true,
       selectedCell: 5,
+      activeMode: (opts && opts.activeMode) || 'dasha',
+      selectedMdIndex: -1,
+      savedCharts: [],
+      selectedChartId: rec.id || '',
       toast: ''
     };
 
     var mounted = true;
 
+    async function loadSavedChartsList() {
+      try {
+        if (api && typeof api.listCharts === 'function') {
+          var list = await api.listCharts();
+          if (Array.isArray(list) && mounted) {
+            state.savedCharts = list;
+            render();
+          }
+        }
+      } catch (_e) {}
+    }
+
+    function renderGridHtml(layout, counts, res, titlePrefix) {
+      var html = '';
+      for (var r = 0; r < 3; r++) {
+        for (var c = 0; c < 3; c++) {
+          var n = layout[r][c];
+          var cnt = counts[n] || 0;
+          var cls = 'tsj-loshu-cell ' + (cnt > 0 ? 'is-present' : 'is-missing') + (state.selectedCell === n ? ' is-selected' : '');
+          var rep = cnt > 0 ? Array(cnt + 1).join(String(n)) : String(n);
+          var pName = (PLANET_NUM_META[n] && PLANET_NUM_META[n].planet) || '';
+          html += '<button type="button" class="' + cls + '" data-num-action="select-cell" data-cell="' + n + '">' +
+            '<div style="font-size:10.5px;color:#64748b;font-weight:700;">' + esc(pName) + '</div>' +
+            '<div class="tsj-loshu-num">' + esc(rep) + '</div>' +
+            '<div class="tsj-loshu-cnt">' + (cnt > 0 ? (cnt + '×') : 'नहीं') + '</div>' +
+          '</button>';
+        }
+      }
+      return html;
+    }
+
     function render() {
       if (!mounted) return;
       var res = evaluateNumerology(state);
+      var dasha = calcNumerologyDasha(state.dob, state.birthTime || '06:30');
+      var mob = analyzeMobileNumerology(state.mobile || '');
+      var mMeta = PLANET_NUM_META[dasha.moolank] || PLANET_NUM_META[1];
+      var bMeta = PLANET_NUM_META[dasha.bhagyank] || PLANET_NUM_META[1];
       var selMeta = NUM_META[state.selectedCell] || NUM_META[5];
       var selCount = res.loShu.counts[state.selectedCell] || 0;
 
-      var loShuCellsHtml = '';
-      for (var r = 0; r < 3; r++) {
-        for (var c = 0; c < 3; c++) {
-          var n = LOSHU_LAYOUT[r][c];
-          var cnt = res.loShu.counts[n] || 0;
-          var cls = 'tsj-loshu-cell ' + (cnt > 0 ? 'is-present' : 'is-missing') + (state.selectedCell === n ? ' is-selected' : '');
-          var rep = cnt > 0 ? Array(cnt + 1).join(String(n)) : String(n);
-          loShuCellsHtml += '<button type="button" class="' + cls + '" data-num-action="select-cell" data-cell="' + n + '">' +
-            '<div class="tsj-loshu-num">' + esc(rep) + '</div>' +
-            '<div class="tsj-loshu-cnt">' + (cnt > 0 ? (cnt + ' बार उपस्थित') : 'अनुपस्थित') + '</div>' +
-            '</button>';
-        }
+      if (state.selectedMdIndex < 0 && dasha.activeMd) {
+        state.selectedMdIndex = dasha.activeMd.index;
       }
+      var inspectedMd = (dasha.mahadashaList && dasha.mahadashaList[state.selectedMdIndex]) || dasha.activeMd || dasha.mahadashaList[0];
 
+      var mode = state.activeMode || 'dasha';
+      var savedOpts = state.savedCharts.length
+        ? ('<option value="">-- सेव कुंडली से डेटा चुनें --</option>' + state.savedCharts.map(function (ch) {
+            var sel = String(ch.id) === String(state.selectedChartId) ? ' selected' : '';
+            return '<option value="' + esc(ch.id) + '"' + sel + '>' + esc((ch.display_name || ch.name || 'कुंडली') + (ch.birth_date ? ' (' + ch.birth_date + ')' : '')) + '</option>';
+          }).join(''))
+        : '<option value="">-- मैन्युअल विवरण दर्ज करें --</option>';
+
+      var tabBarHtml = '<div class="tsj-num-mode-bar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">' +
+        [
+          { id: 'dasha',  label: '⏳ अंक दशा (MD/AD/PD)' },
+          { id: 'vedic',  label: '🕉️ वैदिक अंक कुंडली' },
+          { id: 'loshu',  label: '⊞ लो-शू व राजयोग' },
+          { id: 'name',   label: '✍️ नाम सुधार (Chaldean)' },
+          { id: 'mobile', label: '📱 मोबाइल व वाहन अंक' }
+        ].map(function (m) {
+          var active = mode === m.id;
+          return '<button type="button" data-num-action="switch-mode" data-mode="' + m.id + '" style="padding:8px 12px;min-height:42px;border-radius:9px;cursor:pointer;font-size:12.5px;font-weight:700;border:1px solid ' + (active ? '#7A1E1E' : '#C89B3C') + ';background:' + (active ? '#7A1E1E' : '#FFF7E2') + ';color:' + (active ? '#fff' : '#7A1E1E') + ';">' + m.label + '</button>';
+        }).join('') +
+      '</div>';
+
+      // Tab 1: Premium Ank Dasha System (MD / AD / PD / Personal Year-Month-Day)
+      var mdRowsHtml = (dasha.mahadashaList || []).map(function (md) {
+        var isSel = inspectedMd && inspectedMd.index === md.index;
+        var bg = md.isActive ? '#ecfdf5' : (isSel ? '#fffbeb' : '#ffffff');
+        var bd = md.isActive ? '#16a34a' : (isSel ? '#d97706' : '#e2e8f0');
+        return '<tr data-num-action="select-md" data-md-idx="' + md.index + '" style="cursor:pointer;background:' + bg + ';border-left:4px solid ' + bd + ';">' +
+          '<td style="padding:8px;font-weight:700;color:#312e81;">' + md.num + ' (' + esc(md.planet) + ')' + (md.isActive ? ' <span style="background:#16a34a;color:#fff;font-size:10px;padding:2px 6px;border-radius:999px;">सक्रिय</span>' : '') + '</td>' +
+          '<td style="padding:8px;white-space:nowrap;">' + esc(md.startDate) + ' → ' + esc(md.endDate) + '</td>' +
+          '<td style="padding:8px;text-align:center;">' + md.years + ' वर्ष</td>' +
+          '<td style="padding:8px;font-size:12px;">' + esc(md.prediction) + '</td>' +
+        '</tr>';
+      }).join('');
+
+      var adRowsHtml = (inspectedMd && inspectedMd.antardashas ? inspectedMd.antardashas : []).map(function (ad) {
+        return '<tr style="background:' + (ad.isActive ? '#fef3c7' : '#fff') + ';">' +
+          '<td style="padding:7px;font-weight:700;">' + inspectedMd.num + ' / ' + ad.num + ' (' + esc(ad.planet) + ')' + (ad.isActive ? ' ★' : '') + '</td>' +
+          '<td style="padding:7px;white-space:nowrap;">' + esc(ad.startDate) + ' → ' + esc(ad.endDate) + '</td>' +
+          '<td style="padding:7px;font-size:12px;">' + esc(ad.prediction) + '</td>' +
+        '</tr>';
+      }).join('');
+
+      var dashaSectionHtml =
+        '<div class="tsj-num-card" style="background:#fffaf2;border:1.5px solid #d49a3a;">' +
+          '<h3 style="margin:0 0 8px;color:#7A1E1E;font-size:1.05rem;">⏳ सक्रिय वैदिक अंक दशा (महादशा • अंतर्दशा • प्रत्यंतर • वर्षांक)</h3>' +
+          '<div style="font-size:12.5px;color:#5a4332;margin-bottom:10px;">' + esc(dasha.formulaHi) + '</div>' +
+          '<div class="tsj-num-kpis">' +
+            '<div class="tsj-num-kpi" style="background:#ecfdf5;border-color:#86efac;"><div class="tsj-num-kpi-lbl">सक्रिय अंक महादशा (MD)</div><div class="tsj-num-kpi-val" style="color:#166534;">' + (dasha.activeMd ? (dasha.activeMd.num + ' — ' + esc(dasha.activeMd.planet)) : dasha.mahadashaNum) + '</div><div class="tsj-num-kpi-sub">' + (dasha.activeMd ? (esc(dasha.activeMd.startDate) + ' से ' + esc(dasha.activeMd.endDate)) : '') + '</div></div>' +
+            '<div class="tsj-num-kpi" style="background:#fffbeb;border-color:#fcd34d;"><div class="tsj-num-kpi-lbl">सक्रिय अंतर्दशा (AD)</div><div class="tsj-num-kpi-val" style="color:#92400e;">' + (dasha.activeAd ? (dasha.activeAd.num + ' — ' + esc(dasha.activeAd.planet)) : '—') + '</div><div class="tsj-num-kpi-sub">' + (dasha.activeAd ? (esc(dasha.activeAd.startDate) + ' से ' + esc(dasha.activeAd.endDate)) : '') + '</div></div>' +
+            '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">प्रत्यंतर दशा (PD)</div><div class="tsj-num-kpi-val">' + (dasha.activePd ? (dasha.activePd.num + ' — ' + esc(dasha.activePd.planet)) : '—') + '</div><div class="tsj-num-kpi-sub">' + (dasha.activePd ? (esc(dasha.activePd.startDate) + ' से ' + esc(dasha.activePd.endDate)) : '') + '</div></div>' +
+            '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">वर्षांक / मासांक / दिनांकांक</div><div class="tsj-num-kpi-val">' + dasha.personalYear + ' / ' + dasha.personalMonth + ' / ' + dasha.personalDay + '</div><div class="tsj-num-kpi-sub">वर्ष स्वामी: ' + esc((PLANET_NUM_META[dasha.personalYear] || {}).planet || '') + '</div></div>' +
+          '</div>' +
+          '<div style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px;margin-bottom:12px;font-size:13px;">' +
+            '<strong>🌟 वर्तमान दशा फलित:</strong> ' + esc((dasha.activeMd && dasha.activeMd.prediction) || '') + ' ' + esc((dasha.activeAd && dasha.activeAd.prediction) || '') +
+          '</div>' +
+          '<div style="font-weight:700;color:#7A1E1E;margin-bottom:6px;">📅 पूर्ण अंक महादशा चक्र (किसी भी पंक्ति पर टैप कर उसकी अंतर्दशा देखें):</div>' +
+          '<div class="table-wrap" style="margin-bottom:12px;"><table style="width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;">' +
+            '<thead><tr style="background:#f3e8d2;color:#5a2d0c;"><th style="padding:7px;text-align:left;">महादशा अंक</th><th style="padding:7px;text-align:left;">अवधि (तारीख)</th><th style="padding:7px;">वर्ष</th><th style="padding:7px;text-align:left;">मुख्य प्रभाव</th></tr></thead>' +
+            '<tbody>' + mdRowsHtml + '</tbody>' +
+          '</table></div>' +
+          '<div style="font-weight:700;color:#7A1E1E;margin-bottom:6px;">🔎 चयनित महादशा [' + (inspectedMd ? (inspectedMd.num + ' — ' + esc(inspectedMd.planet)) : '') + '] की 9 अंतर्दशाएँ:</div>' +
+          '<div class="table-wrap"><table style="width:100%;border-collapse:collapse;font-size:12.5px;background:#fff;">' +
+            '<thead><tr style="background:#eef2ff;color:#312e81;"><th style="padding:7px;text-align:left;">MD / AD</th><th style="padding:7px;text-align:left;">अवधि</th><th style="padding:7px;text-align:left;">फलित</th></tr></thead>' +
+            '<tbody>' + adRowsHtml + '</tbody>' +
+          '</table></div>' +
+        '</div>';
+
+      // Tab 2: Vedic Grid + Core Numbers
+      var vedicSectionHtml =
+        '<div class="tsj-num-card">' +
+          '<h3 style="margin:0 0 10px;font-size:1rem;">🕉️ वैदिक अंक कुंडली (3×3 Vedic Grid: 3-1-9 / 6-7-5 / 2-8-4)</h3>' +
+          '<div class="tsj-loshu-wrap">' +
+            '<div class="tsj-loshu-grid">' + renderGridHtml(VEDIC_GRID_LAYOUT, res.loShu.counts, res, 'Vedic') + '</div>' +
+            '<div style="background:#fffaf2;border:1px solid #d49a3a;border-radius:10px;padding:12px;font-size:13px;">' +
+              '<div style="font-weight:800;color:#7A1E1E;margin-bottom:6px;">अंक ' + state.selectedCell + ' — ' + esc(selMeta.planet) + ' (' + (selCount > 0 ? (selCount + ' बार') : 'अनुपस्थित') + ')</div>' +
+              '<p style="margin:4px 0;"><strong>स्वभाव:</strong> ' + esc(selMeta.trait) + '</p>' +
+              '<p style="margin:4px 0;"><strong>मित्र अंक:</strong> ' + esc(mMeta.friendly) + ' | <strong>शुभ वार:</strong> ' + esc(mMeta.day) + '</p>' +
+              '<p style="margin:6px 0 0;color:#9a3412;"><strong>उपाय:</strong> ' + esc(selMeta.missingRemedy) + '</p>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="tsj-num-card">' +
+          '<h3 style="margin:0 0 8px;font-size:1rem;">🙏 अनुपस्थित अंक व वैदिक उपाय</h3>' +
+          '<ul style="margin:0;padding-left:18px;font-size:.86rem;">' + (res.loShu.missing.map(function (m) {
+            return '<li style="margin-bottom:6px;"><strong>अंक ' + m.num + ' (' + esc(m.meta.planet) + '):</strong> ' + esc(m.meta.missingRemedy) + '</li>';
+          }).join('') || '<li>बधाई! सभी 1 से 9 अंक उपस्थित हैं।</li>') + '</ul>' +
+        '</div>';
+
+      // Tab 3: Lo-Shu Grid & 8 Planes
       var planesHtml = res.loShu.planes.map(function (pl) {
         return '<div class="tsj-num-plane' + (pl.complete ? ' is-complete' : '') + '">' +
           '<strong>' + esc(pl.name) + '</strong> — <span>' + pl.pct + '% (' + pl.hits + '/3)</span>' +
           '<div style="color:#475569;margin-top:2px;">' + esc(pl.desc) + '</div>' +
-          '</div>';
+        '</div>';
       }).join('');
 
-      var missingHtml = res.loShu.missing.map(function (m) {
-        return '<li style="margin-bottom:6px;"><strong>अंक ' + m.num + ' (' + esc(m.meta.planet) + '):</strong> ' + esc(m.meta.missingRemedy) + '</li>';
-      }).join('');
-
-      var mobHtml = res.mobileAnalysis ? (
-        '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;">' +
-        '<div><strong>मोबाइल अंक:</strong> ' + esc(res.mobileAnalysis.digits) + '</div>' +
-        '<div><strong>कुल योग:</strong> ' + res.mobileAnalysis.sum + ' → <strong>' + res.mobileAnalysis.single + '</strong> (' + esc(res.mobileAnalysis.planet) + ')</div>' +
-        '<div><strong>निर्णय:</strong> <span style="font-weight:700;color:#312e81;">' + esc(res.mobileAnalysis.verdict) + ' (' + res.mobileAnalysis.score + '/100)</span></div>' +
-        '</div>' +
-        (res.mobileAnalysis.notes.length ? '<ul style="margin:6px 0 0;padding-left:18px;font-size:.84rem;">' + res.mobileAnalysis.notes.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>' : '')
-      ) : '<p style="margin:0;color:#64748b;font-size:.86rem;">10-अंकीय मोबाइल नंबर दर्ज करें और उसकी शुभता जानें।</p>';
-
-      container.innerHTML = '<div class="tsj-num-wrap">' +
-        '<div class="tsj-num-hero"><h2>🔢 सम्पूर्ण अंक ज्योतिष एवं लो-शू ग्रिड (Numerology)</h2><p>मूलांक, भाग्यांक, कुआ नंबर, लो-शू राजयोग, Chaldean/Pythagorean नाम व मोबाइल शुभता विश्लेषण</p></div>' +
+      var loShuSectionHtml =
         '<div class="tsj-num-card">' +
-        '<div class="tsj-num-mode-bar" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;">' +
-        [
-          { id: 'vedic', label: '🕉️ वैदिक अंक ज्योतिष' },
-          { id: 'dasha', label: '⏳ अंक दशा प्रणाली' },
-          { id: 'mobile', label: '📱 मोबाइल न्यूमरोलॉजी' },
-          { id: 'name', label: '✍️ नाम न्यूमरोलॉजी' },
-          { id: 'loshu', label: '⊞ लो-शु (वैकल्पिक)' }
-        ].map(function (m) {
-          var active = (state.activeMode || 'vedic') === m.id;
-          return '<button type="button" data-num-action="switch-mode" data-mode="' + m.id + '" style="padding:8px 12px;min-height:40px;border-radius:9px;cursor:pointer;font-size:12.5px;font-weight:700;border:1px solid ' + (active ? '#7A1E1E' : '#C89B3C') + ';background:' + (active ? '#7A1E1E' : '#FFF7E2') + ';color:' + (active ? '#fff' : '#7A1E1E') + ';">' + m.label + '</button>';
-        }).join('') +
-      '</div>' +
-      (function () {
-        var dasha = calcNumerologyDasha(state.dob, state.birthTime || '06:30');
-        var mob = analyzeMobileNumerology(state.mobile || '9876543210');
-        var mMeta = PLANET_NUM_META[dasha.moolank] || PLANET_NUM_META[1];
-        var bMeta = PLANET_NUM_META[dasha.bhagyank] || PLANET_NUM_META[1];
-        return '<div style="background:#fffaf2;border:1px solid #d49a3a;border-radius:12px;padding:12px;margin-bottom:12px;">' +
-          '<div style="font-weight:800;color:#7A1E1E;margin-bottom:6px;">📘 वैदिक अंक ज्योतिष + दशा + मोबाइल विश्लेषण (स्वयं सीखें)</div>' +
-          '<div style="font-size:12.5px;color:#5a4332;margin-bottom:8px;">' + esc(dasha.formulaHi) + '</div>' +
-          '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px;font-size:12.5px;">' +
-            '<div style="background:#fff;padding:8px;border-radius:8px;border:1px solid #e6d3b3;"><strong>मूलांक ' + dasha.moolank + ' (' + mMeta.planet + ')</strong><br>मित्र: ' + mMeta.friendly + ' | शत्रु: ' + mMeta.enemy + '<br>शुभ वार: ' + mMeta.day + ' | रंग: ' + mMeta.color + '<br>मंत्र: ' + mMeta.mantra + '</div>' +
-            '<div style="background:#fff;padding:8px;border-radius:8px;border:1px solid #e6d3b3;"><strong>भाग्यांक ' + dasha.bhagyank + ' (' + bMeta.planet + ')</strong><br>वर्तमान अंक महादशा: <strong>' + dasha.mahadashaNum + ' (' + dasha.mahadashaPlanet + ')</strong><br>वर्षांक: <strong>' + dasha.personalYear + '</strong> · मासांक: <strong>' + dasha.personalMonth + '</strong> · दिनांकांक: <strong>' + dasha.personalDay + '</strong></div>' +
-            '<div style="background:#fff;padding:8px;border-radius:8px;border:1px solid #e6d3b3;"><strong>📱 मोबाइल विश्लेषण (' + esc(state.mobile || 'नंबर डालें') + ')</strong><br>' + esc(mob.adviceHi) + '<br>पेयर: ' + mob.pairs.slice(0, 6).map(function (pr) { return pr.pair + '(' + pr.status + ')'; }).join(', ') + '</div>' +
+          '<h3 style="margin:0 0 10px;font-size:1rem;">⊞ इंटरैक्टिव 3×3 लो-शू ग्रिड एवं 8 राजयोग रेखाएँ</h3>' +
+          '<div class="tsj-loshu-wrap">' +
+            '<div class="tsj-loshu-grid">' + renderGridHtml(LOSHU_LAYOUT, res.loShu.counts, res, 'LoShu') + '</div>' +
+            '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;">' +
+              '<div style="font-weight:800;font-size:1rem;color:#312e81;">अंक ' + state.selectedCell + ' — ' + esc(selMeta.planet) + ' (' + (selCount > 0 ? (selCount + ' बार उपस्थित') : 'अनुपस्थित') + ')</div>' +
+              '<div style="font-size:.83rem;color:#475569;margin:4px 0;"><strong>तत्व/दिशा:</strong> ' + esc(selMeta.element) + ' • ' + esc(selMeta.direction) + '</div>' +
+              '<p style="margin:6px 0;font-size:.86rem;"><strong>स्वभाव:</strong> ' + esc(selMeta.trait) + '</p>' +
+              '<p style="margin:6px 0 0;font-size:.86rem;color:#9a3412;"><strong>उपाय/संतुलन:</strong> ' + esc(selMeta.missingRemedy) + '</p>' +
+            '</div>' +
+          '</div>' +
+          '<div class="tsj-num-planes">' + planesHtml + '</div>' +
+        '</div>';
+
+      // Tab 4: Chaldean & Pythagorean Name Correction
+      var letterBreak = (res.chaldean.letters || []).map(function (lt) {
+        return lt.ch + '(' + lt.val + ')';
+      }).join(' + ');
+
+      var nameSectionHtml =
+        '<div class="tsj-num-card">' +
+          '<h3 style="margin:0 0 8px;font-size:1rem;">✍️ नाम ऊर्जा विश्लेषण व स्पेलिंग सुधार (Chaldean & Pythagorean)</h3>' +
+          (letterBreak ? '<div style="background:#fffaf2;border:1px solid #d49a3a;border-radius:8px;padding:8px 10px;font-size:12.5px;margin-bottom:10px;"><strong>अक्षर गणना:</strong> ' + esc(letterBreak) + ' = <strong>' + res.chaldean.compound + ' → ' + res.chaldean.single + '</strong></div>' : '') +
+          '<div class="tsj-num-grid">' +
+            '<div style="background:#f8fafc;padding:12px;border-radius:9px;border:1px solid #e2e8f0;">' +
+              '<strong>Chaldean नाम अंक</strong>' +
+              '<div style="font-size:1.25rem;font-weight:800;color:#312e81;margin:4px 0;">' + (res.chaldean.compound || '—') + ' → ' + (res.chaldean.single || '—') + '</div>' +
+              '<div style="font-size:.84rem;color:#475569;">' + esc(res.nameCompat) + '</div>' +
+            '</div>' +
+            '<div style="background:#f8fafc;padding:12px;border-radius:9px;border:1px solid #e2e8f0;">' +
+              '<strong>Pythagorean प्रणाली</strong>' +
+              '<div style="font-size:.95rem;font-weight:700;color:#312e81;margin:4px 0;">Expression: ' + (res.pythagorean.expression || '—') + ' | Soul: ' + (res.pythagorean.soulUrge || '—') + ' | Personality: ' + (res.pythagorean.personality || '—') + '</div>' +
+              '<div style="font-size:.82rem;color:#475569;">कुल योग: ' + (res.pythagorean.compound || '—') + '</div>' +
+            '</div>' +
+          '</div>' +
+          '<div style="margin-top:10px;background:#f0fdf4;border:1px solid #86efac;border-radius:9px;padding:10px;font-size:12.5px;color:#166534;">' +
+            '<strong>💡 नाम सुधार टिप:</strong> आपके मूलांक (' + res.moolank + ') के मित्र अंक <strong>' + esc(mMeta.friendly) + '</strong> हैं। व्यापार/प्रसिद्धि के लिए शुभ यौगिक (Compound) नाम योग: <strong>19 (1), 23 (5), 24 (6), 27 (9), 32 (5), 37 (1), 41 (5), 45 (9)</strong> श्रेष्ठ माने जाते हैं।' +
           '</div>' +
         '</div>';
-      })() +
-      '<div class="tsj-num-grid">' +
-        '<div><label class="tsj-num-label" for="tsj-num-name">पूरा नाम (English में)</label><input id="tsj-num-name" type="text" class="tsj-num-input" data-num-input="name" value="' + esc(state.name) + '" placeholder="जैसे: Ankit Sharma"></div>' +
-        '<div><label class="tsj-num-label" for="tsj-num-dob">जन्म तिथि (DOB)</label><input id="tsj-num-dob" type="date" class="tsj-num-input" data-num-input="dob" value="' + esc(state.dob) + '"></div>' +
-        '<div><label class="tsj-num-label" for="tsj-num-gender">लिंग (कुआ नंबर हेतु)</label><select id="tsj-num-gender" class="tsj-num-select" data-num-input="gender"><option value="male"' + (state.gender === 'male' ? ' selected' : '') + '>पुरुष (Male)</option><option value="female"' + (state.gender === 'female' ? ' selected' : '') + '>महिला (Female)</option></select></div>' +
-        '<div><label class="tsj-num-label" for="tsj-num-mob">मोबाइल नंबर</label><input id="tsj-num-mob" type="tel" class="tsj-num-input" data-num-input="mobile" value="' + esc(state.mobile) + '" placeholder="10 अंकों का मोबाइल नंबर"></div>' +
-        '</div>' +
-        '<label style="display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:.83rem;cursor:pointer;">' +
-        '<input type="checkbox" data-num-input="includeDerived"' + (state.includeDerived ? ' checked' : '') + '> लो-शू ग्रिड में मूलांक, भाग्यांक व कुआ नंबर भी शामिल करें' +
-        '</label>' +
-        (state.toast ? '<div class="tsj-num-toast">' + esc(state.toast) + '</div>' : '') +
+
+      // Tab 5: Mobile & Vehicle Number Analyzer
+      var mobSectionHtml =
+        '<div class="tsj-num-card">' +
+          '<h3 style="margin:0 0 8px;font-size:1rem;">📱 मोबाइल व वाहन नंबर शुभता विश्लेषण</h3>' +
+          (res.mobileAnalysis ? (
+            '<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:10px;">' +
+              '<div><strong>नंबर:</strong> ' + esc(res.mobileAnalysis.digits) + '</div>' +
+              '<div><strong>कुल योग:</strong> ' + res.mobileAnalysis.sum + ' → <strong>' + res.mobileAnalysis.single + '</strong> (' + esc(res.mobileAnalysis.planet) + ')</div>' +
+              '<div><strong>निर्णय:</strong> <span style="font-weight:700;color:#312e81;">' + esc(res.mobileAnalysis.verdict) + ' (' + res.mobileAnalysis.score + '/100)</span></div>' +
+            '</div>' +
+            '<div style="font-size:12.5px;background:#fffaf2;border:1px solid #d49a3a;border-radius:8px;padding:9px;margin-bottom:8px;">' + esc(mob.adviceHi) + '</div>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:6px;">' +
+              (mob.pairs || []).map(function (pr) {
+                var bad = pr.status === 'सावधानी';
+                return '<span style="padding:4px 8px;border-radius:6px;font-size:12px;font-weight:700;background:' + (bad ? '#fef2f2' : '#f0fdf4') + ';color:' + (bad ? '#b91c1c' : '#166534') + ';border:1px solid ' + (bad ? '#fecaca' : '#bbf7d0') + ';">' + esc(pr.pair) + ' (' + esc(pr.status) + ')</span>';
+              }).join('') +
+            '</div>' +
+            (res.mobileAnalysis.notes.length ? '<ul style="margin:8px 0 0;padding-left:18px;font-size:.84rem;">' + res.mobileAnalysis.notes.map(function (w) { return '<li>' + esc(w) + '</li>'; }).join('') + '</ul>' : '')
+          ) : '<p style="margin:0;color:#64748b;font-size:.88rem;">ऊपर बॉक्स में 10-अंकीय मोबाइल नंबर या गाड़ी के अंतिम 4 अंक दर्ज करें।</p>') +
+        '</div>';
+
+      var activeBodyHtml = mode === 'dasha' ? dashaSectionHtml
+        : (mode === 'vedic' ? vedicSectionHtml
+        : (mode === 'loshu' ? loShuSectionHtml
+        : (mode === 'name' ? nameSectionHtml : mobSectionHtml)));
+
+      container.innerHTML = '<div class="tsj-num-wrap">' +
+        '<div class="tsj-num-hero"><h2>🔢 प्रीमियम वैदिक अंक ज्योतिष एवं दशा (Numerology)</h2><p>अंक महादशा/अंतर्दशा • वैदिक व लो-शू ग्रिड • Chaldean नाम सुधार • मोबाइल अंक विश्लेषण</p></div>' +
+        '<div class="tsj-num-card">' +
+          '<div style="margin-bottom:10px;">' +
+            '<label class="tsj-num-label" for="tsj-num-saved">📂 सेव कुंडली से 1-क्लिक में विवरण भरें:</label>' +
+            '<select id="tsj-num-saved" class="tsj-num-select" data-num-input="savedChart">' + savedOpts + '</select>' +
+          '</div>' +
+          '<div class="tsj-num-grid">' +
+            '<div><label class="tsj-num-label" for="tsj-num-name">पूरा नाम (English में)</label><input id="tsj-num-name" type="text" class="tsj-num-input" data-num-input="name" value="' + esc(state.name) + '" placeholder="जैसे: Ankit Sharma"></div>' +
+            '<div><label class="tsj-num-label" for="tsj-num-dob">जन्म तिथि (DOB)</label><input id="tsj-num-dob" type="date" class="tsj-num-input" data-num-input="dob" value="' + esc(state.dob) + '"></div>' +
+            '<div><label class="tsj-num-label" for="tsj-num-gender">लिंग (कुआ नंबर हेतु)</label><select id="tsj-num-gender" class="tsj-num-select" data-num-input="gender"><option value="male"' + (state.gender === 'male' ? ' selected' : '') + '>पुरुष (Male)</option><option value="female"' + (state.gender === 'female' ? ' selected' : '') + '>महिला (Female)</option></select></div>' +
+            '<div><label class="tsj-num-label" for="tsj-num-mob">मोबाइल / वाहन नंबर</label><input id="tsj-num-mob" type="tel" class="tsj-num-input" data-num-input="mobile" value="' + esc(state.mobile) + '" placeholder="10 अंकों का मोबाइल नंबर"></div>' +
+          '</div>' +
+          '<label style="display:inline-flex;align-items:center;gap:6px;margin-top:10px;font-size:.83rem;cursor:pointer;">' +
+            '<input type="checkbox" data-num-input="includeDerived"' + (state.includeDerived ? ' checked' : '') + '> ग्रिड में मूलांक, भाग्यांक व कुआ नंबर शामिल करें' +
+          '</label>' +
+          (state.toast ? '<div class="tsj-num-toast">' + esc(state.toast) + '</div>' : '') +
         '</div>' +
 
         '<div class="tsj-num-kpis">' +
-        '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">मूलांक (Moolank)</div><div class="tsj-num-kpi-val">' + res.moolank + ' — ' + esc(res.moolankMeta.planet) + '</div><div class="tsj-num-kpi-sub">' + esc(res.moolankMeta.trait) + '</div></div>' +
-        '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">भाग्यांक (Bhagyank)</div><div class="tsj-num-kpi-val">' + res.bhagyank + ' — ' + esc(res.bhagyankMeta.planet) + '</div><div class="tsj-num-kpi-sub">युति: ' + esc(res.compat) + '</div></div>' +
-        '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">कुआ नंबर (Kua)</div><div class="tsj-num-kpi-val">' + res.kua + ' (' + esc(res.kuaDirections.group) + ')</div><div class="tsj-num-kpi-sub">शुभ: ' + esc(res.kuaDirections.lucky.slice(0, 2).join(', ')) + '</div></div>' +
-        '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">शुभ रंग / दिन / रत्न</div><div class="tsj-num-kpi-val" style="font-size:.95rem;">' + esc(res.luckyGem) + '</div><div class="tsj-num-kpi-sub">' + esc(res.luckyColor) + ' • ' + esc(res.luckyDay) + '</div></div>' +
+          '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">मूलांक (Driver)</div><div class="tsj-num-kpi-val">' + res.moolank + ' — ' + esc(res.moolankMeta.planet) + '</div><div class="tsj-num-kpi-sub">' + esc(res.moolankMeta.trait) + '</div></div>' +
+          '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">भाग्यांक (Conductor)</div><div class="tsj-num-kpi-val">' + res.bhagyank + ' — ' + esc(res.bhagyankMeta.planet) + '</div><div class="tsj-num-kpi-sub">युति: ' + esc(res.compat) + '</div></div>' +
+          '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">सक्रिय महादशा / अंतर्दशा</div><div class="tsj-num-kpi-val">' + dasha.mahadashaNum + ' / ' + (dasha.activeAd ? dasha.activeAd.num : '—') + '</div><div class="tsj-num-kpi-sub">' + esc(dasha.mahadashaPlanet) + ' · वर्षांक ' + dasha.personalYear + '</div></div>' +
+          '<div class="tsj-num-kpi"><div class="tsj-num-kpi-lbl">कुआ व शुभ रत्न/रंग</div><div class="tsj-num-kpi-val" style="font-size:.98rem;">Kua ' + res.kua + ' • ' + esc(res.luckyGem) + '</div><div class="tsj-num-kpi-sub">' + esc(res.luckyColor) + '</div></div>' +
         '</div>' +
 
-        '<div class="tsj-num-card">' +
-        '<h3 style="margin:0 0 10px;font-size:1rem;">🧩 इंटरैक्टिव 3×3 लो-शू ग्रिड (किसी भी अंक पर टैप करें)</h3>' +
-        '<div class="tsj-loshu-wrap">' +
-        '<div class="tsj-loshu-grid">' + loShuCellsHtml + '</div>' +
-        '<div style="background:#f8fafc;border:1px solid #e2e8f0;border-radius:10px;padding:12px;">' +
-        '<div style="font-weight:800;font-size:1rem;color:#312e81;">अंक ' + state.selectedCell + ' — ' + esc(selMeta.planet) + ' (' + (selCount > 0 ? (selCount + ' बार उपस्थित') : 'अनुपस्थित') + ')</div>' +
-        '<div style="font-size:.83rem;color:#475569;margin:4px 0;"><strong>तत्व/दिशा:</strong> ' + esc(selMeta.element) + ' • ' + esc(selMeta.direction) + '</div>' +
-        '<p style="margin:6px 0;font-size:.86rem;"><strong>स्वभाव:</strong> ' + esc(selMeta.trait) + '</p>' +
-        '<p style="margin:6px 0 0;font-size:.86rem;color:#9a3412;"><strong>उपाय/संतुलन:</strong> ' + esc(selMeta.missingRemedy) + '</p>' +
-        '</div>' +
-        '</div>' +
-        '<div class="tsj-num-planes">' + planesHtml + '</div>' +
-        '</div>' +
+        tabBarHtml +
+        activeBodyHtml +
 
         '<div class="tsj-num-card">' +
-        '<h3 style="margin:0 0 8px;font-size:1rem;">✍️ नाम ऊर्जा विश्लेषण (Chaldean & Pythagorean)</h3>' +
-        '<div class="tsj-num-grid">' +
-        '<div style="background:#f8fafc;padding:10px;border-radius:9px;border:1px solid #e2e8f0;">' +
-        '<strong>Chaldean पद्धति</strong>' +
-        '<div style="font-size:1.1rem;font-weight:800;color:#312e81;margin:4px 0;">' + (res.chaldean.compound || '—') + ' → ' + (res.chaldean.single || '—') + '</div>' +
-        '<div style="font-size:.82rem;color:#475569;">' + esc(res.nameCompat) + '</div>' +
+          '<div class="tsj-num-btn-row" style="margin-top:0;">' +
+            '<button type="button" class="tsj-num-btn tsj-num-btn-primary" data-num-action="export-pdf">📄 सम्पूर्ण अंक ज्योतिष + दशा PDF सेव करें</button>' +
+            '<button type="button" class="tsj-num-btn tsj-num-btn-wa" data-num-action="whatsapp">📲 WhatsApp शेयर</button>' +
+          '</div>' +
         '</div>' +
-        '<div style="background:#f8fafc;padding:10px;border-radius:9px;border:1px solid #e2e8f0;">' +
-        '<strong>Pythagorean पद्धति</strong>' +
-        '<div style="font-size:.95rem;font-weight:700;color:#312e81;margin:4px 0;">Expression: ' + (res.pythagorean.expression || '—') + ' | Soul: ' + (res.pythagorean.soulUrge || '—') + ' | Personality: ' + (res.pythagorean.personality || '—') + '</div>' +
-        '<div style="font-size:.82rem;color:#475569;">कुल योग: ' + (res.pythagorean.compound || '—') + '</div>' +
-        '</div>' +
-        '</div>' +
-        '</div>' +
-
-        '<div class="tsj-num-card">' +
-        '<h3 style="margin:0 0 8px;font-size:1rem;">📱 मोबाइल नंबर शुभता जांच</h3>' +
-        mobHtml +
-        '</div>' +
-
-        '<div class="tsj-num-card">' +
-        '<h3 style="margin:0 0 8px;font-size:1rem;">🙏 अनुपस्थित अंक एवं विशेष उपाय</h3>' +
-        '<ul style="margin:0;padding-left:18px;font-size:.86rem;">' + (missingHtml || '<li>बधाई! आपके लो-शू ग्रिड में सभी 1 से 9 अंक उपस्थित हैं।</li>') + '</ul>' +
-        '<div class="tsj-num-btn-row">' +
-        '<button type="button" class="tsj-num-btn tsj-num-btn-primary" data-num-action="export-pdf">📄 अंक ज्योतिष PDF सेव करें</button>' +
-        '<button type="button" class="tsj-num-btn tsj-num-btn-wa" data-num-action="whatsapp">📲 WhatsApp शेयर</button>' +
-        '</div>' +
-        '</div>' +
-        '</div>';
+      '</div>';
     }
 
     async function handlePdfExport() {
       var res = evaluateNumerology(state);
       var html = buildNumerologyReportHtml(state, res, currentCtx);
       var fileName = 'TSJ90_Numerology_' + (state.name ? state.name.replace(/\s+/g, '_') : res.dob) + '.pdf';
-      var api = (currentCtx && currentCtx.api) || (root && root.astroAPI);
       try {
         if (root && root.TsjPdfSaver && typeof root.TsjPdfSaver.saveHtmlAsPdf === 'function') {
-          var pdfRes = await root.TsjPdfSaver.saveHtmlAsPdf({ html: html, fileName: fileName, defaultFileName: fileName, title: 'अंक ज्योतिष रिपोर्ट' });
+          var pdfRes = await root.TsjPdfSaver.saveHtmlAsPdf({ html: html, fileName: fileName, defaultFileName: fileName, title: 'अंक ज्योतिष एवं दशा रिपोर्ट' });
           state.toast = (pdfRes && pdfRes.ok === false) ? 'PDF सेव करने में त्रुटि आई।' : '✅ अंक ज्योतिष PDF तैयार है।';
         } else if (api && typeof api.generateReportPdf === 'function') {
           var apiRes = await api.generateReportPdf({ html: html, fileName: fileName, defaultFileName: fileName });
-          state.toast = (apiRes && apiRes.ok === false) ? '⚠️ PDF सेव नहीं हो सकी — "प्रिंट / Save as PDF" चुनें।' : '✅ अंक ज्योतिष PDF तैयार है।';
+          state.toast = (apiRes && apiRes.ok === false) ? '⚠️ PDF सेव नहीं हो सकी।' : '✅ अंक ज्योतिष PDF तैयार है।';
         } else {
           state.toast = 'PDF सेवा उपलब्ध नहीं है।';
         }
@@ -750,26 +979,45 @@
       render();
     }
 
-    function handleClick(ev) {
+    async function handleClick(ev) {
       var btn = ev.target && ev.target.closest ? ev.target.closest('[data-num-action]') : null;
       if (!btn || !container.contains(btn)) return;
       var action = btn.getAttribute('data-num-action');
       state.toast = '';
 
       if (action === 'switch-mode') {
-          state.activeMode = btn.getAttribute('data-mode') || 'vedic';
-          render();
-          return;
-        }
-        if (action === 'select-cell') {
+        state.activeMode = btn.getAttribute('data-mode') || 'dasha';
+        render();
+        return;
+      }
+      if (action === 'select-md') {
+        var idx = parseInt(btn.getAttribute('data-md-idx'), 10);
+        if (Number.isFinite(idx) && idx >= 0) state.selectedMdIndex = idx;
+        render();
+        return;
+      }
+      if (action === 'select-cell') {
         var c = parseInt(btn.getAttribute('data-cell'), 10);
         if (c >= 1 && c <= 9) state.selectedCell = c;
         render();
-      } else if (action === 'export-pdf') {
+        return;
+      }
+      if (action === 'export-pdf') {
         handlePdfExport();
-      } else if (action === 'whatsapp') {
+        return;
+      }
+      if (action === 'whatsapp') {
         var res = evaluateNumerology(state);
-        var txt = buildNumerologyWhatsAppText(state, res);
+        var dasha = calcNumerologyDasha(state.dob, state.birthTime || '06:30');
+        var txt = buildNumerologyWhatsAppText(state, res) +
+          '\n⏳ *सक्रिय अंक दशा:* MD ' + dasha.mahadashaNum + ' (' + dasha.mahadashaPlanet + ') / AD ' + (dasha.activeAd ? dasha.activeAd.num + ' (' + dasha.activeAd.planet + ')' : '—') + ' | वर्षांक ' + dasha.personalYear;
+        var capShare = root && root.Capacitor && root.Capacitor.Plugins && root.Capacitor.Plugins.Share;
+        if (capShare && typeof capShare.share === 'function') {
+          try {
+            await capShare.share({ title: 'अंक ज्योतिष रिपोर्ट', text: txt, dialogTitle: 'WhatsApp पर शेयर करें' });
+            return;
+          } catch (_sErr) {}
+        }
         var url = 'https://wa.me/?text=' + encodeURIComponent(txt);
         if (root && typeof root.open === 'function') {
           try { root.open(url, '_blank'); } catch (_e) {}
@@ -783,13 +1031,24 @@
       var el = ev.target && ev.target.closest ? ev.target.closest('[data-num-input]') : null;
       if (!el || !container.contains(el)) return;
       var field = el.getAttribute('data-num-input');
-      if (field === 'name') {
+      if (field === 'savedChart') {
+        state.selectedChartId = el.value;
+        var found = state.savedCharts.find(function (x) { return String(x.id) === String(el.value); });
+        if (found) {
+          state.name = String(found.display_name || found.name || '').trim();
+          state.dob = String(found.birth_date || found.dob || state.dob).slice(0, 10);
+          state.birthTime = String(found.birth_time || found.tob || '06:30');
+          var fg = String(found.gender || 'male').toLowerCase();
+          state.gender = (fg === 'f' || fg === 'female' || fg === 'महिला') ? 'female' : 'male';
+          state.selectedMdIndex = -1;
+          render();
+        }
+      } else if (field === 'name') {
         state.name = el.value;
-        // Preserve cursor position by re-rendering only on change or updating KPIs?
-        // Actually, re-render on 'change' or keep input focus cleanly. Let's re-render on 'change' for text inputs if needed, or restore focus!
         if (ev.type === 'change') render();
       } else if (field === 'dob') {
         state.dob = el.value;
+        state.selectedMdIndex = -1;
         render();
       } else if (field === 'gender') {
         state.gender = el.value === 'female' ? 'female' : 'male';
@@ -819,6 +1078,7 @@
     container.__tsjNumerologyCleanup = destroy;
 
     render();
+    loadSavedChartsList();
 
     return {
       destroy: destroy,
